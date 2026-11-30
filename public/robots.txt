@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-# TODO: replace placeholder domain with the production canonical domain.
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://vicohhotel.com/sitemap.xml
