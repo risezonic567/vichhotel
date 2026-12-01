@@ -4,81 +4,38 @@ import { conferenceData, ourHotelsData, weddingsData } from '../data/hospitality
 import { blogData } from '../data/blogData';
 import { siteConfig } from '../data/siteConfig';
 
-const ROUTE_META = {
-  '/': ['Vicoh Hotel | Vibe Collective Hospitality', 'Explore Vicoh Hotel stays, events and hospitality experiences.'],
-  '/about-us': ['About Us | Vicoh Hotel', 'Learn about Vicoh Hotel and Vibe Collective Hospitality.'],
-  '/our-hotels': ['Our Hotels | Vicoh Hotel', 'Explore the properties listed by Vicoh Hotel.'],
-  '/conferences': [
-    'Conferences & Corporate Events | VICOH Hotel & Resorts',
-    'Plan conferences, corporate offsites, and team events with VICOH in Jim Corbett, Manali, Goa, Jaipur, Rishikesh, Bhimtal, or Dehradun. Call us to discuss your event.',
-  ],
-  '/weddings': ['Weddings | Vicoh Hotel', 'Explore wedding destinations listed by Vicoh Hotel.'],
-  '/offers': ['Offers | Vicoh Hotel', 'View current Vicoh Hotel offers.'],
-  '/blog': ['Blog | Vicoh Hotel', 'Stories, inspiration and thoughtful guides from VICOH Hotel & Resorts.'],
-  '/contact': [
-    'Contact VICOH Hotel & Resorts | Book Your Stay in India',
-    'Write or call VICOH to book a stay, wedding, or a team event in Goa, Jim Corbett, Manali, Bhimtal, Dehradun, Jaipur, or Rishikesh. A real person will reply.',
-  ],
-  '/dining': ['Dining | Vicoh Hotel', 'Explore dining experiences from Vicoh Hotel.'],
-  '/terms-conditions': ['Terms of Service | Vicoh Hotel', 'Read the Vicoh Hotel terms of service.'],
-  '/privacy-policy': ['Privacy Policy | Vicoh Hotel', 'Read the Vicoh Hotel privacy policy.'],
+// Har page ka title aur description yahan apne content se fill karein.
+const PAGE_META = {
+  '/': { title: 'Hotels and Resorts in India | Vicoh Hotel & Resorts', description: 'Book your stay with Vicoh Hotel & Resorts in Goa, Jaipur, Manali, Corbett, Udaipur and more. Explore our hotels across India for holidays and celebrations.' },
+  '/about-us': { title: 'About Vicoh Hotel & Resorts | The Story Behind Your Stay', description: 'Get to know Vicoh Hotel & Resorts and our collection of stays across India, from hill escapes in Manali and Ranikhet to hotels in Goa, Jaipur and Udaipur.' },
+  '/our-hotels': { title: 'Our Hotels in India | Explore Vicoh Hotel & Resorts', description: 'View all Vicoh hotels in Manali, Goa, Corbett, Jaipur, Udaipur, Delhi, Dehradun and Ranikhet. Compare destinations, choose your stay and plan your trip.' },
+  '/weddings': { title: 'Destination Wedding Venues | Vicoh Hotel & Resorts', description: 'Plan your destination wedding with Vicoh Hotel & Resorts. Explore locations across India and share your dates and guest count with our team to get started.' },
+  '/conferences': { title: 'Conference Venues in India | Vicoh Hotel & Resorts', description: 'Plan conferences, meetings and corporate offsites with Vicoh Hotel & Resorts. Share your preferred city, dates and team size to find a venue that fits.' },
+  '/offers': { title: 'Hotel Offers and Holiday Deals | Vicoh Hotel Resorts', description: 'Check the latest hotel offers from Vicoh Hotel & Resorts for family holidays and weekend breaks. See what is available at your destination before you book.' },
+  '/blog': { title: 'Explore with Vicoh | Destination Ideas & Travel Tips', description: 'Read travel guides and trip ideas from Vicoh Hotel & Resorts covering places to visit, the best time to go and how to plan your next holiday across India.' },
+  '/privacy-policy': { title: '', description: '' },
+  '/contact': { title: 'Vicoh Hotel Contact Details | Reserve Your Stay', description: 'Contact Vicoh Hotel & Resorts for room bookings, wedding plans and conference enquiries. Send us your questions and our team will help you plan your visit.' },
+
+  
 };
 
-function ensureMeta(attribute, key, content) {
-  let element = document.head.querySelector(`meta[${attribute}="${key}"]`);
-  if (!element) {
-    element = document.createElement('meta');
-    element.setAttribute(attribute, key);
-    document.head.appendChild(element);
-  }
-  element.setAttribute('content', content);
-}
-
+/**
+ * Shared metadata for every route. Fill in the title and description values
+ * here as page content is finalized; canonical URLs are generated per route.
+ */
 export default function Seo() {
   const { pathname } = useLocation();
+  const slug = pathname.split('/').filter(Boolean).at(-1);
+  const hotel = pathname.startsWith('/our-hotels/') && ourHotelsData.find((item) => item.slug === slug);
+  const conference = pathname.startsWith('/conferences/') && conferenceData.find((item) => item.slug === slug);
+  const wedding = pathname.startsWith('/weddings/') && weddingsData.find((item) => item.slug === slug);
+  const blog = pathname.startsWith('/blog/') && blogData.find((item) => item.slug === slug);
+  const dataPage = blog || hotel || conference || wedding;
+  const title = dataPage?.metaTitle || PAGE_META[pathname]?.title || '';
+  const description = dataPage?.metaDescription || PAGE_META[pathname]?.description || '';
+  const canonical = blog?.canonical || `${siteConfig.domain}${pathname}`;
 
   useEffect(() => {
-    const hotelSlug = pathname.match(/^\/our-hotels\/([^/]+)$/)?.[1];
-    const conferenceSlug = pathname.match(/^\/conferences\/([^/]+)$/)?.[1];
-    const weddingSlug = pathname.match(/^\/weddings\/([^/]+)$/)?.[1];
-    const blogSlug = pathname.match(/^\/blog\/([^/]+)$/)?.[1];
-    const hotel = ourHotelsData.find((item) => item.slug === hotelSlug);
-    const conference = conferenceData.find((item) => item.slug === conferenceSlug);
-    const wedding = weddingsData.find((item) => item.slug === weddingSlug);
-    const blog = blogData.find((item) => item.slug === blogSlug);
-    const meta = blog
-      ? [blog.metaTitle, blog.metaDescription]
-      : hotel
-      ? [`${hotel.name} | Vicoh Hotel`, hotel.shortDescription]
-      : conference
-        ? [`${conference.name} | Vicoh Hotel`, conference.shortDescription]
-        : wedding
-          ? [`${wedding.title} | Vicoh Hotel`, wedding.shortDesc]
-          : ROUTE_META[pathname] || ['Page Not Found | Vicoh Hotel', 'The requested Vicoh Hotel page could not be found.'];
-    const canonical = blog?.canonical || `${siteConfig.domain}${pathname}`;
-    const image = blog?.thumbnail || ourHotelsData[0].heroImage;
-
-    document.title = meta[0];
-    ensureMeta('name', 'description', meta[1]);
-    ensureMeta('property', 'og:title', meta[0]);
-    ensureMeta('property', 'og:description', meta[1]);
-    ensureMeta('property', 'og:type', 'website');
-    ensureMeta('property', 'og:url', canonical);
-    ensureMeta('name', 'keywords', blog?.metaKeywords || '');
-    ensureMeta('property', 'og:image', image);
-    ensureMeta('name', 'twitter:card', 'summary_large_image');
-    ensureMeta('name', 'twitter:title', meta[0]);
-    ensureMeta('name', 'twitter:description', meta[1]);
-    ensureMeta('name', 'twitter:image', image);
-
-    let canonicalLink = document.head.querySelector('link[rel="canonical"]');
-    if (!canonicalLink) {
-      canonicalLink = document.createElement('link');
-      canonicalLink.rel = 'canonical';
-      document.head.appendChild(canonicalLink);
-    }
-    canonicalLink.href = canonical;
-
     let jsonLd = document.head.querySelector('#hotel-jsonld');
     if (pathname === '/') {
       const featured = ourHotelsData.find((item) => item.slug === 'sparklyn-view-manali');
@@ -106,5 +63,10 @@ export default function Seo() {
     }
   }, [pathname]);
 
-  return null;
+  // React 19 hoists these metadata elements into <head> automatically.
+  return <>
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+  </>;
 }

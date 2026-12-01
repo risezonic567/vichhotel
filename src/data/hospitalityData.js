@@ -6,6 +6,8 @@ const draft = (id, slug, name, destination, location) => ({
   name,
   destination,
   location,
+  metaTitle: `${name} | Vicoh Hotel & Resorts`,
+  metaDescription: `Explore ${name} in ${location}. Discover the stay and experiences available at this Vicoh Hotel & Resorts destination.`,
   heroImage: "",
   price: 0,
   currency: "₹",
@@ -97,6 +99,8 @@ export const ourHotelsData = [
     id: 2,
     slug: "sparklyn-view-manali",
     name: "Sparklyn View, Manali",
+    metaTitle: "Sparklyn View Manali | Vicoh Hotel & Resorts",
+    metaDescription: "Stay at Sparklyn View, Manali, a mountain retreat from Vicoh Hotel & Resorts. Check rooms and available dates and plan your next holiday in the hills.",
     destination: "Manali",
     location: "Manali, Himachal Pradesh",
     heroImage: "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto/v1790580914/room6.jpg",
@@ -171,6 +175,8 @@ export const ourHotelsData = [
     id: 3,
     slug: "cielorra-villas-goa",
     name: "Cielorra Heritage Villa",
+    metaTitle: "Cielorra Heritage Villa Goa | Private Pool Villa in Saligao",
+    metaDescription: "Plan a Goa getaway at Cielorra Heritage Villa in Saligao. Explore this private four-bedroom villa with a swimming pool, close to Calangute Beach.",
     location: "Anjuna, North Goa, India",
     destination: "Goa",
 
@@ -244,6 +250,8 @@ export const ourHotelsData = [
     id: 4,
     slug: "cielorra-villas-assagao",
     name: "Cielorra Villas – Assagao",
+    metaTitle: "Cielorra Villas Assagao | Private Pool Villa in North Goa",
+    metaDescription: "Stay at Cielorra Villas in Assagao, North Goa. Discover a private three-bedroom pool villa near Anjuna, Calangute and Candolim.",
     location: "Assagao, North Goa, India",
     destination: "Goa",
 
@@ -324,13 +332,15 @@ export const ourHotelsData = [
     id: 5,
     slug: "onyxx-nature-resort",
     name: "Onyxx Nature Resort",
+    metaTitle: "Onyxx Nature Resort Ramnagar | Stay Near Jim Corbett",
+    metaDescription: "Discover Onyxx Nature Resort in Choii, Ramnagar, near Jim Corbett. Explore rooms, pool villas, dining, wedding lawns and conference venues.",
     destination: "Corbett",
     location: "Choii, Ramnagar, Nainital, Uttarakhand, India",
     address: "Near Hanuman Dhaam, Choii, Ramnagar, Nainital, Uttarakhand - 244715",
 
     heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1795513464/P1099842.jpg",
 
-    price: 5500,
+    price: 7500,
     currency: "₹",
 
     category: "Nature Resort",
@@ -525,7 +535,11 @@ export const ourHotelsData = [
     factSheet: { preparedBy: "Arjun Sharma", date: "" },
   },
 
-   draft(6, "crestmont-ashapurna-jaipur", "Crestmont Ashapurna", "Jaipur", "Jaipur, Rajasthan"),
+  {
+    ...draft(6, "crestmont-ashapurna-jaipur", "Crestmont Ashapurna", "Jaipur", "Jaipur, Rajasthan"),
+    metaTitle: "Crestmont Ashapurna Jaipur | Vicoh Hotel & Resorts",
+    metaDescription: "Discover Crestmont Ashapurna in Jaipur, Rajasthan. Explore this Vicoh destination and plan your stay in Jaipur.",
+  },
   draft(7, "crestmont-royals-jaipur", "Crestmont Royals", "Jaipur", "Jaipur, Rajasthan"),
   draft(8, "crestmont-admire-udaipur", "Crestmont Admire", "Udaipur", "Udaipur, Rajasthan"),
   draft(9, "crestmont-nirvana-delhi", "Crestmont Nirvana", "Delhi", "Delhi"),
@@ -541,6 +555,8 @@ export const conferenceData = [
     id: 1,
     slug: "grand-conference-hall",
     name: "Grand Conference Hall",
+    metaTitle: "Grand Conference Hall | Corporate Events in Mumbai",
+    metaDescription: "Explore the Grand Conference Hall at Vicoh Grand Mumbai for conferences, business summits and corporate events.",
     location: "Vicoh Grand Mumbai",
 
     image:
@@ -587,6 +603,8 @@ export const conferenceData = [
     id: 2,
     slug: "executive-boardroom",
     name: "Executive Boardroom",
+    metaTitle: "Executive Boardroom | Meetings at Vicoh Grand Mumbai",
+    metaDescription: "Explore the Executive Boardroom at Vicoh Grand Mumbai for leadership meetings, strategy sessions and private business discussions.",
     location: "Vicoh Grand Mumbai",
 
     image:
@@ -630,6 +648,8 @@ export const conferenceData = [
     id: 3,
     slug: "vicoh-destination-events-goa",
     name: "Vicoh Destination Events",
+    metaTitle: "Vicoh Destination Events Goa | Corporate Retreat Venue",
+    metaDescription: "Plan a corporate retreat, conference or team event at Vicoh Destination Events in Goa, with indoor and outdoor venue options.",
     location: "Vicoh Palace Goa",
 
     image:
@@ -679,6 +699,8 @@ export const weddingsData = [
     id: "udaipur-destination-wedding",
     slug: "udaipur-destination-wedding",
     title: "Udaipur Destination Wedding",
+    metaTitle: "Udaipur Destination Wedding | Vibe Collective Hospitality",
+    metaDescription: "Plan a destination wedding in Udaipur with palace settings, Lake Pichola views and curated celebration experiences.",
     destination: "Udaipur, India",
     heroImage: "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop",
     shortDesc: "A regal fairy-tale celebration amidst royal lake palaces, candlelit ghats, and royal heritage.",
@@ -698,8 +720,10 @@ export const weddingsData = [
     id: "goa-beachfront-wedding",
     slug: "goa-beachfront-wedding",
     title: "Goa Luxury Beachfront Nuptials",
+    metaTitle: "Goa Beachfront Destination Wedding | Vibe Collective",
+    metaDescription: "Explore a beachfront destination wedding in Goa with sunset ceremonies, coastal venues and celebrations by the sea.",
     destination: "Goa, India",
-    heroImage: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=1600&auto=format&fit=crop",
+    heroImage: "",
     shortDesc: "Golden hour sunset vows, bohemian-chic beach galas, and vibrant coastal celebrations.",
     overview: "Combine coastal elegance with high-energy celebrations. Vibe Collective curates private beach resorts, sunset mandaps, and world-class culinary galas in Goa.",
     features: ["Private Beach Access Mandap", "Sunset Champagne Cocktail Soirees", "Beachside Sundowner Parties"],
@@ -713,24 +737,30 @@ export const weddingsData = [
     }
   },
 
-  {
-    id: "dubai-royal-palace-wedding",
-    slug: "dubai-royal-palace-wedding",
-    title: "Dubai Glamour & Desert Nuptials",
-    destination: "Dubai, UAE",
-    heroImage: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1600&auto=format&fit=crop",
-    shortDesc: "Ultra-modern skyline grandeur or private desert dunes lighted by thousands of lanterns.",
-    overview: "Dubai delivers unmatched scale and luxury. From ballroom galas overlooking the Burj Khalifa to private sand dune mandaps under starry Arabian skies.",
-    features: ["Helicopter Groom Entrances", "Burj Skyline View Venues", "Private Desert Oasis Privatization"],
-    details: {
-      venue: "Palatial Ballrooms & Private Desert Reserves",
-      accommodation: "Iconic Luxury City Suites & Desert Resorts",
-      decor: "Avant-Garde Architectural Lighting & Floral Sculptures",
-      catering: "Michelin-Standard Global Gastronomy",
-      transfers: "Supercar Fleet & Chauffeured Chauffeurs",
-      hospitality: "VIP Airport Meet-and-Greet Concierge"
-    }
+{
+  id: "uttarakhand-himalayan-wedding",
+  slug: "uttarakhand-himalayan-wedding",
+  title: "Uttarakhand Himalayan & Riverside Weddings",
+  metaTitle: "Uttarakhand Destination Wedding | Himalayan & Riverside Venues",
+  metaDescription: "Plan a Uttarakhand destination wedding among Himalayan hill resorts, riverside venues and forest retreats near Rishikesh and Jim Corbett.",
+  destination: "Uttarakhand, India",
+  heroImage: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1600&auto=format&fit=crop",
+  shortDesc: "Misty mountain views, forest resorts and peaceful riverside settings for a wedding that feels calm and unforgettable.",
+  overview: "Uttarakhand brings together nature, tradition and comfort in one destination. From riverside ceremonies near Rishikesh and forest resorts in Jim Corbett to hill-top lawns in Mussoorie, every setting gives your celebration a peaceful backdrop and beautiful photographs.",
+  features: [
+    "Himalayan Mountain View Venues",
+    "Riverside and Ganga Aarti Style Ceremonies",
+    "Private Forest Resort Privatization"
+  ],
+  details: {
+    venue: "Hill Resorts, Riverside Lawns & Forest Retreats",
+    accommodation: "Comfortable Resort Rooms, Cottages & Boutique Stays",
+    decor: "Floral Mandaps, Fairy Lights & Nature-Inspired Themes",
+    catering: "North Indian, Pahadi & Multi-Cuisine Menus",
+    transfers: "Guest Pickup from Dehradun and Delhi, Local Vehicles for Families",
+    hospitality: "Dedicated Planner for Guests, Rooms & Ceremony Support"
   }
+}
 ];
 
 

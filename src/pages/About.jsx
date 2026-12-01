@@ -17,6 +17,7 @@ export default function About() {
     (hotel) => hotel.slug === "sparklyn-view-manali")
   return (
     <>
+    
       <div className="bg-[#FAF9F6]">
         <section
           className="relative md:h-[550px] min-h-[65vh] flex items-center justify-center overflow-hidden bg-fixed bg-center bg-cover"

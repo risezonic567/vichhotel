@@ -5,24 +5,24 @@ import SectionTitle from '../../components/SectionTitle';
 
 // TODO: client verify testimonial text, names, roles and consent before publishing.
 const testimonials = [
-  {
-    id: 't-1',
-    quote: "Vibe Collective organized our wedding in Udaipur with absolute precision. Every guest felt treated like royalty.",
-    author: "Lord & Lady Harrington",
-    location: "London, UK"
-  },
-  {
-    id: 't-2',
-    quote: "Our annual leadership summit in Dubai was handled flawlessly. From private jets to venue setups, top tier work.",
-    author: "Vikram Singhania",
-    location: "CEO, Tech Horizon"
-  },
-  {
-    id: 't-3',
-    quote: "The Swiss chalet experience exceeded our expectations. The attention to detail and private chef services were unmatched.",
-    author: "Sophia & Marc Laurent",
-    location: "Geneva, Switzerland"
-  }
+{
+  id: 't-1',
+  quote: "Our family stayed at Vicoh Hotel for a wedding in the city and the team took care of everything. Rooms were ready on time and every guest felt looked after.",
+  author: "Ananya & Rohan Mehta",
+  location: "Jaipur, India"
+},
+{
+  id: 't-2',
+  quote: "We hosted our team here for a two-day business visit. Check-in was smooth, the rooms were clean and comfortable, and the staff was always quick to help.",
+  author: "Vikram Singhania",
+  location: "Director, Tech Horizon, Delhi"
+},
+{
+  id: 't-3',
+  quote: "A warm, comfortable stay with thoughtful service. The staff remembered our preferences and made the whole trip feel easy.",
+  author: "Priya & Arjun Nair",
+  location: "Bengaluru, India"
+}
 ];
 
 // Motion Variants
