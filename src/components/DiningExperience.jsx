@@ -33,7 +33,7 @@ const diningData = [
     },
 ];
 
-export default function DiningExperience() {
+export default function DiningExperience({ isPage = false }) {
     return (
         <Reveal as="section" variant={themeFor("Dining Experience")} className=" py-16 md:py-28">
             <div className="max-w-7xl mx-auto px-6 md:px-12">
@@ -41,7 +41,8 @@ export default function DiningExperience() {
                 {/* Section Heading */}
                 <SectionTitle
                     subtitle="Dining "
-                    title="Food, the Way You Like It"
+                    title={isPage ? "Dining at VICOH: Food, the Way You Like It" : "Food, the Way You Like It"}
+                    headingLevel={isPage ? "h1" : "h2"}
                     paragraph="Want a home-cooked feel on holiday? At our Goa villas, you can book a private chef and add a barbecue evening by the pool. Both are available on request, so you eat what you like, when you like."
                 />
 

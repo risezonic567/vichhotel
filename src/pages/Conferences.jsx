@@ -120,7 +120,7 @@ export default function Conferences() {
             Meetings & Events
           </p>
           <h1 className="mb-6 font-serif text-5xl font-light md:text-7xl">
-            Conferences & Corporate Events Across India
+            VICOH Conferences & Corporate Events Across India
           </h1>
           <p className="mx-auto max-w-2xl text-[20px] leading-7 text-white">
             Hold your next meeting, offsite, or team event in the hills, by the

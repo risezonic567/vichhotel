@@ -34,7 +34,7 @@ const Contact = () => (
             Get in Touch
           </p>
           <h1 className="font-serif text-4xl font-light leading-tight md:text-6xl">
-            Write to Us, or Just Call
+            Contact VICOH Hotel & Resorts
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/90 md:text-base">
             Planning a stay, a wedding, or a team trip? Tell us a little, and

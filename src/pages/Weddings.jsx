@@ -42,7 +42,7 @@ const Weddings = () => {
           </p>
 
           <h1 className="font-serif text-5xl md:text-7xl font-light mb-6">
-           Destination Weddings in Seven Amazing Locations
+           VICOH Destination Weddings Across India
           </h1>
 
           <p className="text-white max-w-2xl mx-auto leading-7 text-[20px] md:text-base">

@@ -41,7 +41,7 @@ export default function Hotel() {
           </p>
 
           <h1 className="font-serif text-5xl md:text-7xl font-light mb-6">
-           Hotels & Villas Across India
+           VICOH Hotels & Villas Across India
           </h1>
 
           <p className="text-white text-[20px] max-w-2xl mx-auto leading-relaxed  font-light">

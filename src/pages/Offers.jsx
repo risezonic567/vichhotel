@@ -77,9 +77,7 @@ const Offers = () => {
           </p>
 
           <h1 className="font-serif text-5xl md:text-7xl font-light mb-6">
-            More Reasons
-       
-              to Stay With Us.
+            VICOH Hotel Offers & Stay Experiences
           </h1>
 
           <p className="text-white/80 max-w-2xl mx-auto leading-7 text-sm md:text-base">

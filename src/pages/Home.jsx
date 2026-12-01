@@ -217,7 +217,7 @@ export default function Home() {
             className="w-full"
           >
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif text-white font-semibold mb-6 drop-shadow-md">
-                Hotels in Jim Corbett &amp; Stays Across India
+                VICOH Hotels in Jim Corbett &amp; Stays Across India
             </h1>
 
             <p className="text-md sm:text-base mb-3 text-white/90 max-w-2xl drop-shadow-md">

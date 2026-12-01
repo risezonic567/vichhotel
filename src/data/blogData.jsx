@@ -106,7 +106,7 @@ export const blogData = [
     category: "Travel Tips",
     thumbnail:
       "https://images.unsplash.com/photo-1530789253388-582c481c54b0?q=80&w=1600&auto=format&fit=crop",
-    metaTitle: "Choosing a Group Getaway Destination | VICOH",
+    metaTitle: "Choosing a Group Getaway Destination | VICOH Hotel & Resorts",
     metaDescription:
       "Find a destination that works for everyone with simple tips for planning a relaxed and memorable group getaway.",
     metaKeywords:

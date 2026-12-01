@@ -86,9 +86,9 @@ const HotelIntroLoader = ({ onComplete }) => {
 
         <div className="h-20 md:h-28 flex items-center justify-center my-2">
           {stage >= 2 && (
-            <h1 className="font-serif-luxury text-4xl sm:text-6xl md:text-7xl font-normal text-amber-50 uppercase tracking-[0.3em] pl-[0.3em] animate-cinematic-scale drop-shadow-2xl">
+            <p className="font-serif-luxury text-4xl sm:text-6xl md:text-7xl font-normal text-amber-50 uppercase tracking-[0.3em] pl-[0.3em] animate-cinematic-scale drop-shadow-2xl">
               Vicohhotel
-            </h1>
+            </p>
           )}
         </div>
 
