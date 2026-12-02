@@ -74,9 +74,12 @@ export default function Seo() {
     }
   }, [pathname]);
 
+  useEffect(() => {
+  document.title = title;
+}, [title]);
+
   // React 19 hoists these metadata elements into <head> automatically.
   return <>
-    <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
   </>;

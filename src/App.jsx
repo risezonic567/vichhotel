@@ -41,7 +41,7 @@ export default function App() {
   return (
     <Router>
       <MotionConfig reducedMotion="user">
-      <Seo />
+      <Seo  />
       {showLoader && (
         <HotelIntroLoader onComplete={handleLoaderComplete} />
       )}
