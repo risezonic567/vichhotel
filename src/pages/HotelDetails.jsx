@@ -197,7 +197,7 @@
 //                 className="w-full h-[300px]  object-cover"
 //                 loading="lazy"
 //                 decoding="async"
-               
+
 //                 />
 //                 </Reveal>
 
@@ -780,15 +780,15 @@ const HotelDetails = () => {
 
             {hotel.amenities.map((item, index) => (
               <Reveal key={index} variant="arch" delay={index * 0.12}>
-              <div
-                className="border border-[#D4AF37]/20 p-6"
-              >
-                <Check className="w-5 h-5 text-[#D4AF37] mb-4" />
+                <div
+                  className="border border-[#D4AF37]/20 p-6"
+                >
+                  <Check className="w-5 h-5 text-[#D4AF37] mb-4" />
 
-                <p className="text-sm">
-                  {item}
-                </p>
-              </div>
+                  <p className="text-sm">
+                    {item}
+                  </p>
+                </div>
               </Reveal>
             ))}
 
@@ -835,17 +835,17 @@ const HotelDetails = () => {
 
               return (
                 <Reveal key={index} variant="arch" delay={index * 0.12}>
-                <div
-                  className="border border-[#D4AF37]/20 p-7"
-                >
-                  <h3 className="font-serif text-xl mb-3">
-                    {title}
-                  </h3>
+                  <div
+                    className="border border-[#D4AF37]/20 p-7"
+                  >
+                    <h3 className="font-serif text-xl mb-3">
+                      {title}
+                    </h3>
 
-                  <p className="text-sm text-black/60 leading-relaxed">
-                    {description}
-                  </p>
-                </div>
+                    <p className="text-sm text-black/60 leading-relaxed">
+                      {description}
+                    </p>
+                  </div>
                 </Reveal>
               );
             })}
@@ -934,35 +934,35 @@ const HotelDetails = () => {
               {(hasValue(hotel.lawns?.eventCapacity) ||
                 hasValue(hotel.lawns?.otherOutdoorVenues) ||
                 hasValue(hotel.banquet?.wifi)) && (
-                <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-6 mt-10">
-                  {hasValue(hotel.lawns?.eventCapacity) && (
-                    <div>
-                      <dt className="text-[10px] uppercase tracking-widest text-black/40 mb-2">
-                        Wedding / Event Capacity
-                      </dt>
-                      <dd className="text-sm">{hotel.lawns.eventCapacity}</dd>
-                    </div>
-                  )}
+                  <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-6 mt-10">
+                    {hasValue(hotel.lawns?.eventCapacity) && (
+                      <div>
+                        <dt className="text-[10px] uppercase tracking-widest text-black/40 mb-2">
+                          Wedding / Event Capacity
+                        </dt>
+                        <dd className="text-sm">{hotel.lawns.eventCapacity}</dd>
+                      </div>
+                    )}
 
-                  {hasValue(hotel.lawns?.otherOutdoorVenues) && (
-                    <div>
-                      <dt className="text-[10px] uppercase tracking-widest text-black/40 mb-2">
-                        Other Outdoor Venues
-                      </dt>
-                      <dd className="text-sm">{hotel.lawns.otherOutdoorVenues}</dd>
-                    </div>
-                  )}
+                    {hasValue(hotel.lawns?.otherOutdoorVenues) && (
+                      <div>
+                        <dt className="text-[10px] uppercase tracking-widest text-black/40 mb-2">
+                          Other Outdoor Venues
+                        </dt>
+                        <dd className="text-sm">{hotel.lawns.otherOutdoorVenues}</dd>
+                      </div>
+                    )}
 
-                  {hasValue(hotel.banquet?.wifi) && (
-                    <div>
-                      <dt className="text-[10px] uppercase tracking-widest text-black/40 mb-2">
-                        Hall Wi-Fi
-                      </dt>
-                      <dd className="text-sm">{hotel.banquet.wifi}</dd>
-                    </div>
-                  )}
-                </dl>
-              )}
+                    {hasValue(hotel.banquet?.wifi) && (
+                      <div>
+                        <dt className="text-[10px] uppercase tracking-widest text-black/40 mb-2">
+                          Hall Wi-Fi
+                        </dt>
+                        <dd className="text-sm">{hotel.banquet.wifi}</dd>
+                      </div>
+                    )}
+                  </dl>
+                )}
 
             </div>
           </Reveal>

@@ -29,7 +29,7 @@ export default function BlogDetails() {
           </Link>
         </div>
 
-          {/* <img
+        {/* <img
           src={blog.thumbnail}
           alt={blog.title}
           className="absolute inset-0 h-full w-full object-cover"
@@ -43,9 +43,9 @@ export default function BlogDetails() {
   return (
     <main className="bg-[#fafaf8] text-[#1C1C1C]">
       <section className="relative bg-black flex min-h-[35vh] items-end overflow-hidden md:min-h-[45vh]">
-  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
-  <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-8 pt-24 md:px-12 md:pb-12">
- 
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-8 pt-24 md:px-12 md:pb-12">
+
           <Link
             to="/blog"
             className="mb-8 inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-white/85 transition-colors hover:text-[#D4AF37]"
@@ -69,13 +69,12 @@ export default function BlogDetails() {
         </div>
       </section>
 
-      {/* <SectionDivider variant="arch" /> */}
       <article className="px-6 py-8 md:px-12 md:py-12">
-  <div className="mx-auto max-w-3xl">
-    <div className="border-b border-[#E5DCC3] pb-5">
-      <p className="text-sm leading-7 text-[#666]">{blog.metaDescription}</p>
-    </div>
-    <div className="py-2 [&>div>h2:first-child]:mt-6">{blog.content}</div>
+        <div className="mx-auto max-w-3xl">
+          <div className="border-b border-[#E5DCC3] pb-5">
+            {/* <p className="text-sm leading-7 text-[#666]">{blog.metaDescription}</p> */}
+          </div>
+          <div className="py-2 [&>div>h2:first-child]:mt-6">{blog.content}</div>
           <div className="mt-10 border-t border-[#E5DCC3] pt-8">
             <Link
               to="/blog"

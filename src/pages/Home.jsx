@@ -241,8 +241,8 @@ export default function Home() {
                     type="button"
                     onClick={() => setActiveTab(tab.name)}
                     className={`flex items-center gap-2 px-4 py-2.5 rounded-t-lg text-xs sm:text-sm font-medium transition-all duration-300 ${isActive
-                        ? 'bg-white/95 text-[#D4AF37] shadow-lg backdrop-blur-md font-semibold'
-                        : 'bg-black/40 text-white/80 hover:bg-black/60 hover:text-white backdrop-blur-sm'
+                      ? 'bg-white/95 text-[#D4AF37] shadow-lg backdrop-blur-md font-semibold'
+                      : 'bg-black/40 text-white/80 hover:bg-black/60 hover:text-white backdrop-blur-sm'
                       }`}
                   >
                     <Icon className="w-4 h-4" />
