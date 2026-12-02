@@ -7,6 +7,8 @@ import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import Seo from './components/Seo';
 
+import FloatingContact from './components/FloatingContact';
+
 const Home = lazy(() => import('./pages/Home'));
 const About = lazy(() => import('./pages/About'));
 const Weddings = lazy(() => import('./pages/Weddings'));
@@ -86,6 +88,7 @@ export default function App() {
           </Suspense>
         </main>
         <Footer />
+        {isAppReady && <FloatingContact />}
       </div>
       </MotionConfig>
     </Router>
