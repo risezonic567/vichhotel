@@ -347,6 +347,8 @@ export const ourHotelsData = [
     propertyType: "Hotel / Resort",
     landArea: "6 Acres",
     totalRooms: 54,
+    rating: 4.8,
+
 
     shortDescription:
       "A 6-acre nature resort in Choii, Ramnagar with 54 rooms, suites and pool villas, a multi-cuisine restaurant, conference halls and wedding lawns, close to Hanuman Dhaam.",
@@ -540,6 +542,7 @@ export const ourHotelsData = [
     metaTitle: "Crestmont Ashapurna Jaipur | VICOH Hotel & Resorts",
     metaDescription: "Discover Crestmont Ashapurna in Jaipur, Rajasthan. Explore this Vicoh destination and plan your stay in Jaipur.",
   },
+  
   draft(7, "crestmont-royals-jaipur", "Crestmont Royals", "Jaipur", "Jaipur, Rajasthan"),
   draft(8, "crestmont-admire-udaipur", "Crestmont Admire", "Udaipur", "Udaipur, Rajasthan"),
   draft(9, "crestmont-nirvana-delhi", "Crestmont Nirvana", "Delhi", "Delhi"),

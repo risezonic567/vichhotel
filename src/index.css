@@ -86,3 +86,11 @@
     transform: scale(1.02);
   }
 }
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #D4AF37;
+}
+.swiper-pagination-bullet-active {
+  background: #D4AF37;
+}

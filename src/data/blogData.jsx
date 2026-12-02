@@ -4,145 +4,136 @@ import { siteConfig } from "./siteConfig";
 export const blogData = [
   {
     id: 1,
-    title: "A More Thoughtful Way to Experience a Hotel Stay",
-    slug: "a-more-thoughtful-hotel-stay",
+    title: "Mountains vs. Beaches: We Finally Settled It (Your Friends Won’t Like the Answer)",
+    slug: "mountains-vs-beaches-we-finally-settled-it-your-friends-won-t-like-the-answer",
     author: "VICOH Hotel & Resorts",
-    date: "October 2025",
-    category: "Travel & Hospitality",
-    thumbnail:
-      "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1600&auto=format&fit=crop",
-    metaTitle: "A More Thoughtful Hotel Stay | VICOH Hotel & Resorts",
-    metaDescription:
-      "Discover how thoughtful details, a relaxed pace and a sense of place can make a hotel stay more memorable.",
-    metaKeywords:
-      "hotel stay, thoughtful travel, hospitality, travel experiences, VICOH",
-    canonical: `${siteConfig.domain}/blog/a-more-thoughtful-hotel-stay`,
+    date: "December 2026",
+    category: "Hotel & Resorts",
+    thumbnail: "/images/blog/blogimg1/Mountains vs Beaches Travel Showdown.png",
+    metaTitle: "Mountains vs. Beaches: We Finally Settled It (Your Friends Won’t Like the Answer) | VICOH Hotel & Resorts",
+    metaDescription: "Every friend group has this fight. Someone drops \"let’s do Goa\" in the chat, someone replies \"why not the hills?\", and forty messages later nobody has…",
+    metaKeywords: "mountains, beaches, finally, settled, friends, hotel & resorts, VICOH",
+    canonical: `${siteConfig.domain}/blog/mountains-vs-beaches-we-finally-settled-it-your-friends-won-t-like-the-answer`,
     content: (
       <div className="space-y-6 text-[#555] leading-8">
-        <h2 className="mt-8 mb-2 font-serif text-2xl text-[#1C1C1C]">
-          A stay is more than a room
-        </h2>
+
+        <img src="/images/blog/blogimg1/Misty Mountains and Tropical Sunset.png" alt="Misty Mountains and Tropical Sunset.png" />
+
         <p>
-          A memorable trip is rarely defined by a checklist. It is the feeling
-          of arriving somewhere new, having the time to settle in, and finding
-          small moments that make the place feel like your own.
+          Every friend group has this fight. Someone drops "let’s do Goa" in the chat, someone replies "why not the hills?", and forty messages later nobody has booked anything. One friend has been saying "I told you mountains are better" since 2019, and another keeps replying with a sunset photo.
         </p>
         <p>
-          The best hotel stays leave room for both discovery and rest. A
-          comfortable space gives you a welcoming base, while the character of
-          the destination shapes the stories you take home.
+          So we're ending it. At <a href="https://vicohhotel.com/" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Vicoh Hotel & Resorts</a>, we have stayed in the hills, on the Goa coast and in a few places in between, which means we've heard this debate from both sides. Here we put both options on the table, score them fairly and declare a winner. Fair warning: someone in your group is about to be insufferable.
         </p>
         <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
-          Make room for the moments in between
+          Round 1: Relaxation
         </h2>
         <p>
-          Not every hour needs to be planned. Take time for a slow breakfast,
-          ask the local team what they enjoy nearby, or leave an afternoon open
-          to explore at your own pace. These unhurried moments often become the
-          most personal part of a journey.
+          <strong>Team Mountains</strong> says relaxing means cool air, quiet mornings and a view that makes you forget your inbox. A hill holiday rewards you for doing nothing: a blanket, a hot drink and a balcony.
         </p>
         <p>
-          When choosing where to stay, think about how you want the trip to
-          feel, as well as where you want to go. A little space to pause can
-          turn a good itinerary into a more meaningful escape.
+          <strong>Team Beaches</strong> says relaxing means warm sand, the sound of waves and the freedom to wear almost nothing. The sea does the work of switching your brain off.
+        </p>
+        <p>
+          <strong>Verdict:</strong> Draw. Mountains calm you through stillness and beaches through sound. Which one relaxes you more depends on whether you find silence or waves more soothing.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Round 2: The Room Matters More Than You Think
+        </h2>
+        <p>
+          This is where people underestimate their own preferences. On a mountain trip you spend a lot of time indoors in the evenings, so the room has to be comfortable. At <a href="https://vicohhotel.com/our-hotels/sparklyn-view-manali" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Sparklyn View in Manali</a>, the rooms are centrally heated and come with private balconies and mountain views. That combination is what turns a cold evening from a problem into the best part of the trip.
+        </p>
+
+        <img src="/images/blog/blogimg1/Twilight Villa Poolside Dinner.png" alt="Twilight Villa Poolside Dinner.png" />
+      
+        <p>
+          <strong>Verdict:</strong> Mountains win, because a cosy room with a view is half the holiday.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Round 3: Privacy and Groups
+        </h2>
+        <p>
+          Beach trips shine when you’re travelling as a group, especially if you don’t want to share a pool with strangers. A villa gives your group its own space. At <a href="https://vicohhotel.com/our-hotels/cielorra-villas-assagao" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Cielorra Villas, Assagao</a>, the villa has 3 bedrooms and a private pool, and it hosts up to 6 guests. A private chef and barbecue are available on request, so you can eat dinner by the pool without leaving your own space.
+        </p>
+        <p>
+          <strong>Verdict:</strong> Beaches win, thanks to the private pool villa and the easy group dinners.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Round 4: Food
+        </h2>
+        <p>
+          Mountains give you hot food, chai and the kind of meals that feel earned after a cold day. Beaches give you seafood, cold drinks and long lunches that run into the evening. Nobody wins this one cleanly. We’d call it a tie, with a small edge to whichever cuisine you were craving when you opened this blog.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Round 5: Photos
+        </h2>
+        <p>
+          Beaches give you golden hour. Mountains give you morning mist and layered peaks. A beach photo gets more likes; a mountain photo gets more "where is this?" comments. Another tie, and the only real loser is your phone storage.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          The Scorecard
+        </h2>
+
+        <img src="/images/blog/blogimg1/Mountains vs Beaches Travel Showdown.png" alt="Mountains vs Beaches Travel Showdown.png" />
+
+       
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          The Final Verdict
+        </h2>
+        <p>
+          Neither side wins outright. Sorry to both group chats. But here is the honest answer on how to choose:
+        </p>
+        <p>
+          <strong>Choose mountains if</strong> you want quiet, cool air and a cosy room where you can sit with a view and do nothing.
+        </p>
+        <p>
+          <strong>Choose beaches if</strong> you want warmth, a private pool and a group holiday where everyone is within shouting distance.
+        </p>
+        <p>
+          <strong>Still can’t decide?</strong> There’s a third option nobody mentioned in the chat. A jungle stay or a heritage city might be the compromise that ends the argument. Browse all Vicoh stays across India to see hills, beaches, forests and cities in one place.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Frequently Asked Questions
+        </h2>
+        <p>
+          <strong>1. Which is better for a holiday, mountains or beaches?</strong>
+        </p>
+        <p>
+          Neither wins every time. Mountains suit people who want quiet, cool air and slow mornings, while beaches suit people who want warmth, water and a lively atmosphere. Think about how you want to feel at the end of the trip, then choose the setting that gets you there.
+        </p>
+        <p>
+          <strong>2. Which is better for a group trip: a hill stay or a beach stay?</strong>
+        </p>
+        <p>
+          Stays at the beach are usually better for groups, as a private villa provides a nice mix of privacy and togetherness. Cielorra Villas, Assagao – a villa like this with a private pool is a great fit for a group of friends or a small family. 3-bedroom villa. Up to 6 guests. A hill stay works well for groups who are happy to relax together indoors and enjoy the view.
+        </p>
+        <p>
+          <strong>3. Which is better for couples, mountains or beaches?</strong>
+        </p>
+        <p>
+          Depends on what kind of mood you want to set. For couples wanting a comfortable, quiet getaway, mountains are just perfect, especially if they have a room with a private balcony and a view of the mountains. Beaches suit couples who want warmth, long walks and sunset dinners.
+        </p>
+        <p>
+          <strong>4. Does Vicoh Hotel & Resorts have stays in both the mountains and by the beach?</strong>
+        </p>
+        <p>
+          Yes. Vicoh Hotel & Resorts has stays in hill destinations such as Manali and Ranikhet, as well as villa stays in Goa, plus hotels in other cities across India. You can see them all on our <a href="https://vicohhotel.com/our-hotels" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">hotels page</a>.
+        </p>
+        <p>
+          <strong>5. How can I plan and book a trip with Vicoh?</strong>
+        </p>
+        <p >
+          Kindly let us know your destination, dates and group size by contacting us through the contact page or by calling +91 92667 30494.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Now Go Send This to Your Friend
+        </h2>
+        <p>
+          Screenshot the scorecard and send it to the person who said "beaches are better" or "mountains are better". Let them argue. Then let the group vote, pick a place, and send us your dates and group size so our team can help you plan the trip.
         </p>
       </div>
     ),
   },
-  {
-    id: 2,
-    title: "Planning a Team Offsite That Leaves Room to Think",
-    slug: "planning-a-team-offsite",
-    author: "VICOH Hotel & Resorts",
-    date: "September 2025",
-    category: "Meetings & Events",
-    thumbnail:
-      "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1600&auto=format&fit=crop",
-    metaTitle: "Planning a Team Offsite | VICOH Hotel & Resorts",
-    metaDescription:
-      "A practical guide to planning a focused team offsite, from choosing the right setting to balancing work and time away.",
-    metaKeywords:
-      "team offsite, corporate retreat, meeting planning, team events, VICOH",
-    canonical: `${siteConfig.domain}/blog/planning-a-team-offsite`,
-    content: (
-      <div className="space-y-6 text-[#555] leading-8">
-        <h2 className="mt-8 mb-2 font-serif text-2xl text-[#1C1C1C]">
-          Start with what your team needs
-        </h2>
-        <p>
-          A useful offsite begins with a clear purpose. Decide whether the
-          priority is planning, collaboration, training or simply giving the
-          team time together. That decision will guide the destination, schedule
-          and kind of meeting space you need.
-        </p>
-        <p>
-          Share the essentials early: dates, group size, room requirements and
-          any equipment or meal preferences. A short brief makes it easier to
-          compare options and keep the practical details from taking over the
-          agenda.
-        </p>
-        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
-          Balance structure with breathing room
-        </h2>
-        <p>
-          Leave space between sessions and avoid filling every part of the day.
-          Breaks help people reset, and informal conversations can be just as
-          valuable as the sessions on the schedule.
-        </p>
-        <p>
-          A change of setting can help a team see familiar questions
-          differently. Choose a venue that supports the work, then give
-          everyone enough time to enjoy being away from the office.
-        </p>
-      </div>
-    ),
-  },
-  {
-    id: 3,
-    title: "Choosing a Destination for Your Next Group Getaway",
-    slug: "choosing-a-group-getaway-destination",
-    author: "VICOH Hotel & Resorts",
-    date: "August 2025",
-    category: "Travel Tips",
-    thumbnail:
-      "https://images.unsplash.com/photo-1530789253388-582c481c54b0?q=80&w=1600&auto=format&fit=crop",
-    metaTitle: "Choosing a Group Getaway Destination | VICOH Hotel & Resorts",
-    metaDescription:
-      "Find a destination that works for everyone with simple tips for planning a relaxed and memorable group getaway.",
-    metaKeywords:
-      "group getaway, group travel, holiday planning, destination ideas, VICOH",
-    canonical: `${siteConfig.domain}/blog/choosing-a-group-getaway-destination`,
-    content: (
-      <div className="space-y-6 text-[#555] leading-8">
-        <h2 className="mt-8 mb-2 font-serif text-2xl text-[#1C1C1C]">
-          Agree on the kind of trip first
-        </h2>
-        <p>
-          For a group trip to feel easy, begin by agreeing on its pace. Some
-          groups want a full itinerary; others prefer a comfortable base and
-          plenty of free time. Knowing the difference helps narrow down the
-          destination before anyone starts booking.
-        </p>
-        <p>
-          Consider travel time, the needs of everyone in the group and what you
-          would like to do together. It can help to choose one shared activity
-          each day and leave the rest flexible.
-        </p>
-        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
-          Keep the details simple
-        </h2>
-        <p>
-          Confirm the dates, room arrangements and budget with the group early.
-          A single point of contact for plans and questions can make decisions
-          easier and reduce last-minute confusion.
-        </p>
-        <p>
-          The right destination is one that gives everyone something to look
-          forward to without making the trip feel over-planned. Keep a little
-          flexibility in the schedule, and let the shared experience unfold
-          naturally.
-        </p>
-      </div>
-    ),
-  },
+
+
 ];

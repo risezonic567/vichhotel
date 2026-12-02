@@ -11,6 +11,13 @@ import {
   ChevronRight,
 } from 'lucide-react';
 
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Navigation, Pagination, Autoplay } from 'swiper/modules';
+
+import 'swiper/css';
+import 'swiper/css/navigation';
+import 'swiper/css/pagination';
+
 import SectionTitle from '../components/SectionTitle';
 import WhyVibeCollective from '../components/home/WhyVibeCollective';
 import Testimonials from '../components/home/Testimonials';
@@ -27,8 +34,8 @@ import SectionDivider from '../components/SectionDivider';
 // Framer Motion Animation Variants
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
-  visible: { 
-    opacity: 1, 
+  visible: {
+    opacity: 1,
     y: 0,
     transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] }
   }
@@ -217,7 +224,7 @@ export default function Home() {
             className="w-full"
           >
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif text-white font-semibold mb-6 drop-shadow-md">
-                VICOH Hotels in Jim Corbett &amp; Stays Across India
+              VICOH Hotels in Jim Corbett &amp; Stays Across India
             </h1>
 
             <p className="text-md sm:text-base mb-3 text-white/90 max-w-2xl drop-shadow-md">
@@ -233,11 +240,10 @@ export default function Home() {
                     key={tab.name}
                     type="button"
                     onClick={() => setActiveTab(tab.name)}
-                    className={`flex items-center gap-2 px-4 py-2.5 rounded-t-lg text-xs sm:text-sm font-medium transition-all duration-300 ${
-                      isActive
+                    className={`flex items-center gap-2 px-4 py-2.5 rounded-t-lg text-xs sm:text-sm font-medium transition-all duration-300 ${isActive
                         ? 'bg-white/95 text-[#D4AF37] shadow-lg backdrop-blur-md font-semibold'
                         : 'bg-black/40 text-white/80 hover:bg-black/60 hover:text-white backdrop-blur-sm'
-                    }`}
+                      }`}
                   >
                     <Icon className="w-4 h-4" />
                     <span>{tab.name}</span>
@@ -499,7 +505,7 @@ export default function Home() {
           <SectionTitle subtitle="Welcome to VICOH" title="Stays Made for Slowing Down" />
 
           <p className="text-slate-600 mt-5 leading-relaxed max-w-4xl mx-auto">
-          Planning a trip to Jim Corbett National Park, a quiet week in the hills, or a beach break in Goa? VICOH Hotel & Resorts has a stay for each. Pick a place, choose your dates, and our team takes care of the rest.
+            Planning a trip to Jim Corbett National Park, a quiet week in the hills, or a beach break in Goa? VICOH Hotel & Resorts has a stay for each. Pick a place, choose your dates, and our team takes care of the rest.
           </p>
 
           <motion.button
@@ -548,62 +554,82 @@ export default function Home() {
           whileInView="visible"
           viewport={{ once: true, margin: '-50px' }}
           variants={containerVariants}
-          className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12"
+          className="mt-12 relative"
         >
-          {ourHotelsData.slice(1, 4).map((hotel) => (
-            <motion.div
-              key={hotel.id}
-              variants={itemVariants}
-              whileHover={{ y: -6 }}
-              className="group bg-white border border-[#E5DCC3] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300"
-            >
-              <div className="h-64 overflow-hidden relative">
-                <img
-                  src={getCloudinaryImageUrl(hotel.heroImage, 900)}
-                  alt={hotel.name}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy" decoding="async" width={1200} height={800} />
-              </div>
+          <Swiper
+            modules={[Navigation, Pagination, Autoplay]}
+            spaceBetween={32}
+            slidesPerView={1}
+            navigation
+            pagination={{ clickable: true }}
+            autoplay={{ delay: 3500, disableOnInteraction: false, pauseOnMouseHover: true }}
+            loop={ourHotelsData.slice(1, 4).length > 3}
+            breakpoints={{
+              640: { slidesPerView: 1.5 },
+              768: { slidesPerView: 2 },
+              1024: { slidesPerView: 3 },
+            }}
+            className="!pb-12"
+          >
+            {ourHotelsData.slice(0, 4).map((hotel) => (
+              <SwiperSlide key={hotel.id} className="!h-auto">
+                <motion.div
+                  variants={itemVariants}
+                  whileHover={{ y: -6 }}
+                  className="group h-full bg-white border border-[#E5DCC3] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300"
+                >
+                  <div className="h-64 overflow-hidden relative">
+                    <img
+                      src={getCloudinaryImageUrl(hotel.heroImage, 900)}
+                      alt={hotel.name}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      loading="lazy"
+                      decoding="async"
+                      width={1200}
+                      height={800}
+                    />
+                  </div>
 
-              <div className="p-6">
-                <span className="text-[10px] uppercase tracking-widest text-[#D4AF37] font-semibold block mb-1">
-                  {hotel.location}
-                </span>
-
-                <h3 className="text-lg font-serif text-[#1C1C1C] mb-3">{hotel.name}</h3>
-
-                <p className="text-xs text-[#555] leading-relaxed mb-6 line-clamp-2">
-                  {hotel.shortDescription}
-                </p>
-
-                <div className="flex items-center justify-between mb-6">
-                  <div className="flex items-center gap-2">
-                    <span className="bg-[#1C1C1C] text-yellow-400 px-2.5 py-1 text-xs font-semibold">
-                      {hotel.rating}
+                  <div className="p-6">
+                    <span className="text-[10px] uppercase tracking-widest text-[#D4AF37] font-semibold block mb-1">
+                      {hotel.location}
                     </span>
 
-                    <span className="text-xs text-yellow-600">({hotel.reviews} reviews)</span>
-                  </div>
+                    <h3 className="text-lg font-serif text-[#1C1C1C] mb-3">{hotel.name}</h3>
 
-                  <div className="text-right">
-                    <p className="text-[10px] uppercase tracking-widest text-[#999]">Starting from</p>
-                    <p className="font-serif text-lg text-[#1C1C1C]">
-                      {hotel.currency}
-                      {hotel.price.toLocaleString('en-IN')}
-                      <span className="text-xs font-sans text-[#777]"> / night</span>
+                    <p className="text-xs text-[#555] leading-relaxed mb-6 line-clamp-2">
+                      {hotel.shortDescription}
                     </p>
-                  </div>
-                </div>
 
-                <Link
-                  to={`/our-hotels/${hotel.slug}`}
-                  className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold cursor-pointer border-b border-[#1C1C1C] pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors inline-block"
-                >
-                  Discover Hotel →
-                </Link>
-              </div>
-            </motion.div>
-          ))}
+                    <div className="flex items-center justify-between mb-6">
+                      <div className="flex items-center gap-2">
+                        <span className="bg-[#1C1C1C] text-yellow-400 px-2.5 py-1 text-xs font-semibold">
+                          {hotel.rating}
+                        </span>
+                        <span className="text-xs text-yellow-600">({hotel.reviews} reviews)</span>
+                      </div>
+
+                      <div className="text-right">
+                        <p className="text-[10px] uppercase tracking-widest text-[#999]">Starting from</p>
+                        <p className="font-serif text-lg text-[#1C1C1C]">
+                          {hotel.currency}
+                          {hotel.price.toLocaleString('en-IN')}
+                          <span className="text-xs font-sans text-[#777]"> / night</span>
+                        </p>
+                      </div>
+                    </div>
+
+                    <Link
+                      to={`/our-hotels/${hotel.slug}`}
+                      className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold cursor-pointer border-b border-[#1C1C1C] pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors inline-block"
+                    >
+                      Discover Hotel →
+                    </Link>
+                  </div>
+                </motion.div>
+              </SwiperSlide>
+            ))}
+          </Swiper>
         </motion.div>
       </section>
 
@@ -621,7 +647,7 @@ export default function Home() {
           variants={fadeInUp}
         >
           <SectionTitle subtitle="Weddings & Conferences" title="Celebrations and Meetings, All in One Place" paragraph="Whether it’s a family wedding or a team conference, we host events at all seven of our destinations. [Venue capacity, seating setups, services included]" />
-          
+
         </motion.div>
 
         <motion.div
@@ -727,7 +753,7 @@ export default function Home() {
 
       <SectionDivider variant="arch" />
       <Testimonials />
-        
+
       <SectionDivider variant="arch" />
       <FAQSection title='Hotel FAQs' data={HomeFaqData} />
 

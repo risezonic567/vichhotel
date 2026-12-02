@@ -1,7 +1,27 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { MapPin, Mail, Phone, ArrowUp } from "lucide-react";
+import { FaInstagram, FaYoutube, FaPinterestP } from "react-icons/fa";
 import { siteConfig } from "../data/siteConfig";
+
+const socialLinks = [
+  { label: "Instagram", url: siteConfig.instagram, Icon: FaInstagram },
+  { label: "Pinterest", url: siteConfig.pinterest, Icon: FaPinterestP },
+  { label: "YouTube", url: siteConfig.youtube, Icon: FaYoutube },
+].filter((item) => item.url);
+
+const exploreLinks = [
+  { label: "About Us", path: "/about-us" },
+  { label: "Our Hotels", path: "/our-hotels" },
+  { label: "Conferences", path: "/conferences" },
+  { label: "Weddings", path: "/weddings" },
+  { label: "Offers", path: "/offers" },
+  { label: "Blog", path: "/blog" },
+  { label: "Contact Us", path: "/contact" },
+];
+
+const headingClass =
+  "text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37] mb-6 border-b border-[#D4AF37]/20 pb-2 inline-block";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -13,11 +33,11 @@ const Footer = () => {
   return (
     <footer className="bg-[#1C1C1C] text-[#FAF9F6] border-t border-[#D4AF37]/30 pt-16 pb-10 relative">
       <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-16">
-
+        {/* Brand */}
         <div className="space-y-4">
           <Link
             to="/"
-            aria-label="Vicoh Hotel Home"
+            aria-label={`${siteConfig.brandName} Home`}
             className="inline-block focus:ring-1 focus:ring-[#D4AF37] rounded transition-transform duration-300 hover:scale-105"
           >
             <img
@@ -31,25 +51,17 @@ const Footer = () => {
           </Link>
 
           <p className="text-sm text-[#FAF9F6]/70 leading-relaxed max-w-sm font-light">
-           Vicoh Hotel welcomes guests with a comfortable place to stay and a convenient base for exploring the city.
+            Vicoh Hotel welcomes guests with a comfortable place to stay and a
+            convenient base for exploring the city.
           </p>
         </div>
 
-        <div> 
-          <h4 className="text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37] mb-6 border-b border-[#D4AF37]/20 pb-2 inline-block">
-            Explore
-          </h4>
+        {/* Explore */}
+        <div>
+          <h4 className={headingClass}>Explore</h4>
 
           <ul className="space-y-3 text-sm tracking-wide text-[#FAF9F6]/80">
-            {[
-              { label: "About Us", path: "/about-us" },
-              { label: "Our Hotels", path: "/our-hotels" },
-              { label: "Conferences", path: "/conferences" },
-              { label: "Weddings", path: "/weddings" },
-              { label: "Offers", path: "/offers" },
-              { label: "Blog", path: "/blog" },
-              { label: "Contact Us", path: "/contact" },
-            ].map((link) => (
+            {exploreLinks.map((link) => (
               <li key={link.path}>
                 <Link
                   to={link.path}
@@ -62,17 +74,14 @@ const Footer = () => {
           </ul>
         </div>
 
+        {/* Concierge */}
         <div>
-          <h4 className="text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37] mb-6 border-b border-[#D4AF37]/20 pb-2 inline-block">
-            Hotel Concierge
-          </h4>
+          <h4 className={headingClass}>Hotel Concierge</h4>
 
           <ul className="space-y-4 text-sm text-[#FAF9F6]/80 font-light">
             <li className="flex items-start space-x-3 group">
               <MapPin className="w-4 h-4 text-[#D4AF37] mt-1 shrink-0 group-hover:scale-110 transition-transform" />
-              <span className="leading-relaxed">
-                {siteConfig.address}
-              </span>
+              <span className="leading-relaxed">{siteConfig.address}</span>
             </li>
 
             <li className="flex items-center space-x-3 group">
@@ -97,34 +106,51 @@ const Footer = () => {
           </ul>
         </div>
 
+        {/* Social */}
         <div>
-          <h4 className="text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37] mb-6 border-b border-[#D4AF37]/20 pb-2 inline-block">
-            Connect With Us
-          </h4>
+          <h4 className={headingClass}>Connect With Us</h4>
 
           <p className="text-sm text-[#FAF9F6]/70 mb-4 font-light">
-            Follow our social channels for stories, updates and exclusive offers.
+            Follow our social channels for stories, updates and exclusive
+            offers.
           </p>
 
-          <div className="flex flex-col space-y-2.5 text-sm text-[#FAF9F6]/80">
-            {[["Instagram", siteConfig.instagram], ["Facebook", siteConfig.facebook], ["WhatsApp", siteConfig.whatsapp]].filter(([, url]) => url).map(([label, url]) => (
-              <a key={label} href={url} target="_blank" rel="noreferrer" className="inline-flex items-center justify-between border border-[#D4AF37]/20 px-3.5 py-2 hover:border-[#D4AF37] hover:text-[#D4AF37] transition-all duration-300 rounded-sm">
-                <span>{label}</span><span aria-hidden="true" className="text-xs text-[#D4AF37]">→</span>
+          <div className="flex flex-wrap gap-3">
+            {socialLinks.map(({ label, url, Icon }) => (
+              <a
+                key={label}
+                href={url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${siteConfig.brandName} on ${label}`}
+                title={label}
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#D4AF37]/30 text-[#D4AF37] transition-all duration-300 hover:border-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#1C1C1C]"
+              >
+                <Icon className="h-5 w-5" aria-hidden="true" />
               </a>
             ))}
           </div>
         </div>
       </div>
 
+      {/* Bottom bar */}
       <div className="max-w-7xl mx-auto px-6 md:px-12 pt-8 border-t border-[#FAF9F6]/10 flex flex-col md:flex-row justify-between items-center text-xs text-[#FAF9F6]/60 gap-4">
-        <p>© {currentYear} {siteConfig.brandName}. All rights reserved.</p>
+        <p>
+          © {currentYear} {siteConfig.brandName}. All rights reserved.
+        </p>
 
         <div className="flex items-center space-x-6">
-          <Link to="/privacy-policy" className="hover:text-[#D4AF37] transition-colors">
+          <Link
+            to="/privacy-policy"
+            className="hover:text-[#D4AF37] transition-colors"
+          >
             Privacy Policy
           </Link>
           <span className="text-[#D4AF37]/30">•</span>
-          <Link to="/terms-conditions" className="hover:text-[#D4AF37] transition-colors">
+          <Link
+            to="/terms-conditions"
+            className="hover:text-[#D4AF37] transition-colors"
+          >
             Terms of Service
           </Link>
           <span className="text-[#D4AF37]/30">•</span>

@@ -13,8 +13,8 @@ export default function Blog() {
       <section className="relative flex min-h-[50vh] items-center justify-center overflow-hidden bg-black/70 px-6 text-center md:min-h-[60vh]">
         {featuredBlog && (
           <img
-            src={featuredBlog.thumbnail}
-            alt=""
+            src="/images/Banner/Image.jpg.jpeg"
+            alt="blogbanner"
             className="absolute inset-0 h-full w-full object-cover opacity-35"
             decoding="async"
             fetchPriority="high"

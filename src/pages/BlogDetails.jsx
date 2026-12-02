@@ -33,15 +33,15 @@ export default function BlogDetails() {
   }
 
   return (
-    <main className="bg-[#FAF9F6] text-[#1C1C1C]">
-      <section className="relative flex min-h-[50vh] items-end overflow-hidden md:min-h-[65vh]">
-        <img
+    <main className="bg-[#fafaf8] text-[#1C1C1C]">
+      <section className="relative bg-black flex min-h-[50vh] items-end overflow-hidden md:min-h-[65vh]">
+        {/* <img
           src={blog.thumbnail}
           alt={blog.title}
           className="absolute inset-0 h-full w-full object-cover"
           decoding="async"
           fetchPriority="high"
-        />
+        /> */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-12 pt-28 md:px-12 md:pb-16">
           <Link
