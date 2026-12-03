@@ -75,5 +75,6 @@ export default function Seo() {
   return <>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    
   </>;
 }

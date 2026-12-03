@@ -135,5 +135,127 @@ export const blogData = [
     ),
   },
 
+  {
+    id: 2,
+    title: "Why Mountain People Are Secretly Right (and Beach People Will Say the Same About Us)",
+    slug: "why-mountain-people-are-secretly-right-and-beach-people-will-say-the-same-about-us",
+    author: "VICOH Hotel & Resorts",
+    date: "December 2026",
+    category: "Hotel & Resorts",
+    thumbnail: "/images/blog/blog2/Cozy Alpine Balcony Panorama.png",
+    metaTitle: "Why Mountain People Are Secretly Right (and Beach People Will Say the Same About Us) | VICOH Hotel & Resorts",
+    metaDescription: "Ask a mountain person why they love the hills and you'll get a speech about cool air, quiet and views. Ask a beach person the same and you'll get a speech…",
+    metaKeywords: "mountain, people, secretly, right, beach, hotel, resorts, VICOH",
+    canonical: `${siteConfig.domain}/blog/why-mountain-people-are-secretly-right-and-beach-people-will-say-the-same-about-us`,
+    content: (
+      <div className="space-y-6 text-[#555] leading-8">
+        <img src="/images/blog/blog2/Cozy Alpine Balcony Panorama.png" alt="Cozy Alpine Balcony Panorama" />
+        <p>
+          Ask a mountain person why they love the hills and you'll get a speech about cool air, quiet and views. Ask a beach person the same and you'll get a speech about sand, sea and sunsets. Both sides think they're obviously right. Both are a little bit smug.
+        </p>
+        <p>
+          But there's one thing both camps secretly agree on: a holiday is only as good as the place you come back to at night. Comfortable hotel rooms are the quiet deciding factor behind almost every great trip, and this is where the mountains make their strongest case. At <a href="https://vicohhotel.com/" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Vicoh Hotel & Resorts</a>, we've heard this debate more times than we can count, so here is our honest, slightly cheeky take.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Secret #1: In the Mountains, the Room Is Part of the Holiday
+        </h2>
+        <p>
+          On a beach trip, you spend your day outside and treat the room as a place to sleep. In the hills, the evenings are cold and the room becomes the main event. That's why mountain people are picky about comfort, and why they're right to be.
+        </p>
+        <p>
+          At <a href="https://vicohhotel.com/our-hotels/sparklyn-view-manali" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Sparklyn View in Manali</a>, the rooms are centrally heated, with private balconies and mountain views. Warm room, quiet balcony, view of the peaks. That's the whole recipe, and it works.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Secret #2: The Balcony Is the Best Seat in the House
+        </h2>
+        <p>
+          Anyone can look at a mountain from a viewpoint, but a private balcony lets you look at it in your pyjamas, with a hot drink, at whatever hour you like. No queue, no crowd, no photo-taking tourists in the background.
+        </p>
+        <img
+          src="/images/blog/blog2/Cozy Alpine Retreat with Mountain Views.png"
+          alt="Cozy Alpine Retreat with Mountain Views.png"
+          className="w-full rounded-lg my-6"
+        />
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Secret #3: Mornings Move Slower Up Here
+        </h2>
+        <p>
+          Beach mornings are bright and busy, while mountain mornings are soft, quiet and a little misty. You wake up without an alarm, and the day doesn't ask anything of you until you're ready. A good bed in a warm room makes that slow start even better.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Now, the Beach People's Turn
+        </h2>
+        <p>
+          To be fair, beach people have a point too. Comfortable hotel rooms matter by the sea as well, and a private villa can beat any hotel for space. At <a href="https://vicohhotel.com/our-hotels/cielorra-villas-assagao" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Cielorra Villas, Assagao</a>, you get 3 bedrooms, a private pool and room for up to 6 guests, with a private chef and barbecue available on request.
+        </p>
+        <p>
+          So yes, the beach side will say the same thing about us: that their setting wins too. And honestly, they won't be wrong. The real winner is whoever gets the more comfortable room.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          What Makes a Hotel Room Truly Comfortable?
+        </h2>
+
+        <p>
+          Whatever your side, here's the checklist we'd use:
+        </p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li><strong>Temperature control:</strong> You should be warm in the cold and cool in the heat.</li>
+          <li><strong>A private outdoor space:</strong> A balcony or pool gives you a place to be alone.</li>
+          <li><strong>A view you'll actually look at:</strong> Not just a window, but something worth sitting in front of.</li>
+          <li><strong>Space to spread out:</strong> Especially when travelling as a group or family.</li>
+          <li><strong>Quiet:</strong> Good sleep is the base of every good holiday.</li>
+        </ul>
+        <img
+          src="/images/blog/blog2/The Comfort Checklist_ Mountain Hotel Edition.png"
+          alt="The Comfort Checklist: Mountain Hotel Edition"
+          className="w-full rounded-lg my-6"
+        />
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          The Verdict
+        </h2>
+        <p>
+          Mountain people are secretly right about one thing: comfort matters more in the hills, because you spend more time in your room. Beach people are right too: space and privacy matter when the sun is out. So the real answer is that the best holiday is the one with the best room.
+        </p>
+        <p>
+          <strong>Choose the mountains if</strong> you want a cosy room, a quiet balcony and slow mornings.  <strong>Choose the beach if </strong> you want space, a private pool and long group evenings.  <strong>Not sure?</strong> See <a href="https://vicohhotel.com/our-hotels" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">all Vicoh stays across India</a> and pick the one that matches your mood.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Frequently Asked Questions
+        </h2>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          1. What makes comfortable hotel rooms important on a hill holiday?
+        </h2>
+        <p>
+          In the hills, evenings are cold and you spend more time indoors, so the room matters more. Features like central heating, a private balcony and a good view make the stay far more relaxing.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          2. Are mountain hotels more comfortable than beach hotels?
+        </h2>
+        <p>
+          Neither is automatically better. Mountain stays depend on warmth and views, while beach stays depend on space, privacy and cooling. The most comfortable choice is the one that matches the kind of trip you want.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          3.What to look for in a room in a Manali hotel?
+        </h2>
+        <p>
+          Look for heating, a private balcony and a mountain view. Sparklyn View in Manali offers centrally heated rooms, private balconies and mountain views.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          4. Which is better for a group, a hotel room or a private villa?
+        </h2>
+        <p>
+          A private villa is often easier for groups because everyone shares one space with privacy. Cielorra Villas, Assagao has 3 bedrooms and a private pool for up to 6 guests.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          5. How can I book a stay with Vicoh Hotel & Resorts?
+        </h2>
+        <p>
+          Send your destination, travel dates and group size through the <a href="https://vicohhotel.com/contact" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">contact page</a>, or call <strong>+91 92667 30494</strong>. Our team will help you plan the stay.
+        </p>
+      </div>
+    ),
+  },
+
+
 
 ];
