@@ -3,8 +3,11 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { MotionConfig } from 'framer-motion';
 
 import Navbar from './components/Navbar';
+
 import Footer from './components/Footer';
+
 import ScrollToTop from './components/ScrollToTop';
+
 import Seo from './components/Seo';
 
 import FloatingContact from './components/FloatingContact';

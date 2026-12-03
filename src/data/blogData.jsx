@@ -157,7 +157,7 @@ export const blogData = [
           But there's one thing both camps secretly agree on: a holiday is only as good as the place you come back to at night. Comfortable hotel rooms are the quiet deciding factor behind almost every great trip, and this is where the mountains make their strongest case. At <a href="https://vicohhotel.com/" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Vicoh Hotel & Resorts</a>, we've heard this debate more times than we can count, so here is our honest, slightly cheeky take.
         </p>
         <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
-          Secret #1: In the Mountains, the Room Is Part of the Holiday
+          Secret 1: In the Mountains, the Room Is Part of the Holiday
         </h2>
         <p>
           On a beach trip, you spend your day outside and treat the room as a place to sleep. In the hills, the evenings are cold and the room becomes the main event. That's why mountain people are picky about comfort, and why they're right to be.
@@ -166,7 +166,7 @@ export const blogData = [
           At <a href="https://vicohhotel.com/our-hotels/sparklyn-view-manali" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Sparklyn View in Manali</a>, the rooms are centrally heated, with private balconies and mountain views. Warm room, quiet balcony, view of the peaks. That's the whole recipe, and it works.
         </p>
         <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
-          Secret #2: The Balcony Is the Best Seat in the House
+          Secret 2: The Balcony Is the Best Seat in the House
         </h2>
         <p>
           Anyone can look at a mountain from a viewpoint, but a private balcony lets you look at it in your pyjamas, with a hot drink, at whatever hour you like. No queue, no crowd, no photo-taking tourists in the background.
@@ -181,7 +181,7 @@ export const blogData = [
           className="w-full rounded-lg my-6"
         />
         <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
-          Secret #3: Mornings Move Slower Up Here
+          Secret 3: Mornings Move Slower Up Here
         </h2>
         <p>
           Beach mornings are bright and busy, while mountain mornings are soft, quiet and a little misty. You wake up without an alarm, and the day doesn't ask anything of you until you're ready. A good bed in a warm room makes that slow start even better.
