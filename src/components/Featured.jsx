@@ -14,7 +14,7 @@ import { getCloudinaryImageUrl } from "../utils/cloudinaryImage";
 import Reveal from "./Reveal";
 import { themeFor } from "../config/sectionThemes";
 
-export default function FeaturedHotel({ hotel }) {
+export default function FeaturedHotel({ hotel, homePage = false }) {
     
   if (!hotel) return null;
 
@@ -23,8 +23,8 @@ export default function FeaturedHotel({ hotel }) {
       <div className="max-w-7xl mx-auto px-6 md:px-12">
 
         <SectionTitle
-          subtitle="Featured Hotel"
-          title="A Piece of Goa’s Past, Made Comfortable"
+          subtitle={homePage ? "Featured Property" : "Featured Hotel"}
+          title="A Mountain Escape Worth the Journey"
         />
 
         {/* Hotel Card */}
@@ -53,11 +53,11 @@ export default function FeaturedHotel({ hotel }) {
             <div className="absolute bottom-8 left-7 md:left-9 text-white">
 
               <p className="text-[10px] uppercase tracking-[0.3em] mb-2">
-                Vibe Collective Hospitality
+                {homePage ? "Manali, Himachal Pradesh" : "Vibe Collective Hospitality"}
               </p>
 
               <h3 className="text-3xl md:text-4xl font-serif">
-                {hotel.name}
+                {homePage ? "Sparklyn View, Manali" : hotel.name}
               </h3>
 
             </div>
@@ -74,50 +74,28 @@ export default function FeaturedHotel({ hotel }) {
                 className="text-[#D4AF37]"
               />
 
-              <span>{hotel.location}</span>
+              <span>{homePage ? "Manali, Himachal Pradesh" : hotel.location}</span>
             </div>
 
             {/* Hotel Name */}
             <h3 className="mt-5 text-4xl md:text-5xl font-serif text-[#1C1C1C] leading-[1.1]">
-              {hotel.name}
+              {homePage ? "Sparklyn View, Manali" : hotel.name}
             </h3>
 
             {/* Category */}
             <p className="mt-3 text-xs uppercase tracking-[0.2em] text-[#D4AF37]">
-              {hotel.category}
+              {homePage ? "Mountain Retreat" : hotel.category}
             </p>
 
-            {/* Rating */}
-            <div className="flex items-center gap-3 mt-6">
+            {homePage ? null : <div className="flex items-center gap-3 mt-6">
+              <div className="flex gap-1">{[1, 2, 3, 4, 5].map((star) => <Star key={star} size={14} className="fill-[#D4AF37] text-[#D4AF37]" />)}</div>
+              <span className="text-xs text-[#555]">{hotel.rating}</span>
+              <span className="text-xs text-[#777]">{hotel.reviews}+ Reviews</span>
+            </div>}
 
-              <div className="flex gap-1">
-                {[1, 2, 3, 4, 5].map((star) => (
-                  <Star
-                    key={star}
-                    size={14}
-                    strokeWidth={1.5}
-                    className="fill-[#D4AF37] text-[#D4AF37]"
-                  />
-                ))}
-              </div>
-
-              <span className="text-xs text-[#555]">
-                {hotel.rating}
-              </span>
-
-              <span className="text-[#D5D5D5]">
-                
-              </span>
-
-              <span className="text-xs text-[#777]">
-                {hotel.reviews}+ Reviews
-              </span>
-
-            </div>
-
-            {/* Description */}
+{/* Description */}
             <p className="mt-7 text-sm text-[#555] leading-7">
-              {hotel.shortDescription}
+              {homePage ? "Sparklyn View is a quiet hotel in Manali with warm wooden interiors and centrally heated rooms, which you'll appreciate once the evening cold sets in. Each room has its own balcony. Sit out with a cup of tea and you get the valley below and the snow peaks beyond. It suits couples, families, and anyone who wants a few slow days in the hills." : hotel.shortDescription}
             </p>
 
             {/* Hotel Details */}
@@ -131,7 +109,7 @@ export default function FeaturedHotel({ hotel }) {
                 />
 
                 <span className="text-xs text-[#555]">
-                  {hotel.rooms}
+                  {homePage ? "17 Keys / Rooms" : hotel.rooms}
                 </span>
               </div>
 
@@ -173,24 +151,12 @@ export default function FeaturedHotel({ hotel }) {
 
             </div>
 
-            <div className="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+            <div className={`mt-8 flex flex-col sm:flex-row sm:items-center ${homePage ? "justify-end" : "justify-between"} gap-6`}>
 
-              <div>
-                <p className="text-[10px] uppercase tracking-[0.2em] text-[#777]">
-                  Starting From
-                </p>
-
-                <div className="mt-1">
-                  <span className="text-3xl font-serif text-[#1C1C1C]">
-                    {hotel.currency}
-                    {hotel.price.toLocaleString("en-IN")}
-                  </span>
-
-                  <span className="text-xs text-[#777] ml-2">
-                    / night
-                  </span>
-                </div>
-              </div>
+              {!homePage && <div>
+                <p className="text-[10px] uppercase tracking-[0.2em] text-[#777]">Starting From</p>
+                <div className="mt-1"><span className="text-3xl font-serif text-[#1C1C1C]">{hotel.currency}{hotel.price.toLocaleString("en-IN")}</span><span className="text-xs text-[#777] ml-2">/ night</span></div>
+              </div>}
 
               <Link
                 to={`/our-hotels/${hotel.slug}`}

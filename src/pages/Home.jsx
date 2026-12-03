@@ -195,6 +195,16 @@ export default function Home() {
   const featuredHotel = ourHotelsData.find(
     (hotel) => hotel.slug === "sparklyn-view-manali"
   );
+  const homePropertyCopy = [
+    { slug: 'cielorra-villas-goa', name: 'Cielorra Heritage Villa', location: 'Anjuna, North Goa', description: "This villa is a 130-year-old Portuguese-style home, so it has more character than a typical holiday rental. Three bedrooms, a private pool and room for up to 6 guests. Good for families, or for friends who'd like a house to themselves instead of a hotel corridor.", price: '18,000' },
+    { slug: 'cielorra-villas-assagao', name: 'Cielorra Villas \u2013 Assagao', location: 'Assagao, North Goa', description: "A peaceful 3-bedroom villa with a private pool, in one of the most sought-after parts of North Goa. Anjuna, Calangute and Candolim are a short drive away, so you can go out for the day and come back to your own quiet corner. Sleeps up to 6 guests.", price: '17,000' },
+    { slug: 'onyxx-nature-resort', name: 'Onyxx Nature Resort', location: 'Choii, Ramnagar, Uttarakhand', description: 'A 6-acre resort with open green space around it. It has 54 suites and pool villas, and a multi-cuisine restaurant on site. A sensible base for a Jim Corbett trip, and large enough for a family gathering, a wedding or a team offsite.', price: '7,500' },
+  ].map((copy) => ({ ...ourHotelsData.find((hotel) => hotel.slug === copy.slug), ...copy }));
+  const homeWeddingCopy = [
+    { title: 'Udaipur Destination Wedding', destination: 'Udaipur', shortDesc: 'Udaipur is already a wedding city, with lakes, palaces and candlelit ghats. We help you plan around that setting so the ceremony feels royal without feeling over-staged.' },
+    { title: 'Goa Luxury Beachfront Nuptials', destination: 'Goa', shortDesc: "Vows at golden hour, bohemian decor, and a celebration that spills onto the sand. Goa weddings work best when they feel relaxed, and that's how we plan them." },
+    { title: 'Uttarakhand Himalayan & Riverside Weddings', destination: 'Uttarakhand', shortDesc: "Misty mountains, forest surroundings and a river close by. It's a calm setting for a wedding where guests can breathe, talk and enjoy it." },
+  ];
 
   return (
     <div className="bg-[#FAF9F6] overflow-x-clip">
@@ -224,11 +234,11 @@ export default function Home() {
             className="w-full"
           >
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif text-white font-semibold mb-6 drop-shadow-md">
-              VICOH Hotels in Jim Corbett &amp; Stays Across India
+              Hotels and Resorts in India by VICOH
             </h1>
 
             <p className="text-md sm:text-base mb-3 text-white/90 max-w-2xl drop-shadow-md">
-              Comfortable hotels and private pool villas in Jim Corbett, Manali, Goa, Jaipur, Rishikesh, Bhimtal and Dehradun.
+              Hill views in Manali, private pool villas in Goa, a nature resort near Jim Corbett. Pick the kind of holiday you want and book it online in a few minutes.
             </p>
 
             <div className="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar mb-0 max-w-max">
@@ -502,10 +512,13 @@ export default function Home() {
           variants={fadeInUp}
           className="max-w-5xl mx-auto text-center"
         >
-          <SectionTitle subtitle="Welcome to VICOH" title="Stays Made for Slowing Down" />
+          <SectionTitle subtitle="WELCOME TO VICOH" title="Stays Made for Slowing Down" />
 
           <p className="text-slate-600 mt-5 leading-relaxed max-w-4xl mx-auto">
-            Planning a trip to Jim Corbett National Park, a quiet week in the hills, or a beach break in Goa? VICOH Hotel & Resorts has a stay for each. Pick a place, choose your dates, and our team takes care of the rest.
+            Most of us don't need a packed itinerary. We need a few days where nobody is rushing us. That's the idea behind VICOH Hotel & Resorts.
+          </p>
+          <p className="text-slate-600 mt-4 leading-relaxed max-w-4xl mx-auto">
+            We run hotels and resorts in India across very different places: the mountains of Manali, the beach villages of North Goa, the forests around Jim Corbett National Park, and the old cities of Jaipur and Udaipur. The rooms are comfortable, the staff are easy to talk to, and booking doesn't take a long form or three phone calls. Choose a destination, pick your dates, and our team handles the rest.
           </p>
 
           <motion.button
@@ -513,7 +526,7 @@ export default function Home() {
             onClick={() => navigate(`/about-us`)}
             className="text-sm uppercase tracking-widest text-[#1C1C1C] font-semibold cursor-pointer border-b border-[#1C1C1C] mt-6 text-center mx-auto flex items-center pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors"
           >
-            OUR STORY →
+            Our Story {'\u2192'}
           </motion.button>
         </motion.div>
 
@@ -535,7 +548,7 @@ export default function Home() {
       <WhyVibeCollective />
 
       <SectionDivider variant="arch" />
-      <FeaturedHotel hotel={featuredHotel} />
+      <FeaturedHotel hotel={featuredHotel} homePage />
 
       {/* Our Hotels Grid */}
       <SectionDivider variant="doors" />
@@ -546,7 +559,7 @@ export default function Home() {
           viewport={{ once: true, margin: '-50px' }}
           variants={fadeInUp}
         >
-          <SectionTitle subtitle="Our Properties" title="Hotels & Villas Across India" paragraph="From wildlife trips to beach holidays, find a stay in the destination you love." />
+          <SectionTitle subtitle="OUR PROPERTIES" title="Hotels & Villas Across India" paragraph="Wildlife trips, beach holidays and mountain breaks. Find a stay in the destination you love, with the comfort you'd expect from premium hotels in India." />
         </motion.div>
 
         <motion.div
@@ -571,7 +584,7 @@ export default function Home() {
             }}
             className="!pb-12"
           >
-            {ourHotelsData.slice(0, 4).map((hotel) => (
+            {homePropertyCopy.map((hotel) => (
               <SwiperSlide key={hotel.id} className="!h-auto">
                 <motion.div
                   variants={itemVariants}
@@ -598,23 +611,13 @@ export default function Home() {
                     <h3 className="text-lg font-serif text-[#1C1C1C] mb-3">{hotel.name}</h3>
 
                     <p className="text-xs text-[#555] leading-relaxed mb-6 line-clamp-2">
-                      {hotel.shortDescription}
+                      {hotel.description}
                     </p>
 
                     <div className="flex items-center justify-between mb-6">
-                      <div className="flex items-center gap-2">
-                        <span className="bg-[#1C1C1C] text-yellow-400 px-2.5 py-1 text-xs font-semibold">
-                          {hotel.rating}
-                        </span>
-                        <span className="text-xs text-yellow-600">({hotel.reviews} reviews)</span>
-                      </div>
-
                       <div className="text-right">
-                        <p className="text-[10px] uppercase tracking-widest text-[#999]">Starting from</p>
                         <p className="font-serif text-lg text-[#1C1C1C]">
-                          {hotel.currency}
-                          {hotel.price.toLocaleString('en-IN')}
-                          <span className="text-xs font-sans text-[#777]"> / night</span>
+                          From &#8377;{hotel.price} / night
                         </p>
                       </div>
                     </div>
@@ -623,7 +626,7 @@ export default function Home() {
                       to={`/our-hotels/${hotel.slug}`}
                       className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold cursor-pointer border-b border-[#1C1C1C] pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors inline-block"
                     >
-                      Discover Hotel →
+                      Discover Hotel {'\u2192'}
                     </Link>
                   </div>
                 </motion.div>
@@ -636,7 +639,7 @@ export default function Home() {
       {/* <SectionDivider variant="doors" /> */}
       <SectionDivider variant="cloche" />
 
-      <DiningExperience />
+      <DiningExperience homePage />
       <SectionDivider variant="bloom" />
 
       <section className="py-16 px-6 md:px-12 max-w-7xl mx-auto">
@@ -646,7 +649,7 @@ export default function Home() {
           viewport={{ once: true, margin: '-50px' }}
           variants={fadeInUp}
         >
-          <SectionTitle subtitle="Weddings & Conferences" title="Celebrations and Meetings, All in One Place" paragraph="Whether it’s a family wedding or a team conference, we host events at all seven of our destinations. [Venue capacity, seating setups, services included]" />
+          <SectionTitle subtitle="WEDDINGS & CONFERENCES" title="Celebrations and Meetings, All in One Place" paragraph="A wedding and a conference are very different events, but both need the same things: a good venue, a team that plans ahead, and people who stay calm on the day. VICOH hosts both across our destinations, with one team looking after setup, food and guest comfort." />
 
         </motion.div>
 
@@ -657,7 +660,9 @@ export default function Home() {
           variants={containerVariants}
           className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12"
         >
-          {weddingsData.slice(0, 3).map((wedding) => (
+          {weddingsData.slice(0, 3).map((sourceWedding, weddingIndex) => {
+            const wedding = { ...sourceWedding, ...homeWeddingCopy[weddingIndex] };
+            return (
             <motion.div
               key={wedding.id}
               variants={itemVariants}
@@ -682,11 +687,11 @@ export default function Home() {
                   to={`/weddings/${wedding.slug}`}
                   className="text-xs uppercase tracking-widest text-[#1C1C1C] cursor-pointer font-semibold border-b border-[#1C1C1C] pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors inline-block"
                 >
-                  Explore Package →
+                  Explore Package {'\u2192'}
                 </Link>
               </div>
             </motion.div>
-          ))}
+          ); })}
         </motion.div>
       </section>
 
@@ -699,7 +704,7 @@ export default function Home() {
           viewport={{ once: true, margin: '-50px' }}
           variants={fadeInUp}
         >
-          <SectionTitle subtitle="Visual Storytelling" title="A Glimpse Into Luxury" />
+          <SectionTitle subtitle="VISUAL STORYTELLING" title="A Glimpse Into Luxury" paragraph="Rooms, balconies, wedding decor and evening lights. A small look at what a stay with VICOH feels like." />
         </motion.div>
 
         <motion.div
@@ -755,7 +760,7 @@ export default function Home() {
       <Testimonials />
 
       <SectionDivider variant="arch" />
-      <FAQSection title='Hotel FAQs' data={HomeFaqData} />
+      <FAQSection subtitle={null} title='Hotel FAQs' data={HomeFaqData} />
 
       <SectionDivider variant="arch" />
       <LocationMap />

@@ -66,7 +66,7 @@ const Testimonials = () => {
           viewport={{ once: true, margin: '-50px' }}
           variants={fadeInUp}
         >
-          <SectionTitle subtitle="Client Voices" title="Words of Appreciation" light={false} />
+          <SectionTitle title="Words of Appreciation" light={false} />
         </motion.div>
         <motion.div
           initial="hidden"

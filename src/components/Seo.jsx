@@ -5,7 +5,7 @@ import { blogData } from '../data/blogData';
 import { siteConfig } from '../data/siteConfig';
 
 const PAGE_META = {
-  '/': { title: 'Hotels and Resorts in India | Vicoh Hotel & Resorts', description: 'Book your stay with Vicoh Hotel & Resorts in Goa, Jaipur, Manali, Corbett, Udaipur and more. Explore our hotels across India for holidays and celebrations.' },
+  '/': { title: 'Hotels and Resorts in India by VICOH', description: 'Hill views in Manali, private pool villas in Goa, a nature resort near Jim Corbett. Pick the kind of holiday you want and book it online in a few minutes.' },
 
   '/about-us': { title: 'About Vicoh Hotel & Resorts | The Story Behind Your Stay', description: 'Get to know Vicoh Hotel & Resorts and our collection of stays across India, from hill escapes in Manali and Ranikhet to hotels in Goa, Jaipur and Udaipur.' },
 

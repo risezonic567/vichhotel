@@ -2,23 +2,27 @@
 export const HomeFaqData = [
   {
     question: "Where are VICOH properties located?",
-    answer: "We have stays in Jim Corbett, Manali, Goa, Jaipur, Rishikesh, Bhimtal, and Dehradun."
+    answer: "We have stays in Manali, Goa, Jim Corbett, Jaipur, Udaipur, Delhi and Dehradun, with Ranikhet opening soon. If you want mountains, pick Manali or Corbett. For beaches and villas, Goa. For heritage and city stays, Jaipur and Udaipur."
   },
   {
     question: "Do the Goa villas have a private pool?",
-    answer: "Yes. Every Cielorra villa has its own private swimming pool."
+    answer: "Yes. Both Cielorra Heritage Villa in Anjuna and Cielorra Villas in Assagao come with a private pool, so you don't have to share it with other guests."
   },
   {
     question: "How many guests can stay in a villa?",
-    answer: "Our 3-bedroom villas in Assagao and Anjuna host up to 6 guests. The 4-bedroom villa in Saligao hosts up to 10."
+    answer: "Our Anjuna and Assagao villas are each built for up to 6 guests. If your group is bigger, call us and we'll tell you honestly which property will work."
   },
   {
     question: "Can I book a private chef?",
-    answer: "Yes. A private chef and barbecue setup are available on request at our Goa villas."
+    answer: "Yes, at our Goa villas, on request. Tell us what kind of food you like and whether you want a barbecue evening, and we'll arrange it."
+  },
+  {
+    question: "Do you host weddings and conferences?",
+    answer: "Yes. Our team organises weddings and conferences across our destinations. Write to us with your dates and guest count, and we'll suggest the right venue."
   },
   {
     question: "How do I book a stay?",
-    answer: "Pick your destination on our website, choose your dates, and book online. You can also call us directly.[+91 92667 30494]"
+    answer: "Pick your destination and dates on the website and complete the online hotel booking. If you'd rather talk to someone, call +91 92667 30494 or email book@vicohhotel.com."
   }
 ];
 

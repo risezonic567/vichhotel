@@ -7,8 +7,8 @@ export default function LocationMap() {
     <Reveal as="section" variant="arch" className=" py-7 px-4 md:px-10 max-w-6xl mx-auto">
       <div className="text-center max-w-2xl mx-auto mb-10">
         <SectionTitle
-          subtitle="Location"
-          title="Find Us Here"
+          subtitle={null}
+          title=""
         />
       </div>
 

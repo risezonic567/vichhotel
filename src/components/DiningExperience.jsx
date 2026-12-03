@@ -33,17 +33,23 @@ const diningData = [
     },
 ];
 
-export default function DiningExperience({ isPage = false }) {
+const homeDiningData = [
+    { title: "Royal Rajasthani Dining", category: "AUTHENTIC CUISINE", description: "Traditional Rajasthani recipes, cooked the slow way and served with the kind of warmth you'd get at a family table.", image: diningData[0].image },
+    { title: "Signature Restaurant", category: "FINE DINING", description: "A proper sit-down restaurant where the cooking is careful and the service stays out of your way. Good for anniversaries and quiet dinners.", image: diningData[1].image },
+    { title: "Courtyard Dining", category: "AL FRESCO", description: "Tables set out in the open, with soft lighting and fresh air. It's the best place to end a long day.", image: diningData[2].image },
+];
+
+export default function DiningExperience({ isPage = false, homePage = false }) {
     return (
         <Reveal as="section" variant={themeFor("Dining Experience")} className=" py-16 md:py-28">
             <div className="max-w-7xl mx-auto px-6 md:px-12">
 
                 {/* Section Heading */}
                 <SectionTitle
-                    subtitle="Dining "
+                    subtitle={homePage ? "DINING" : "Dining "}
                     title={isPage ? "Dining at VICOH: Food, the Way You Like It" : "Food, the Way You Like It"}
                     headingLevel={isPage ? "h1" : "h2"}
-                    paragraph="Want a home-cooked feel on holiday? At our Goa villas, you can book a private chef and add a barbecue evening by the pool. Both are available on request, so you eat what you like, when you like."
+                    paragraph={homePage ? "A holiday feels different when the food is good. At our Goa villas, you can book a private chef for home-style meals and add a barbecue evening by the pool. Both are on request, so you eat what you like, when you like." : "Want a home-cooked feel on holiday? At our Goa villas, you can book a private chef and add a barbecue evening by the pool. Both are available on request, so you eat what you like, when you like."}
                 />
 
                 {/* <div className="max-w-2xl mt-8 mb-14">
@@ -56,7 +62,7 @@ export default function DiningExperience({ isPage = false }) {
 
                 {/* Dining Cards */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {diningData.map((item, index) => (
+                    {(homePage ? homeDiningData : diningData).map((item, index) => (
                         <Reveal key={index} variant="arch" delay={index * 0.12}>
                         <div className="group relative overflow-hidden bg-black h-[480px]">
                             <img
