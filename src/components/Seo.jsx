@@ -4,9 +4,8 @@ import { conferenceData, ourHotelsData, weddingsData } from '../data/hospitality
 import { blogData } from '../data/blogData';
 import { siteConfig } from '../data/siteConfig';
 
-// Har page ka title aur description yahan apne content se fill karein.
 const PAGE_META = {
-  '/': { title: 'Hotels in India and Resort Stays | VICOH Hotel & Resorts', description: 'Book your stay with Vicoh Hotel & Resorts in Goa, Jaipur, Manali, Corbett, Udaipur and more. Explore our hotels across India for holidays and celebrations.' },
+  '/': { title: 'Hotels and Resorts in India | Vicoh Hotel & Resorts', description: 'Book your stay with Vicoh Hotel & Resorts in Goa, Jaipur, Manali, Corbett, Udaipur and more. Explore our hotels across India for holidays and celebrations.' },
 
   '/about-us': { title: 'About Vicoh Hotel & Resorts | The Story Behind Your Stay', description: 'Get to know Vicoh Hotel & Resorts and our collection of stays across India, from hill escapes in Manali and Ranikhet to hotels in Goa, Jaipur and Udaipur.' },
 
@@ -29,10 +28,6 @@ const PAGE_META = {
   '/privacy-policy': { title: 'Privacy Policy | VICOH Hotel & Resorts', description: 'Read how VICOH Hotel & Resorts handles personal information when you use our website or contact our team.' },
 };
 
-/**
- * Shared metadata for every route. Fill in the title and description values
- * here as page content is finalized; canonical URLs are generated per route.
- */
 export default function Seo() {
   const { pathname: currentPath } = useLocation();
   const pathname = currentPath.replace(/\/+$/, '') || '/';
@@ -50,7 +45,6 @@ export default function Seo() {
     let jsonLd = document.head.querySelector('#hotel-jsonld');
     if (pathname === '/') {
       const featured = ourHotelsData.find((item) => item.slug === 'sparklyn-view-manali');
-      // TODO: client verify all property identity and contact fields before publishing this schema.
       const schema = {
         '@context': 'https://schema.org',
         '@type': 'Hotel',
@@ -78,7 +72,6 @@ export default function Seo() {
   document.title = title;
 }, [title]);
 
-  // React 19 hoists these metadata elements into <head> automatically.
   return <>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />

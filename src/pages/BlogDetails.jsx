@@ -36,6 +36,7 @@ export default function BlogDetails() {
           decoding="async"
           fetchPriority="high"
         /> */}
+        
       </main>
     );
   }
