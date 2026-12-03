@@ -32,6 +32,7 @@ export default function App() {
   const [isAppReady, setIsAppReady] = useState(
     () => Boolean(sessionStorage.getItem('vicoh_intro_seen'))
   );
+
   // const showLoader = !isAppReady;
 
   // const handleLoaderComplete = () => {
@@ -43,8 +44,8 @@ export default function App() {
   return (
     <Router>
       <MotionConfig reducedMotion="user">
-      <Seo  />
-      {/* {showLoader && (
+       <Seo  />
+     {/* {showLoader && (
         <HotelIntroLoader onComplete={handleLoaderComplete} />
       )} */}
 
