@@ -32,22 +32,21 @@ export default function App() {
   const [isAppReady, setIsAppReady] = useState(
     () => Boolean(sessionStorage.getItem('vicoh_intro_seen'))
   );
+  const showLoader = !isAppReady;
 
-  // const showLoader = !isAppReady;
-
-  // const handleLoaderComplete = () => {
-  //   sessionStorage.setItem('vicoh_intro_seen', 'true');
+  const handleLoaderComplete = () => {
+    sessionStorage.setItem('vicoh_intro_seen', 'true');
     
-  //   setIsAppReady(true);
-  // };
+    setIsAppReady(true);
+  };
 
   return (
     <Router>
       <MotionConfig reducedMotion="user">
-       <Seo  />
-     {/* {showLoader && (
+      <Seo  />
+      {showLoader && (
         <HotelIntroLoader onComplete={handleLoaderComplete} />
-      )} */}
+      )}
 
       <div
         className={`min-h-screen flex flex-col font-sans bg-[#FAF9F6] text-[#1C1C1C] antialiased transition-opacity duration-500 ease-out ${
