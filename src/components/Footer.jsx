@@ -51,8 +51,7 @@ const Footer = () => {
           </Link>
 
           <p className="text-sm text-[#FAF9F6]/70 leading-relaxed max-w-sm font-light">
-            Vicoh Hotel welcomes guests with a comfortable place to stay and a
-            convenient base for exploring the city.
+          VICOH Hotel & Resorts offers comfortable stays across India, with simple online booking and a team that's quick to help.
           </p>
         </div>
 
