@@ -227,12 +227,7 @@ export default function Home() {
         </div>
 
         <div className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: 'easeOut' }}
-            className="w-full"
-          >
+          <div className="w-full">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif text-white font-semibold mb-6 drop-shadow-md">
               Hotels and Resorts in India by VICOH
             </h1>
@@ -496,7 +491,7 @@ export default function Home() {
                 </div>
               </form>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 

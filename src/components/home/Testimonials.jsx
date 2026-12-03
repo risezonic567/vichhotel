@@ -94,7 +94,7 @@ const Testimonials = () => {
                     <Star key={i} className="w-3.5 h-3.5 fill-current" />
                   ))}
                 </div>
-                <h4 className="text-sm font-serif text-black font-semibold">{t.author}</h4>
+                <h3 className="text-sm font-serif text-black font-semibold">{t.author}</h3>
                 <span className="text-[10px] uppercase tracking-widest text-[#D4AF37]">{t.location}</span>
               </div>
             </motion.div>
