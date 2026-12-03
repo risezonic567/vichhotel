@@ -39,8 +39,8 @@ export default function FloatingContact() {
           <img
             src={item.icon}
             alt={item.alt}
-            width="56"
-            height="56"
+            width="112"
+            height="112"
             loading="lazy"
             decoding="async"
             className="h-full w-full object-contain"

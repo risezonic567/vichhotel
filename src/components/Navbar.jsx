@@ -128,8 +128,8 @@ const Navbar = () => {
               src="/images/logo/logo.webp"
               alt="Vicoh Hotel logo"
               decoding="async"
-              width={490}
-              height={552}
+              width={170}
+              height={192}
               className={`w-auto object-contain transition-all duration-300 ${isScrolled ? "h-11 md:h-14" : "h-12 md:h-[72px]"
                 }`}
             />

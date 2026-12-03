@@ -46,8 +46,8 @@ const Footer = () => {
               className="h-20 md:h-24 w-auto object-contain brightness-110"
               decoding="async"
               loading="lazy"
-              width={490}
-              height={552}
+              width={170}
+              height={192}
             />
           </Link>
 
