@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { conferenceData, ourHotelsData, weddingsData } from '../data/hospitalityData';
 import { blogData } from '../data/blogData';
 import { siteConfig } from '../data/siteConfig';
+import { getPageSchema } from '../data/pageSchemas';
 
 const PAGE_META = {
   '/': { title: 'Hotels and Resorts in India | Vicoh Hotel & Resorts', description: 'Book your stay with Vicoh Hotel & Resorts in Goa, Jaipur, Manali, Corbett, Udaipur and more. Explore our hotels across India for holidays and celebrations.' },
@@ -43,19 +44,9 @@ export default function Seo() {
 
   useEffect(() => {
     let jsonLd = document.head.querySelector('#hotel-jsonld');
-    if (pathname === '/') {
-      const featured = ourHotelsData.find((item) => item.slug === 'sparklyn-view-manali');
-      const schema = {
-        '@context': 'https://schema.org',
-        '@type': 'Hotel',
-        name: featured.name,
-        description: featured.shortDescription,
-        address: { '@type': 'PostalAddress', addressLocality: featured.location },
-        telephone: featured.phone,
-        email: featured.email,
-        image: featured.heroImage,
-        url: siteConfig.domain,
-      };
+    const schema = getPageSchema(pathname);
+
+    if (schema) {
       if (!jsonLd) {
         jsonLd = document.createElement('script');
         jsonLd.id = 'hotel-jsonld';
