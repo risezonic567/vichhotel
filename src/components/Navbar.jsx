@@ -60,6 +60,7 @@ const HotelThumb = ({ hotel, small = false }) => {
       src={src}
       alt=""
       loading="lazy"
+      decoding="async"
       width={44}
       height={44}
       onError={() => setFailed(true)}
@@ -124,7 +125,7 @@ const Navbar = () => {
             className="flex items-center shrink-0 transition-transform duration-300 focus-visible:ring-2 focus-visible:ring-[#D4AF37] rounded"
           >
             <img
-              src="/images/logo/logo.png"
+              src="/images/logo/logo.webp"
               alt="Vicoh Hotel logo"
               decoding="async"
               width={490}

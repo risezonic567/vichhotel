@@ -13,11 +13,14 @@ export default function Blog() {
       <section className="relative flex min-h-[50vh] items-center justify-center overflow-hidden bg-black/70 px-6 text-center md:min-h-[60vh]">
         {featuredBlog && (
           <img
-            src="/images/Banner/Image.jpg.jpeg"
+            src="/images/Banner/Image.webp"
             alt="blogbanner"
             className="absolute inset-0 h-full w-full object-cover opacity-35"
             decoding="async"
             fetchPriority="high"
+            loading="eager"
+            width={1600}
+            height={500}
           />
         )}
         {/* <div className="absolute inset-0 bg-black/" /> */}
@@ -63,10 +66,14 @@ export default function Blog() {
                     >
                       <img
                         src={blog.thumbnail}
+                        srcSet={`${blog.thumbnail.replace('.webp', '-800.webp')} 800w, ${blog.thumbnail} 1600w`}
+                        sizes="(max-width: 768px) 100vw, 33vw"
                         alt={blog.title}
                         className="h-64 w-full object-cover transition-transform duration-500 group-hover:scale-105"
                         decoding="async"
                         loading="lazy"
+                        width={1600}
+                        height={900}
                       />
                     </Link>
                     <div className="flex h-[calc(100%-16rem)] flex-col p-7">

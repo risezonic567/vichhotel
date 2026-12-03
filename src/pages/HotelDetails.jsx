@@ -476,7 +476,7 @@ const HotelDetails = () => {
             src={getCloudinaryImageUrl(hotel.heroImage, 2000)}
             alt={hotel.name}
             className="absolute inset-0 w-full h-full object-cover"
-            fetchPriority="high" decoding="async" width={2000} height={1200} />
+            fetchPriority="high" decoding="async" loading="eager" width={2000} height={1200} />
         )}
 
         <div className="absolute inset-0 bg-black/45" />
@@ -638,6 +638,8 @@ const HotelDetails = () => {
                       className="w-full h-[300px]  object-cover"
                       loading="lazy"
                       decoding="async"
+                      width={1200}
+                      height={800}
                     />
                   </Reveal>
 

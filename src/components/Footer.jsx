@@ -41,10 +41,11 @@ const Footer = () => {
             className="inline-block focus:ring-1 focus:ring-[#D4AF37] rounded transition-transform duration-300 hover:scale-105"
           >
             <img
-              src="/images/logo/logo.png"
+              src="/images/logo/logo.webp"
               alt={`${siteConfig.brandName} logo`}
               className="h-20 md:h-24 w-auto object-contain brightness-110"
               decoding="async"
+              loading="lazy"
               width={490}
               height={552}
             />

@@ -9,7 +9,7 @@ export const blogData = [
     author: "VICOH Hotel & Resorts",
     date: "December 2026",
     category: "Hotel & Resorts",
-    thumbnail: "/images/blog/blogimg1/Mountains vs Beaches Travel Showdown.png",
+    thumbnail: "/images/blog/blogimg1/Mountains vs Beaches Travel Showdown.webp",
     metaTitle: "Mountains vs. Beaches: We Finally Settled It (Your Friends Won’t Like the Answer) | VICOH Hotel & Resorts",
     metaDescription: "Every friend group has this fight. Someone drops \"let’s do Goa\" in the chat, someone replies \"why not the hills?\", and forty messages later nobody has…",
     metaKeywords: "mountains, beaches, finally, settled, friends, hotel & resorts, VICOH",
@@ -17,7 +17,7 @@ export const blogData = [
     content: (
       <div className="space-y-6 text-[#555] leading-8">
 
-        <img src="/images/blog/blogimg1/Misty Mountains and Tropical Sunset.png" alt="Misty Mountains and Tropical Sunset.png" />
+        <img src="/images/blog/blogimg1/Misty Mountains and Tropical Sunset.webp" alt="Misty Mountains and Tropical Sunset.png" loading="lazy" decoding="async" width={1600} height={900} />
 
         <p>
           Every friend group has this fight. Someone drops "let’s do Goa" in the chat, someone replies "why not the hills?", and forty messages later nobody has booked anything. One friend has been saying "I told you mountains are better" since 2019, and another keeps replying with a sunset photo.
@@ -44,7 +44,7 @@ export const blogData = [
           This is where people underestimate their own preferences. On a mountain trip you spend a lot of time indoors in the evenings, so the room has to be comfortable. At <a href="https://vicohhotel.com/our-hotels/sparklyn-view-manali" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Sparklyn View in Manali</a>, the rooms are centrally heated and come with private balconies and mountain views. That combination is what turns a cold evening from a problem into the best part of the trip.
         </p>
 
-        <img src="/images/blog/blogimg1/Twilight Villa Poolside Dinner.png" alt="Twilight Villa Poolside Dinner.png" />
+        <img src="/images/blog/blogimg1/Twilight Villa Poolside Dinner.webp" alt="Twilight Villa Poolside Dinner.png" loading="lazy" decoding="async" width={1600} height={900} />
       
         <p>
           <strong>Verdict:</strong> Mountains win, because a cosy room with a view is half the holiday.
@@ -74,7 +74,7 @@ export const blogData = [
           The Scorecard
         </h2>
 
-        <img src="/images/blog/blogimg1/Mountains vs Beaches Travel Showdown.png" alt="Mountains vs Beaches Travel Showdown.png" />
+        <img src="/images/blog/blogimg1/Mountains vs Beaches Travel Showdown.webp" alt="Mountains vs Beaches Travel Showdown.png" loading="lazy" decoding="async" width={1600} height={900} />
 
        
         <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
@@ -142,14 +142,14 @@ export const blogData = [
     author: "VICOH Hotel & Resorts",
     date: "December 2026",
     category: "Hotel & Resorts",
-    thumbnail: "/images/blog/blog2/Cozy Alpine Balcony Panorama.png",
+    thumbnail: "/images/blog/blog2/Cozy Alpine Balcony Panorama.webp",
     metaTitle: "Why Mountain People Are Secretly Right (and Beach People Will Say the Same About Us) | VICOH Hotel & Resorts",
     metaDescription: "Ask a mountain person why they love the hills and you'll get a speech about cool air, quiet and views. Ask a beach person the same and you'll get a speech…",
     metaKeywords: "mountain, people, secretly, right, beach, hotel, resorts, VICOH",
     canonical: `${siteConfig.domain}/blog/why-mountain-people-are-secretly-right-and-beach-people-will-say-the-same-about-us`,
     content: (
       <div className="space-y-6 text-[#555] leading-8">
-        <img src="/images/blog/blog2/Cozy Alpine Balcony Panorama.png" alt="Cozy Alpine Balcony Panorama" />
+        <img src="/images/blog/blog2/Cozy Alpine Balcony Panorama.webp" alt="Cozy Alpine Balcony Panorama" loading="lazy" decoding="async" width={1600} height={900} />
         <p>
           Ask a mountain person why they love the hills and you'll get a speech about cool air, quiet and views. Ask a beach person the same and you'll get a speech about sand, sea and sunsets. Both sides think they're obviously right. Both are a little bit smug.
         </p>
@@ -172,7 +172,11 @@ export const blogData = [
           Anyone can look at a mountain from a viewpoint, but a private balcony lets you look at it in your pyjamas, with a hot drink, at whatever hour you like. No queue, no crowd, no photo-taking tourists in the background.
         </p>
         <img
-          src="/images/blog/blog2/Cozy Alpine Retreat with Mountain Views.png"
+          src="/images/blog/blog2/Cozy Alpine Retreat with Mountain Views.webp"
+          loading="lazy"
+          decoding="async"
+          width={1600}
+          height={900}
           alt="Cozy Alpine Retreat with Mountain Views.png"
           className="w-full rounded-lg my-6"
         />
@@ -206,7 +210,11 @@ export const blogData = [
           <li><strong>Quiet:</strong> Good sleep is the base of every good holiday.</li>
         </ul>
         <img
-          src="/images/blog/blog2/The Comfort Checklist_ Mountain Hotel Edition.png"
+          src="/images/blog/blog2/The Comfort Checklist_ Mountain Hotel Edition.webp"
+          loading="lazy"
+          decoding="async"
+          width={1122}
+          height={1402}
           alt="The Comfort Checklist: Mountain Hotel Edition"
           className="w-full rounded-lg my-6"
         />

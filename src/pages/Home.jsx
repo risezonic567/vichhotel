@@ -211,15 +211,15 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-auto min-h-[600px] lg:h-[600px] flex items-end pb-12 lg:pb-16 justify-center">
         <div className="absolute inset-0 z-0 overflow-hidden">
-          <motion.img
-            initial={{ scale: 1.15 }}
-            animate={{ scale: 1.05 }}
-            transition={{ duration: 2, ease: 'easeOut' }}
-            src="/images/Banner/homepagebanner.jpg.jpeg"
+          <img
+            src="/images/Banner/homepagebanner.webp"
+            srcSet="/images/Banner/homepagebanner-800.webp 800w, /images/Banner/homepagebanner.webp 1600w"
+            sizes="100vw"
             alt=""
             fetchPriority="high"
-            width={1920}
-            height={600}
+            loading="eager"
+            width={1600}
+            height={500}
             decoding="async"
             className="w-full h-full object-cover filter brightness-90"
           />

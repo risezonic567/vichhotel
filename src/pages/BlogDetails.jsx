@@ -1,8 +1,6 @@
 import React from "react";
 import { ArrowLeft, CalendarDays } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
-import Reveal from "../components/Reveal";
-import SectionDivider from "../components/SectionDivider";
 import { blogData } from "../data/blogData";
 
 export default function BlogDetails() {

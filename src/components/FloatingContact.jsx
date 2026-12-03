@@ -4,8 +4,8 @@ const WHATSAPP_MESSAGE = 'Hello, I want to know more about your hotels';
 const EMAIL = 'book@vicohhotel.com';
 const EMAIL_SUBJECT = 'Enquiry from website';
 
-const WHATSAPP_ICON = '/images/icon/Luxury Green and Gold Contact Icons-2.png';
-const MAIL_ICON = '/images/icon/Luxury Green and Gold Contact Icons.png';
+const WHATSAPP_ICON = '/images/icon/Luxury Green and Gold Contact Icons-2.webp';
+const MAIL_ICON = '/images/icon/Luxury Green and Gold Contact Icons.webp';
 // ======================================
 
 const links = [
@@ -42,6 +42,7 @@ export default function FloatingContact() {
             width="56"
             height="56"
             loading="lazy"
+            decoding="async"
             className="h-full w-full object-contain"
           />
         </a>
