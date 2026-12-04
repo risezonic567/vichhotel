@@ -18,7 +18,7 @@ const whyUsFeatures = [
   {
     icon: <Sparkles className="w-8 h-8 text-[#D4AF37]" />,
     title: "Easy Online Hotel Booking",
-    desc: "Choose a destination, check your dates and book on the website. If something isn't clear, call us on +91 92667 30494 and a real person will help you sort it out."
+    desc: "Choose a destination, check your dates and book on the website. If something isn't clear, call us on +91 93105 40905 and a real person will help you sort it out."
   }
 ];
 

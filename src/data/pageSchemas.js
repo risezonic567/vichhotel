@@ -21,7 +21,7 @@ const homePageSchema = {
       description:
         'VICOH Hotel & Resorts offers comfortable hotels, resorts and private villas across India, including Manali, Goa, Jim Corbett, Jaipur and Udaipur, with easy online hotel booking.',
       slogan: 'Stays made for slowing down',
-      telephone: '+91-92667-30494',
+      telephone: '+91-93105-40905',
       email: 'book@vicohhotel.com',
       address: {
         '@type': 'PostalAddress',
@@ -50,7 +50,7 @@ const homePageSchema = {
       ],
       contactPoint: {
         '@type': 'ContactPoint',
-        telephone: '+91-92667-30494',
+        telephone: '+91-93105-40905',
         email: 'book@vicohhotel.com',
         contactType: 'reservations',
         areaServed: 'IN',

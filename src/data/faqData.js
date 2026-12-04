@@ -22,7 +22,7 @@ export const HomeFaqData = [
   },
   {
     question: "How do I book a stay?",
-    answer: "Pick your destination and dates on the website and complete the online hotel booking. If you'd rather talk to someone, call +91 92667 30494 or email book@vicohhotel.com."
+    answer: "Pick your destination and dates on the website and complete the online hotel booking. If you'd rather talk to someone, call +91 93105 40905 or email book@vicohhotel.com."
   }
 ];
 
@@ -45,7 +45,7 @@ export const HotelFaqData = [
   },
   {
     question: "How do I book or enquire?",
-    answer: " Click Enquire on any property, or call us[+91 92667 30494]"
+    answer: " Click Enquire on any property, or call us[+91 93105 40905]"
   },
   {
     question: "What are the check-in and check-out times?",

@@ -123,7 +123,7 @@ export const blogData = [
           <strong>5. How can I plan and book a trip with Vicoh?</strong>
         </p>
         <p >
-          Kindly let us know your destination, dates and group size by contacting us through the contact page or by calling +91 92667 30494.
+          Kindly let us know your destination, dates and group size by contacting us through the contact page or by calling +91 93105 40905.
         </p>
         <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
           Now Go Send This to Your Friend
@@ -258,7 +258,7 @@ export const blogData = [
           5. How can I book a stay with Vicoh Hotel & Resorts?
         </h2>
         <p>
-          Send your destination, travel dates and group size through the <a href="https://vicohhotel.com/contact" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">contact page</a>, or call <strong>+91 92667 30494</strong>. Our team will help you plan the stay.
+          Send your destination, travel dates and group size through the <a href="https://vicohhotel.com/contact" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">contact page</a>, or call <strong>+91 93105 40905</strong>. Our team will help you plan the stay.
         </p>
       </div>
     ),

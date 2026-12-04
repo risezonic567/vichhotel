@@ -1,5 +1,5 @@
 
-const WHATSAPP_NUMBER = '919266730494'; // country code ke saath, bina + aur space ke
+const WHATSAPP_NUMBER = '919310540905'; // country code ke saath, bina + aur space ke
 const WHATSAPP_MESSAGE = 'Hello, I want to know more about your hotels';
 const EMAIL = 'book@vicohhotel.com';
 const EMAIL_SUBJECT = 'Enquiry from website';

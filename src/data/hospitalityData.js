@@ -21,7 +21,7 @@ const draft = (id, slug, name, destination, location) => ({
   amenities: [],
   dining: [],
   experiences: [],
-  phone: "+91 92667 30494",
+  phone: "+91 93105 40905",
   email: "",
   draft: true,
 });
@@ -90,7 +90,7 @@ export const ourHotelsData = [
   //     "Dedicated concierge service",
   //   ],
 
-  //   phone: "+91 92667 30494",
+  //   phone: "+91 93105 40905",
 
   //   email: "reservations@vicohhotel.com",
   // },
@@ -166,7 +166,7 @@ export const ourHotelsData = [
       "Curated local experiences",
     ],
 
-    phone: "+91 92667 30494",
+    phone: "+91 93105 40905",
     email: "reservations@vicohhotel.com",
   },
 
@@ -240,7 +240,7 @@ export const ourHotelsData = [
       "Celebrations and special occasions",
     ],
 
-    phone: "+91 92667 30494",
+    phone: "+91 93105 40905",
 
     email: "",
   },
@@ -323,7 +323,7 @@ export const ourHotelsData = [
       "Family holidays and friends' getaways",
     ],
 
-    phone: "+91 92667 30494",
+    phone: "+91 93105 40905",
 
     email: "",
   },
@@ -427,7 +427,7 @@ export const ourHotelsData = [
       "Weddings, events and conferences",
     ],
 
-    phone: "+91 92667 30494", // client ne number nahi diya
+    phone: "+91 93105 40905", // client ne number nahi diya
     email: "OnyxxResort@gmail.com",
     website: "onyxx-nature-resort.sites.lobaiseo.com", // placeholder lag raha hai, page pe show nahi hota
 

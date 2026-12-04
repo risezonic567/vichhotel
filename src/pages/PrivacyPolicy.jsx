@@ -63,8 +63,8 @@ export default function PrivacyPolicy() {
             <h2 className="text-xl font-serif font-medium text-stone-900 mb-3">5. Contact Us</h2>
             <p>
               If you have any questions or privacy concerns regarding this policy, please reach out to our privacy team at{' '}
-              <a href="mailto:privacy@vicohhotel.com" className="text-amber-600 hover:underline">
-                privacy@vicohhotel.com
+              <a href="mailto:book@vicohhotel.com" className="text-amber-600 hover:underline">
+                book@vicohhotel.com
               </a>.
             </p>
           </Reveal>
