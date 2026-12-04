@@ -163,7 +163,7 @@ const EnquiryForm = () => {
               name="phone"
               value={formData.phone}
               onChange={handleChange}
-              placeholder="+91 98765 43210"
+              placeholder="+91 93105 40905"
               className="w-full border border-[#E5DCC3] bg-[#FAF9F6] px-4 py-3 text-sm focus:border-[#B8941F] focus:outline-none"
             />
           </div>

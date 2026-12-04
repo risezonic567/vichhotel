@@ -212,8 +212,8 @@ export default function Home() {
       <section className="relative h-auto min-h-[600px] lg:h-[600px] flex items-end pb-12 lg:pb-16 justify-center">
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/Banner/homepagebanner.webp"
-            srcSet="/images/Banner/homepagebanner-800.webp 800w, /images/Banner/homepagebanner.webp 1600w"
+            src="/images/Sunset Infinity Pool Retreat (1).png"
+           
             sizes="100vw"
             alt=""
             fetchPriority="high"
