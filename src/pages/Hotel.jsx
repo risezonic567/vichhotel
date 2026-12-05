@@ -2,20 +2,13 @@ import React from "react";
 import { ourHotelsData } from "../data/hospitalityData";
 import SectionTitle from "../components/SectionTitle";
 import { Link } from "react-router-dom";
-import {
-  Star,
-  MapPin,
-  BedDouble,
-  UtensilsCrossed,
-  Sparkles,
-  ArrowRight,
-} from "lucide-react";
 import FAQSection from "../components/FAQSection";
+import HotelCard from "../components/HotelCard";
 import { HotelFaqData } from "../data/faqData";
-import { getCloudinaryImageUrl } from "../utils/cloudinaryImage";
 import Reveal from "../components/Reveal";
 import SectionDivider from "../components/SectionDivider";
 import { siteConfig } from "../data/siteConfig";
+import { ArrowRight, BedDouble, Sparkles, UtensilsCrossed } from "lucide-react";
 
 export default function Hotel() {
   return (
@@ -86,109 +79,7 @@ export default function Hotel() {
         <div id="properties" className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12 scroll-mt-24">
           {ourHotelsData.map((hotel, index) => (
             <Reveal key={hotel.id} variant="arch" delay={index * 0.12} className="sm:last:col-span-2 sm:last:max-w-md sm:last:mx-auto lg:last:col-span-1 lg:last:max-w-none">
-            <div
-              className="group bg-white border border-[#E5DCC3] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col"
-            >
-              <div className="h-72 overflow-hidden relative">
-                <img
-                  src={getCloudinaryImageUrl(hotel.heroImage, 900)}
-                  alt={hotel.name}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy" decoding="async" width={1200} height={800} />
-
-                {hotel.category && <div className="absolute top-4 left-4">
-                  <span className="bg-white/95 px-3 py-1.5 text-xs font-medium tracking-wide text-[#1C1C1C] shadow-sm">
-                    {hotel.category}
-                  </span>
-                </div>}
-              </div>
-
-              <div className="p-6 flex-1 flex flex-col justify-between">
-                <div>
-                  {/* Issue #5 Fixed: Text size standardized to text-xs */}
-                  {hotel.location && <div className="flex items-center gap-1.5 mb-2">
-                    <MapPin className="w-3.5 h-3.5 text-[#D4AF37]" />
-                    <span className="text-xs uppercase tracking-wider text-[#D4AF37] font-semibold">
-                      {hotel.location}
-                    </span>
-                  </div>}
-
-                  {/* NAME */}
-                  <h3 className="text-2xl font-serif text-[#1C1C1C] mb-3">
-                    {hotel.name}
-                  </h3>
-
-                  <p className="text-sm text-[#1C1C1C]/70 leading-relaxed mb-6 line-clamp-2">
-                    {hotel.shortDescription}
-                  </p>
-
-                  {/* ACCOMMODATION & DINING STATS */}
-                  {(hotel.rooms || hotel.dining?.length > 0) && <div className="grid grid-cols-2 gap-3 mb-6">
-                    {hotel.rooms && <div className="border border-[#E5DCC3] p-3">
-                      <BedDouble className="w-4 h-4 text-[#D4AF37] mb-2" />
-                      <p className="text-xs uppercase tracking-wider text-[#1C1C1C]/50">
-                        Accommodation
-                      </p>
-                      <p className="text-sm font-medium mt-1 text-[#1C1C1C]">
-                        {hotel.rooms || "Details on enquiry"}
-                      </p>
-                    </div>}
-
-                    {hotel.dining?.length > 0 && <div className="border border-[#E5DCC3] p-3">
-                      <Sparkles className="w-4 h-4 text-[#D4AF37] mb-2" />
-                      <p className="text-xs uppercase tracking-wider text-[#1C1C1C]/50">
-                        Experiences
-                      </p>
-                      <p className="text-sm font-medium mt-1 text-[#1C1C1C]">
-                        {hotel.dining.length}
-                      </p>
-                    </div>}
-                  </div>}
-
-                  {/* RATING + PRICE */}
-                  {(hotel.rating != null && hotel.reviews != null || hotel.price > 0) && <div className="flex items-center justify-between mb-6">
-                    {hotel.rating != null && hotel.reviews != null && <div className="flex items-center gap-2">
-                      <div className="flex items-center gap-1 bg-[#1C1C1C] text-white px-2.5 py-1">
-                        <Star className="w-3 h-3 fill-[#D4AF37] text-[#D4AF37]" />
-                        <span className="text-xs font-semibold">
-                          {hotel.rating}
-                        </span>
-                      </div>
-                      <span className="text-xs text-[#1C1C1C]/60">
-                        {hotel.reviews} reviews
-                      </span>
-                    </div>}
-
-                    {hotel.price > 0 && <div className="text-right">
-                      <p className="text-xs uppercase tracking-wider text-[#1C1C1C]/50">
-                        Starting from
-                      </p>
-                      <p className="font-serif text-lg text-[#1C1C1C] font-medium">
-                        {hotel.currency}{hotel.price.toLocaleString("en-IN")}<span className="text-xs font-sans text-[#1C1C1C]/60 font-normal"> / night</span>
-                      </p>
-                    </div>}
-                  </div>}
-                </div>
-
-                {/* Issue #12 Fixed: Primary action hierarchy updated for 'Discover Hotel' */}
-                <div className="flex items-center justify-between gap-3 pt-2">
-                  <Link
-                    to={`/our-hotels/${hotel.slug}`}
-                    className="inline-flex items-center gap-2 bg-[#1C1C1C] text-white px-4 py-2.5 text-xs font-medium uppercase tracking-wider hover:bg-[#D4AF37] transition-colors"
-                  >
-                    Discover Hotel
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
-
-                  <Link
-                    to="/contact"
-                    className="border border-[#1C1C1C]/30 text-[#1C1C1C] px-4 py-2.5 text-xs font-medium uppercase tracking-wider hover:border-[#1C1C1C] hover:bg-[#1C1C1C]/5 transition-colors"
-                  >
-                    Enquire
-                  </Link>
-                </div>
-              </div>
-            </div>
+              <HotelCard hotel={hotel} />
             </Reveal>
           ))}
         </div>

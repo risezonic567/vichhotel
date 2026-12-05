@@ -3,50 +3,9 @@ import { ArrowUpRight, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import Reveal from './Reveal';
 import SectionTitle from './SectionTitle';
+import { getDestinations } from '../utils/slug';
 
-const destinations = [
-  {
-    name: 'Jim Corbett',
-    description:
-      'Safari mornings, birdsong and quiet evenings near Jim Corbett National Park. [Distance to park gate]',
-    to: '/our-hotels',
-  },
-  {
-    name: 'Manali',
-    description:
-      'Cool air, pine hills and snow on the peaks. Good for a long weekend or a proper break.',
-    to: '/our-hotels/sparklyn-view-manali',
-  },
-  {
-    name: 'Goa',
-    description:
-      'Private pool villas in Saligao, Assagao and Anjuna. Anjuna and Calangute beaches are close by.',
-    to: '/our-hotels/cielorra-villas-goa',
-  },
-  {
-    name: 'Jaipur',
-    description:
-      'Forts, palaces and bazaars full of colour. The Pink City keeps you busy.',
-    to: '/our-hotels',
-  },
-  {
-    name: 'Rishikesh',
-    description:
-      'Yoga by day, the Ganga in the evening. A slow, calm stay in the Himalayan foothills.',
-    to: '/our-hotels',
-  },
-  {
-    name: 'Bhimtal',
-    description: 'A lake, green hills, and not much else to worry about.',
-    to: '/our-hotels',
-  },
-  {
-    name: 'Dehradun',
-    description:
-      'A handy stop at the foothills, with an easy road on to Mussoorie.',
-    to: '/our-hotels',
-  },
-];
+const destinations = getDestinations();
 
 export default function WhereYouCanStayWithUs() {
   return (
@@ -69,7 +28,7 @@ export default function WhereYouCanStayWithUs() {
               delay={index * 0.06}
             >
               <Link
-                to={destination.to}
+                to={`/destinations/${destination.slug}`}
                 className="group flex h-full flex-col border border-[#D4AF37]/30 bg-[#FAF9F6] p-6 transition-colors hover:border-[#D4AF37] focus-visible:outline-[#D4AF37]"
               >
                 <div className="mb-4 flex items-center justify-between">
@@ -86,7 +45,7 @@ export default function WhereYouCanStayWithUs() {
                   {destination.name}
                 </h3>
                 <p className="text-sm leading-relaxed text-[#555]">
-                  {destination.description}
+                  {destination.shortDescription || `Explore Vicoh stays in ${destination.name}.`}
                 </p>
               </Link>
             </Reveal>

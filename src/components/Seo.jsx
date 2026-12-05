@@ -4,6 +4,13 @@ import { conferenceData, ourHotelsData, weddingsData } from '../data/hospitality
 import { blogData } from '../data/blogData';
 import { siteConfig } from '../data/siteConfig';
 import { getPageSchema } from '../data/pageSchemas';
+import { getDestinations } from '../utils/slug';
+
+const destinations = getDestinations();
+const destinationNames = destinations.map(({ name }) => name);
+const destinationTitleNames = destinations.slice(0, 3).map(({ name }) => name).join(', ');
+const destinationsPageTitle = `Vicoh Hotel Destinations | Hotels in ${destinationTitleNames}${destinationTitleNames ? ' & More' : 'India'}`;
+const destinationsPageDescription = `Explore Vicoh hotels and villas by destination, including ${destinationNames.join(', ')}. Pick a destination and book your stay.`;
 
 const PAGE_META = {
   '/': { title: 'Hotels and Resorts in India | Vicoh Hotel & Resorts', description: 'Book your stay with Vicoh Hotel & Resorts in Goa, Jaipur, Manali, Corbett, Udaipur and more. Explore our hotels across India for holidays and celebrations.' },
@@ -11,6 +18,8 @@ const PAGE_META = {
   '/about-us': { title: 'About Vicoh Hotel & Resorts | The Story Behind Your Stay', description: 'Get to know Vicoh Hotel & Resorts and our collection of stays across India, from hill escapes in Manali and Ranikhet to hotels in Goa, Jaipur and Udaipur.' },
 
   '/our-hotels': { title: 'Our Hotels in India | Explore Vicoh Hotel & Resorts', description: 'View all Vicoh hotels in Manali, Goa, Corbett, Jaipur, Udaipur, Delhi, Dehradun and Ranikhet. Compare destinations, choose your stay and plan your trip.' },
+
+  '/destinations': { title: destinationsPageTitle, description: destinationsPageDescription },
 
   '/weddings': { title: 'Destination Wedding Venues | Vicoh Hotel & Resorts', description: 'Plan your destination wedding with Vicoh Hotel & Resorts. Explore locations across India and share your dates and guest count with our team to get started.' },
 
@@ -33,13 +42,14 @@ export default function Seo() {
   const { pathname: currentPath } = useLocation();
   const pathname = currentPath.replace(/\/+$/, '') || '/';
   const slug = pathname.split('/').filter(Boolean).at(-1);
+  const destination = pathname.startsWith('/destinations/') && destinations.find((item) => item.slug === slug);
   const hotel = pathname.startsWith('/our-hotels/') && ourHotelsData.find((item) => item.slug === slug);
   const conference = pathname.startsWith('/conferences/') && conferenceData.find((item) => item.slug === slug);
   const wedding = pathname.startsWith('/weddings/') && weddingsData.find((item) => item.slug === slug);
   const blog = pathname.startsWith('/blog/') && blogData.find((item) => item.slug === slug);
   const dataPage = blog || hotel || conference || wedding;
-  const title = dataPage?.metaTitle || PAGE_META[pathname]?.title || 'Page Not Found | VICOH Hotel & Resorts';
-  const description = dataPage?.metaDescription || PAGE_META[pathname]?.description || 'The requested page could not be found on the VICOH Hotel & Resorts website.';
+  const title = dataPage?.metaTitle || destination?.metaTitle || (destination ? `Hotels in ${destination.name} | Vicoh Hotel & Resorts` : null) || PAGE_META[pathname]?.title || 'Page Not Found | VICOH Hotel & Resorts';
+  const description = dataPage?.metaDescription || destination?.metaDescription || (destination ? `Stay at Vicoh hotels in ${destination.name}. See rooms, facilities and rates, and send an enquiry for your dates.` : null) || PAGE_META[pathname]?.description || 'The requested page could not be found on the VICOH Hotel & Resorts website.';
   const canonical = blog?.canonical || `${siteConfig.domain}${pathname}`;
 
   useEffect(() => {

@@ -1,19 +1,13 @@
 import React from 'react';
 import { Phone, MessageCircle } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import Reveal from '../components/Reveal';
 import SectionDivider from '../components/SectionDivider';
 import EnquiryForm from '../components/EnquiryForm';
 import { siteConfig } from '../data/siteConfig';
+import { getDestinations } from '../utils/slug';
 
-const places = [
-  ['Goa', 'By the beach'],
-  ['Jim Corbett', 'Next to the forest'],
-  ['Manali', 'In the mountains'],
-  ['Bhimtal', 'Beside a quiet lake'],
-  ['Dehradun', 'Easy to get to'],
-  ['Jaipur', 'In the Pink City'],
-  ['Rishikesh', 'On the Ganga'],
-];
+const places = getDestinations();
 
 const nextSteps = [
   'Someone from our team reads your message.',
@@ -122,16 +116,18 @@ const Contact = () => (
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.25em] text-[#B8941F]">
             Find your kind of place
           </p>
-          <h2 className="font-serif text-3xl md:text-5xl">Our seven places</h2>
+          <h2 className="font-serif text-3xl md:text-5xl">Our Destinations</h2>
           <p className="mt-4 text-sm text-[#666]">
             Not sure where to go? Here&apos;s a quick idea of each.
           </p>
         </div>
         <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {places.map(([place, description]) => (
-            <li key={place} className="border-t border-[#E5DCC3] p-5">
-              <h3 className="font-serif text-xl">{place}</h3>
-              <p className="mt-2 text-sm text-[#666]">{description}</p>
+          {places.map((place) => (
+            <li key={place.slug} className="border-t border-[#E5DCC3] p-5">
+              <Link to={`/destinations/${place.slug}`} className="group">
+                <h3 className="font-serif text-xl transition-colors group-hover:text-[#D4AF37]">{place.name}</h3>
+                <p className="mt-2 text-sm text-[#666]">{place.shortDescription}</p>
+              </Link>
             </li>
           ))}
         </ul>

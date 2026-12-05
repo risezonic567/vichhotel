@@ -15,6 +15,7 @@ const exploreLinks = [
   { label: "Our Hotels", path: "/our-hotels" },
   { label: "Conferences", path: "/conferences" },
   { label: "Weddings", path: "/weddings" },
+  { label: "Destinations", path: "/destinations" },
   { label: "Offers", path: "/offers" },
   { label: "Blog", path: "/blog" },
   { label: "Contact Us", path: "/contact" },

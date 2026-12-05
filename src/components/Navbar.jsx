@@ -2,20 +2,14 @@ import React, { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ChevronDown, MapPin, ArrowRight } from "lucide-react";
-import { ourHotelsData } from "../data/hospitalityData"; // path apne project ke hisaab se
+import { getDestinations } from "../utils/slug";
 
-// ---------- data se automatic grouping ----------
-const groupedHotels = ourHotelsData.reduce((groups, hotel) => {
-  const key = hotel.destination || "More Hotels";
-  if (!groups[key]) groups[key] = [];
-  groups[key].push(hotel);
-  return groups;
-}, {});
-const hotelGroups = Object.entries(groupedHotels);
+const destinations = getDestinations();
 
 const navLinks = [
   { name: "About Us", path: "/about-us" },
   { name: "Our Hotels", path: "/our-hotels", hasDropdown: true },
+ 
   { name: "Conferences", path: "/conferences" },
   { name: "Weddings", path: "/weddings" },
   { name: "Offers", path: "/offers" },
@@ -75,10 +69,11 @@ const Navbar = () => {
   const [openMenuLocationKey, setOpenMenuLocationKey] = useState(null);
   const [hotelsMenuLocationKey, setHotelsMenuLocationKey] = useState(null);
   const [mobileHotelsOpen, setMobileHotelsOpen] = useState(false);
-  const [activeDestination, setActiveDestination] = useState(hotelGroups[0]?.[0]);
+  const [activeDestination, setActiveDestination] = useState(destinations[0]?.name);
 
   const mobileMenuOpen = openMenuLocationKey === location.key;
   const hotelsMenuOpen = hotelsMenuLocationKey === location.key;
+  const activeDestinationData = destinations.find((item) => item.name === activeDestination);
 
   const openHotelsMenu = () => setHotelsMenuLocationKey(location.key);
   const closeHotelsMenu = () => setHotelsMenuLocationKey(null);
@@ -196,19 +191,19 @@ const Navbar = () => {
                             <div className="flex">
                               {/* ---------- LEFT: destinations ---------- */}
                               <div className="w-[190px] lg:w-[230px] shrink-0 bg-white border-r border-[#D4AF37]/15 py-4 max-h-[70vh] overflow-y-auto">
-                                <p className="px-5 pb-2 text-[10px] font-bold uppercase tracking-[0.3em] text-[#D4AF37]">
+                                <Link to="/destinations" className="block px-5 pb-2 text-[10px] font-bold uppercase tracking-[0.3em] text-[#D4AF37] hover:text-[#1C1C1C]">
                                   Destinations
-                                </p>
+                                </Link>
 
-                                {hotelGroups.map(([destination, list]) => {
-                                  const isActiveDest = destination === activeDestination;
+                                {destinations.map((destination) => {
+                                  const isActiveDest = destination.name === activeDestination;
                                   return (
-                                    <button
-                                      key={destination}
-                                      type="button"
-                                      onMouseEnter={() => setActiveDestination(destination)}
-                                      onFocus={() => setActiveDestination(destination)}
-                                      onClick={() => setActiveDestination(destination)}
+                                    <Link
+                                      key={destination.slug}
+                                      to={`/destinations/${destination.slug}`}
+                                      onMouseEnter={() => setActiveDestination(destination.name)}
+                                      onFocus={() => setActiveDestination(destination.name)}
+                                      onClick={closeHotelsMenu}
                                       className={`w-full flex items-center gap-2.5 px-5 py-2.5 text-left border-l-2 transition-colors ${isActiveDest
                                           ? "bg-white border-[#D4AF37] text-[#B8921F]"
                                           : "border-transparent text-[#1C1C1C] hover:bg-white/70"
@@ -216,10 +211,10 @@ const Navbar = () => {
                                     >
                                       <MapPin className="w-3.5 h-3.5 shrink-0 text-[#D4AF37]" />
                                       <span className="flex-1 text-[12px] font-semibold uppercase tracking-[0.16em]">
-                                        {destination}
+                                        {destination.name}
                                       </span>
                                       <span className="text-[10px] text-[#1C1C1C]/40">
-                                        {list.length}
+                                        {destination.hotelCount}
                                       </span>
                                       <ArrowRight
                                         className={`w-3.5 h-3.5 transition-all duration-200 ${isActiveDest
@@ -227,7 +222,7 @@ const Navbar = () => {
                                             : "opacity-0 -translate-x-1"
                                           }`}
                                       />
-                                    </button>
+                                    </Link>
                                   );
                                 })}
                               </div>
@@ -242,18 +237,18 @@ const Navbar = () => {
                                 >
                                   <div className="flex items-end justify-between mb-4 pb-3 border-b border-[#D4AF37]/25">
                                     <p className="text-lg font-semibold text-[#1C1C1C]">
-                                      {activeDestination}
+                                      {activeDestinationData?.name}
                                     </p>
                                     <p className="text-[11px] uppercase tracking-[0.2em] text-[#1C1C1C]/50">
-                                      {(groupedHotels[activeDestination] || []).length}{" "}
-                                      {(groupedHotels[activeDestination] || []).length === 1
+                                      {activeDestinationData?.hotelCount || 0}{" "}
+                                      {activeDestinationData?.hotelCount === 1
                                         ? "stay"
                                         : "stays"}
                                     </p>
                                   </div>
 
                                   <ul className="grid grid-cols-1 lg:grid-cols-2 gap-x-4 gap-y-1">
-                                    {(groupedHotels[activeDestination] || []).map((hotel) => (
+                                    {(activeDestinationData?.hotels || []).map((hotel) => (
                                       <li key={hotel.slug}>
                                         <Link
                                           to={`/our-hotels/${hotel.slug}`}
@@ -394,16 +389,20 @@ const Navbar = () => {
                                 className="overflow-hidden"
                               >
                                 <div className="pb-3">
-                                  {hotelGroups.map(([destination, list]) => (
-                                    <div key={destination} className="pt-4">
+                                  {destinations.map((destination) => (
+                                    <div key={destination.slug} className="pt-4">
                                       <div className="flex items-center gap-2 mb-1">
                                         <MapPin className="w-3 h-3 text-[#D4AF37]" />
-                                        <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#D4AF37]">
-                                          {destination}
-                                        </p>
+                                        <Link
+                                          to={`/destinations/${destination.slug}`}
+                                          onClick={() => setOpenMenuLocationKey(null)}
+                                          className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#D4AF37]"
+                                        >
+                                          {destination.name}
+                                        </Link>
                                       </div>
 
-                                      {list.map((hotel) => (
+                                      {destination.hotels.map((hotel) => (
                                         <Link
                                           key={hotel.slug}
                                           to={`/our-hotels/${hotel.slug}`}

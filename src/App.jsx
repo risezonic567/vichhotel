@@ -19,6 +19,8 @@ const WeddingDetails = lazy(() => import('./pages/WeddingDetails'));
 const Contact = lazy(() => import('./pages/Contact'));
 const HotelDetails = lazy(() => import('./pages/HotelDetails'));
 const Hotel = lazy(() => import('./pages/Hotel'));
+const Destinations = lazy(() => import('./pages/Destinations'));
+const Destination = lazy(() => import('./pages/Destination'));
 const Conferences = lazy(() => import('./pages/Conferences'));
 const ConferenceDetails = lazy(() => import('./pages/ConferenceDetails'));
 
@@ -50,6 +52,8 @@ export default function App() {
 
             <Route path="/our-hotels" element={<Hotel />} />
             <Route path="/our-hotels/:slug" element={<HotelDetails />} />
+            <Route path="/destinations" element={<Destinations />} />
+            <Route path="/destinations/:slug" element={<Destination />} />
 
             <Route path="/conferences" element={<Conferences />} />
             <Route path="/conferences/:slug" element={<ConferenceDetails />} />

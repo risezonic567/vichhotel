@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { siteConfig } from '../data/siteConfig';
+import { getDestinations } from '../utils/slug';
 
 const enquiryTypes = [
   'A stay',
@@ -9,14 +11,8 @@ const enquiryTypes = [
 ];
 
 const destinations = [
-  'Goa',
-  'Jim Corbett',
-  'Manali',
-  'Bhimtal',
-  'Dehradun',
-  'Jaipur',
-  'Rishikesh',
-  "Haven't decided",
+  ...getDestinations().map(({ name, slug }) => ({ name, slug })),
+  { name: "Haven't decided", slug: null },
 ];
 
 const EnquiryForm = () => {
@@ -100,21 +96,25 @@ const EnquiryForm = () => {
         <fieldset>
           <legend className="mb-4 font-serif text-xl">Which place?</legend>
           <div className="flex flex-wrap gap-2">
-            {destinations.map((destination) => (
-              <label
-                key={destination}
-                className={chipClass(selectedDestinations.includes(destination))}
-              >
-                <input
-                  type="checkbox"
-                  name="destinations"
-                  value={destination}
-                  checked={selectedDestinations.includes(destination)}
-                  onChange={() => toggleDestination(destination)}
-                  className="sr-only"
-                />
-                {destination}
-              </label>
+            {destinations.map(({ name, slug }) => (
+              <div key={name} className="flex items-center gap-2">
+                <label className={chipClass(selectedDestinations.includes(name))}>
+                  <input
+                    type="checkbox"
+                    name="destinations"
+                    value={name}
+                    checked={selectedDestinations.includes(name)}
+                    onChange={() => toggleDestination(name)}
+                    className="sr-only"
+                  />
+                  {name}
+                </label>
+                {slug && (
+                  <Link to={`/destinations/${slug}`} className="text-[10px] uppercase tracking-wider text-[#B8941F] underline underline-offset-2">
+                    Explore
+                  </Link>
+                )}
+              </div>
             ))}
           </div>
         </fieldset>
