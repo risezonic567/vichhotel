@@ -450,15 +450,109 @@ const hotelsPageSchema = {
 
 };
 
+const aboutPageSchema = {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "AboutPage",
+"@id": "https://vicohhotel.com/about-us#webpage",
+"url": "https://vicohhotel.com/about-us",
+"name": "About Vicoh Hotel & Resorts | The Story Behind Your Stay",
+"description": "Get to know Vicoh Hotel & Resorts and our collection of stays across India, from hill escapes in Manali and Ranikhet to hotels in Goa, Jaipur and Udaipur.",
+"inLanguage": "en-IN",
+"isPartOf": { "@id": "https://vicohhotel.com/#website" },
+"about": { "@id": "https://vicohhotel.com/#organization" },
+"mainEntity": { "@id": "https://vicohhotel.com/#organization" },
+"breadcrumb": { "@id": "https://vicohhotel.com/about-us#breadcrumb" }
+},
+{
+"@type": "BreadcrumbList",
+"@id": "https://vicohhotel.com/about-us#breadcrumb",
+"itemListElement": [
+{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vicohhotel.com/" },
+{ "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://vicohhotel.com/about-us" }
+]
+},
+{
+"@type": "WebSite",
+"@id": "https://vicohhotel.com/#website",
+"url": "https://vicohhotel.com/",
+"name": "VICOH Hotel & Resorts",
+"inLanguage": "en-IN",
+"publisher": { "@id": "https://vicohhotel.com/#organization" }
+},
+{
+"@type": "Hotel",
+"@id": "https://vicohhotel.com/#organization",
+"name": "VICOH Hotel & Resorts",
+"alternateName": "Vicoh Hotel",
+"url": "https://vicohhotel.com/",
+"logo": {
+"@type": "ImageObject",
+"@id": "https://vicohhotel.com/#logo",
+"url": "https://vicohhotel.com/images/logo/logo.webp",
+"contentUrl": "https://vicohhotel.com/images/logo/logo.webp",
+"width": 170,
+"height": 192,
+"caption": "VICOH Hotel & Resorts"
+},
+"image": "https://vicohhotel.com/images/Banner/homepagebanner.webp",
+"description": "VICOH Hotel & Resorts runs hotels, resorts and private pool villas across India, with stays in Manali, Goa, Jim Corbett, Jaipur, Udaipur, Delhi, Dehradun and Ranikhet.",
+"telephone": "+91-93105-40905",
+"email": "book@vicohhotel.com",
+"address": {
+"@type": "PostalAddress",
+"streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No. 3, Palam Dwarka Road",
+"addressLocality": "Delhi",
+"addressRegion": "Delhi",
+"postalCode": "110045",
+"addressCountry": "IN"
+},
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": 28.58868005275443,
+"longitude": 77.08253479255086
+},
+"hasMap": "https://www.google.com/maps/search/?api=1&query=RZ11%2FD%2C%20Palam%20Dwarka%20Road%2C%20Delhi%20110045",
+"areaServed": [
+{ "@type": "City", "name": "Manali" },
+{ "@type": "City", "name": "Goa" },
+{ "@type": "City", "name": "Jim Corbett" },
+{ "@type": "City", "name": "Jaipur" },
+{ "@type": "City", "name": "Udaipur" },
+{ "@type": "City", "name": "Delhi" },
+{ "@type": "City", "name": "Dehradun" },
+{ "@type": "City", "name": "Ranikhet" }
+],
+"contactPoint": {
+"@type": "ContactPoint",
+"telephone": "+91-93105-40905",
+"email": "book@vicohhotel.com",
+"contactType": "reservations",
+"areaServed": "IN",
+"availableLanguage": ["English", "Hindi"]
+},
+"sameAs": [
+"https://www.instagram.com/vicohhotels/",
+"https://in.pinterest.com/vicohhotelsresorts/",
+"https://www.youtube.com/@VicohHotelsResorts",
+"https://www.facebook.com/vicohhotelsresorts"
+]
+}
+]
+};
+
 // Add each route's JSON-LD object here when its page-specific schema is ready.
 // Example: '/about-us': { '@context': 'https://schema.org', '@type': 'AboutPage', ... }
 // Detail pages can use their full pathname, e.g. '/our-hotels/sparklyn-view-manali'.
 
 export const pageSchemas = {
   '/': homePageSchema,
+  '/about-us': aboutPageSchema,
   '/our-hotels': hotelsPageSchema,
 };
 
 export function getPageSchema(pathname) {
   return pageSchemas[pathname] ?? null;
 }
+

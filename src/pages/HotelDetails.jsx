@@ -630,16 +630,15 @@ const HotelDetails = () => {
                   //   className="w-full h-[300px] object-cover"
                   // decoding="async" loading="lazy" width={1200} height={800} />
 
-                  <Reveal key={index} variant="arch" delay={index * 0.12}>
+                  <Reveal key={index} variant="arch" delay={index * 0.12} className="group block">
                     <LazyLoadImage
                       src={getCloudinaryImageUrl(image, 900)}
                       alt={`${hotel.name} ${index + 1}`}
                       effect="blur"
-                      className="w-full h-[300px]  object-cover"
+                      wrapperClassName="block w-full h-[300px] overflow-hidden"
+                      className="w-full h-[300px] object-cover transition-transform duration-500 group-hover:scale-105"
                       loading="lazy"
                       decoding="async"
-                      width={1200}
-                      height={800}
                     />
                   </Reveal>
 

@@ -75,7 +75,6 @@ const Footer = () => {
           </ul>
         </div>
 
-        {/* Concierge */}
         <div>
           <h4 className={headingClass}>Hotel Concierge</h4>
 

@@ -3,6 +3,8 @@ export const destinationsData = {
   manali: {
     name: "Manali",
     slug: "manali",
+    // TODO: review content
+    introHeading: "Mountains, Snow and Slow Mornings",
     heroImage: "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto/v1790580914/room6.jpg",
     shortDescription: "Cool mountain air, forest walks and views of the Himalayas make Manali a good place to slow down.",
     description: [
@@ -31,6 +33,8 @@ export const destinationsData = {
   goa: {
     name: "Goa",
     slug: "goa",
+    // TODO: review content
+    introHeading: "Sun, Sand and Serenity",
     heroImage: "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto/v1791546574/44.jpg",
     shortDescription: "A coastal break with beach days, local food and time to explore Goa at your own pace.",
     description: [
@@ -59,6 +63,8 @@ export const destinationsData = {
   corbett: {
     name: "Corbett",
     slug: "corbett",
+    // TODO: review content
+    introHeading: "Forest, Wildlife and Open Skies",
     heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1795513464/P1099842.jpg",
     shortDescription: "Forest landscapes and wildlife experiences make the Corbett region a change of pace from the city.",
     description: [
@@ -87,6 +93,8 @@ export const destinationsData = {
   jaipur: {
     name: "Jaipur",
     slug: "jaipur",
+    // TODO: review content
+    introHeading: "Forts, Palaces and the Pink City",
     heroImage: "",
     shortDescription: "Forts, palaces and busy bazaars give Jaipur its distinct rhythm.",
     description: [
@@ -115,6 +123,8 @@ export const destinationsData = {
   udaipur: {
     name: "Udaipur",
     slug: "udaipur",
+    // TODO: review content
+    introHeading: "Lakes, Palaces and Calm Evenings",
     heroImage: "",
     shortDescription: "Lakes, old streets and palace architecture make Udaipur a relaxed city break.",
     description: [
@@ -143,6 +153,8 @@ export const destinationsData = {
   delhi: {
     name: "Delhi",
     slug: "delhi",
+    // TODO: review content
+    introHeading: "History, Food and Busy Streets",
     heroImage: "",
     shortDescription: "Historic landmarks, neighbourhood markets and a fast-moving city make Delhi a varied city break.",
     description: [
@@ -171,6 +183,8 @@ export const destinationsData = {
   dehradun: {
     name: "Dehradun",
     slug: "dehradun",
+    // TODO: review content
+    introHeading: "Green Hills and Easy Escapes",
     heroImage: "",
     shortDescription: "A relaxed city at the foothills, with green spaces and day trips into the hills nearby.",
     description: [
@@ -199,6 +213,8 @@ export const destinationsData = {
   ranikhet: {
     name: "Ranikhet",
     slug: "ranikhet",
+    // TODO: review content
+    introHeading: "Pine Forests and Quiet Hills",
     heroImage: "",
     shortDescription: "Pine forests, mountain air and open views make Ranikhet a quiet hill escape.",
     description: [

@@ -30,6 +30,7 @@ import { getCloudinaryImageUrl } from '../utils/cloudinaryImage';
 import FAQSection from '../components/FAQSection';
 import { HomeFaqData } from '../data/faqData';
 import SectionDivider from '../components/SectionDivider';
+import { getDestinations } from '../utils/slug';
 
 // Framer Motion Animation Variants
 const fadeInUp = {
@@ -189,8 +190,28 @@ export default function Home() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // TODO: connect to booking/enquiry
+    const searchParams = new URLSearchParams();
+    const formatQueryDate = (date) => {
+      if (!date) return '';
+      const year = date.getFullYear();
+      const month = String(date.getMonth() + 1).padStart(2, '0');
+      const day = String(date.getDate()).padStart(2, '0');
+      return `${year}-${month}-${day}`;
+    };
+
+    if (formData.checkIn) searchParams.set('checkin', formatQueryDate(formData.checkIn));
+    if (formData.checkOut) searchParams.set('checkout', formatQueryDate(formData.checkOut));
+    if (formData.adults != null) searchParams.set('adults', String(formData.adults));
+    if (formData.children != null) searchParams.set('children', String(formData.children));
+    if (formData.rooms != null) searchParams.set('rooms', String(formData.rooms));
+
+    const query = searchParams.toString();
+    navigate(`/destinations/${formData.destination}${query ? `?${query}` : ''}`);
   };
+
+  const destinations = getDestinations().sort((a, b) =>
+    a.name.localeCompare(b.name, undefined, { sensitivity: 'base' })
+  );
 
   const featuredHotel = ourHotelsData.find(
     (hotel) => hotel.slug === "sparklyn-view-manali"
@@ -213,7 +234,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
             src="/images/Sunset Infinity Pool Retreat (1).png"
-           
+
             sizes="100vw"
             alt=""
             fetchPriority="high"
@@ -265,17 +286,22 @@ export default function Home() {
                 <div className="lg:col-span-4 px-3 h-12 flex flex-col justify-center">
                   <label className="text-[11px] font-semibold tracking-wider uppercase text-[#D4AF37] mb-0.5 flex items-center gap-1.5 leading-none">
                     <MapPin className="w-3.5 h-3.5 text-[#D4AF37]" />
-                    City / Hotel / Area
+                    Destination
                   </label>
-                  <input
-                    type="text"
+                  <select
                     name="destination"
                     value={formData.destination}
                     onChange={(e) => setFormData({ ...formData, destination: e.target.value })}
-                    placeholder="Where are you going?"
                     required
-                    className="w-full bg-transparent text-gray-900 placeholder-gray-400 font-serif text-sm sm:text-base border-none p-0 leading-tight"
-                  />
+                    className={`w-full bg-transparent ${formData.destination ? 'text-gray-900' : 'text-gray-400'} font-serif text-sm sm:text-base border-none p-0 leading-tight cursor-pointer focus:outline-none`}
+                  >
+                    <option value="" disabled>Select Destination</option>
+                    {destinations.map((destination) => (
+                      <option key={destination.slug} value={destination.slug}>
+                        {destination.name}
+                      </option>
+                    ))}
+                  </select>
                 </div>
 
                 <div
@@ -658,35 +684,36 @@ export default function Home() {
           {weddingsData.slice(0, 3).map((sourceWedding, weddingIndex) => {
             const wedding = { ...sourceWedding, ...homeWeddingCopy[weddingIndex] };
             return (
-            <motion.div
-              key={wedding.id}
-              variants={itemVariants}
-              whileHover={{ y: -6 }}
-              className="group bg-white border border-[#E5DCC3] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300"
-            >
-              <div className="h-64 overflow-hidden relative">
-                <img
-                  src={wedding.heroImage}
-                  alt={wedding.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width={1200} height={800} />
-              </div>
-              <div className="p-6">
-                <span className="text-[10px] uppercase tracking-widest text-[#D4AF37] font-semibold block mb-1">
-                  {wedding.destination}
-                </span>
-                <h3 className="text-lg font-serif text-[#1C1C1C] mb-3">{wedding.title}</h3>
-                <p className="text-xs text-[#555] leading-relaxed mb-6 line-clamp-2">
-                  {wedding.shortDesc}
-                </p>
-                <Link
-                  to={`/weddings/${wedding.slug}`}
-                  className="text-xs uppercase tracking-widest text-[#1C1C1C] cursor-pointer font-semibold border-b border-[#1C1C1C] pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors inline-block"
-                >
-                  Explore Package {'\u2192'}
-                </Link>
-              </div>
-            </motion.div>
-          ); })}
+              <motion.div
+                key={wedding.id}
+                variants={itemVariants}
+                whileHover={{ y: -6 }}
+                className="group bg-white border border-[#E5DCC3] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300"
+              >
+                <div className="h-64 overflow-hidden relative">
+                  <img
+                    src={wedding.heroImage}
+                    alt={wedding.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width={1200} height={800} />
+                </div>
+                <div className="p-6">
+                  <span className="text-[10px] uppercase tracking-widest text-[#D4AF37] font-semibold block mb-1">
+                    {wedding.destination}
+                  </span>
+                  <h3 className="text-lg font-serif text-[#1C1C1C] mb-3">{wedding.title}</h3>
+                  <p className="text-xs text-[#555] leading-relaxed mb-6 line-clamp-2">
+                    {wedding.shortDesc}
+                  </p>
+                  <Link
+                    to={`/weddings/${wedding.slug}`}
+                    className="text-xs uppercase tracking-widest text-[#1C1C1C] cursor-pointer font-semibold border-b border-[#1C1C1C] pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors inline-block"
+                  >
+                    Explore Package {'\u2192'}
+                  </Link>
+                </div>
+              </motion.div>
+            );
+          })}
         </motion.div>
       </section>
 

@@ -7,20 +7,20 @@ import SectionTitle from '../../components/SectionTitle';
 const testimonials = [
 {
   id: 't-1',
-  quote: "Our family stayed at Vicoh Hotel for a wedding in the city and the team took care of everything. Rooms were ready on time and every guest felt looked after.",
-  author: "Ananya & Rohan Mehta",
-  location: "Jaipur, India"
+  quote: "We stayed three nights Vicoh Hotel for a wedding in the city and honestly didn't want to leave. The room was spotless, the bed was super comfortable, and everything matched the photos. It's the little things that stood out, likethe fresh towels, thoughtful room arrangement, and how welcoming everything felt. We'd love to come back for another stay.",
+  author: "Preeti & Rohan",
+  location: "Goa , India"
 },
 {
   id: 't-2',
-  quote: "We hosted our team here for a two-day business visit. Check-in was smooth, the rooms were clean and comfortable, and the staff was always quick to help.",
-  author: "Vikram Singhania",
-  location: "Director, Tech Horizon, Delhi"
+  quote: "I travel for work often, and it's rare to find a place that gets the small things right. The staff arranged an early breakfast before my morning meetings without any fuss, and the desk in the room was a real plus. It made a busy 5 day trip much easier.",
+  author: "Manuj Tripati",
+  location: "Udaipur"
 },
 {
   id: 't-3',
-  quote: "A warm, comfortable stay with thoughtful service. The staff remembered our preferences and made the whole trip feel easy.",
-  author: "Priya & Arjun Nair",
+  quote: "We traveled with the whole family and the stay was easy from start to finish. The rooms were roomy and clean, and the team was patient and kind to the little ones. We came back from our days out to a calm, comfortable place, which is exactly what we needed.",
+  author: "Richa Sehgal & Avinash Mehta ",
   location: "Bengaluru, India"
 }
 ];

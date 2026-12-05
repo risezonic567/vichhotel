@@ -9,7 +9,6 @@ const destinations = getDestinations();
 const navLinks = [
   { name: "About Us", path: "/about-us" },
   { name: "Our Hotels", path: "/our-hotels", hasDropdown: true },
- 
   { name: "Conferences", path: "/conferences" },
   { name: "Weddings", path: "/weddings" },
   { name: "Offers", path: "/offers" },
@@ -136,8 +135,8 @@ const Navbar = () => {
               const isActive = isLinkActive(link.path);
 
               const linkClass = `text-[12px] lg:text-xs font-semibold uppercase tracking-[0.16em] lg:tracking-[0.18em] transition-colors duration-300 relative py-2 whitespace-nowrap inline-flex items-center gap-1 ${isActive
-                  ? "text-[#D4AF37]"
-                  : "text-[#1C1C1C] hover:text-[#D4AF37]"
+                ? "text-[#D4AF37]"
+                : "text-[#1C1C1C] hover:text-[#D4AF37]"
                 }`;
 
               const activeLine = isActive && (
@@ -205,8 +204,8 @@ const Navbar = () => {
                                       onFocus={() => setActiveDestination(destination.name)}
                                       onClick={closeHotelsMenu}
                                       className={`w-full flex items-center gap-2.5 px-5 py-2.5 text-left border-l-2 transition-colors ${isActiveDest
-                                          ? "bg-white border-[#D4AF37] text-[#B8921F]"
-                                          : "border-transparent text-[#1C1C1C] hover:bg-white/70"
+                                        ? "bg-white border-[#D4AF37] text-[#B8921F]"
+                                        : "border-transparent text-[#1C1C1C] hover:bg-white/70"
                                         }`}
                                     >
                                       <MapPin className="w-3.5 h-3.5 shrink-0 text-[#D4AF37]" />
@@ -218,8 +217,8 @@ const Navbar = () => {
                                       </span>
                                       <ArrowRight
                                         className={`w-3.5 h-3.5 transition-all duration-200 ${isActiveDest
-                                            ? "opacity-100 translate-x-0"
-                                            : "opacity-0 -translate-x-1"
+                                          ? "opacity-100 translate-x-0"
+                                          : "opacity-0 -translate-x-1"
                                           }`}
                                       />
                                     </Link>
@@ -353,8 +352,8 @@ const Navbar = () => {
                 {navLinks.map((link, index) => {
                   const isActive = isLinkActive(link.path);
                   const itemClass = `flex items-center justify-between py-4 border-b border-white/10 text-xs sm:text-sm uppercase tracking-[0.18em] sm:tracking-[0.2em] transition-colors duration-300 ${isActive
-                      ? "text-[#D4AF37]"
-                      : "text-white/85 hover:text-[#D4AF37]"
+                    ? "text-[#D4AF37]"
+                    : "text-white/85 hover:text-[#D4AF37]"
                     }`;
 
                   return (

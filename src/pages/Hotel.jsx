@@ -15,13 +15,13 @@ export default function Hotel() {
     <div className="bg-[#FAF9F6] text-[#1C1C1C]">
 
       {/* ================= HERO ================= */}
-     <section
-          className="relative md:h-[550px] min-h-[65vh] flex items-center justify-center overflow-hidden bg-fixed bg-center bg-cover"
-          style={{
-            backgroundImage:
-              "url('/images/Banner/Vicoh Our hotel banner.webp')",
-          }}
-        >
+      <section
+        className="relative md:h-[550px] min-h-[65vh] flex items-center justify-center overflow-hidden bg-fixed bg-center bg-cover"
+        style={{
+          backgroundImage:
+            "url('/images/Banner/Vicoh Our hotel banner.webp')",
+        }}
+      >
         {/* <img
           src="/images/Banner/Vicoh Our hotel banner.webp"
           alt="Vicoh Hotels"
@@ -35,16 +35,15 @@ export default function Hotel() {
           </p>
 
           <h1 className="font-serif text-5xl md:text-7xl font-light mb-6">
-           Our Hotels Across India
+            Our Hotels Across India
           </h1>
 
           <p className="text-white text-[20px] max-w-2xl mx-auto leading-relaxed  font-light">
-           Vicoh hotels in India, from Himalayan hill stations to private pool villas in North Goa. Eight destinations, one team, and a stay that fits your trip.
+            Vicoh hotels in India, from Himalayan hill stations to private pool villas in North Goa. Eight destinations, one team, and a stay that fits your trip.
           </p>
         </div>
       </section>
 
-      {/* ================= COLLECTION INTRO ================= */}
       <SectionDivider variant="doors" />
       <Reveal as="section" variant="doors" className="py-20 px-6 md:px-12">
         <div className="max-w-4xl mx-auto text-center">
@@ -54,7 +53,7 @@ export default function Hotel() {
           </p>
 
           <h2 className="font-serif text-3xl md:text-5xl font-light mb-6 text-[#1C1C1C]">
-           One Brand, Eight Very Different Trips
+            One Brand, Eight Very Different Trips
           </h2>
 
           <p className="text-[#1C1C1C]/70 leading-relaxed text-base sm:text-lg font-light mb-4">
@@ -133,7 +132,7 @@ export default function Hotel() {
                 to="/our-hotels#properties"
                 className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
               >
-              Ranikhet
+                Ranikhet
               </Link>
               , for pine forests and a slow pace.
             </li>
@@ -189,41 +188,41 @@ export default function Hotel() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {/* Issue #9 Fixed: Added min-h-[3rem] for equal height heading alignment */}
             <Reveal variant="arch" delay={0}>
-            <div className="text-center border border-[#E5DCC3] p-8 flex flex-col items-center">
-              <BedDouble className="w-8 h-8 text-[#D4AF37] mx-auto mb-5" />
-              <h3 className="font-serif text-xl mb-3 min-h-[3rem] flex items-center justify-center text-[#1C1C1C]">
-                Stays That Match the Place
-              </h3>
-              <p className="text-sm text-[#1C1C1C]/70 leading-relaxed font-light">
-                We don't make every property look the same. A pool villa in Goa and a mountain stay in Manali are built for different trips, so we run them differently.
-              </p>
-            </div>
+              <div className="text-center border border-[#E5DCC3] p-8 flex flex-col items-center">
+                <BedDouble className="w-8 h-8 text-[#D4AF37] mx-auto mb-5" />
+                <h3 className="font-serif text-xl mb-3 min-h-[3rem] flex items-center justify-center text-[#1C1C1C]">
+                  Stays That Match the Place
+                </h3>
+                <p className="text-sm text-[#1C1C1C]/70 leading-relaxed font-light">
+                  We don't make every property look the same. A pool villa in Goa and a mountain stay in Manali are built for different trips, so we run them differently.
+                </p>
+              </div>
             </Reveal>
 
             <Reveal variant="arch" delay={0.12}>
-            <div className="text-center border border-[#E5DCC3] p-8 flex flex-col items-center">
-              <UtensilsCrossed className="w-8 h-8 text-[#D4AF37] mx-auto mb-5" />
-              <h3 className="font-serif text-xl mb-3 min-h-[3rem] flex items-center justify-center text-[#1C1C1C]">
-                Food Your Way
-              </h3>
-              <p className="text-sm text-[#1C1C1C]/70 leading-relaxed font-light">
-                At our Goa villas, you can ask for a private chef and a poolside barbecue evening. At our other properties, meals are served on site, and our team can suggest good local places to eat.
-              </p>
-            </div>
+              <div className="text-center border border-[#E5DCC3] p-8 flex flex-col items-center">
+                <UtensilsCrossed className="w-8 h-8 text-[#D4AF37] mx-auto mb-5" />
+                <h3 className="font-serif text-xl mb-3 min-h-[3rem] flex items-center justify-center text-[#1C1C1C]">
+                  Food Your Way
+                </h3>
+                <p className="text-sm text-[#1C1C1C]/70 leading-relaxed font-light">
+                  At our Goa villas, you can ask for a private chef and a poolside barbecue evening. At our other properties, meals are served on site, and our team can suggest good local places to eat.
+                </p>
+              </div>
             </Reveal>
 
             <Reveal variant="arch" delay={0.24}>
-            <div className="text-center border border-[#E5DCC3] p-8 flex flex-col items-center">
-              <Sparkles className="w-8 h-8 text-[#D4AF37] mx-auto mb-5" />
-              <h3 className="font-serif text-xl mb-3 min-h-[3rem] flex items-center justify-center text-[#1C1C1C]">
-                Someone Picks Up
-              </h3>
-              <p className="text-sm text-[#1C1C1C]/70 leading-relaxed font-light">
-                Got a question before you book, or a problem during your stay? Call or message us on{' '}
-                <a href="tel:+919310540905" className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]">+91 93105 40905</a>{' '}
-                <a href={siteConfig.whatsapp} className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]">(phone / WhatsApp)</a>.
-              </p>
-            </div>
+              <div className="text-center border border-[#E5DCC3] p-8 flex flex-col items-center">
+                <Sparkles className="w-8 h-8 text-[#D4AF37] mx-auto mb-5" />
+                <h3 className="font-serif text-xl mb-3 min-h-[3rem] flex items-center justify-center text-[#1C1C1C]">
+                  Someone Picks Up
+                </h3>
+                <p className="text-sm text-[#1C1C1C]/70 leading-relaxed font-light">
+                  Got a question before you book, or a problem during your stay? Call or message us on{' '}
+                  <a href="tel:+919310540905" className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]">+91 93105 40905</a>{' '}
+                  <a href={siteConfig.whatsapp} className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]">(phone / WhatsApp)</a>.
+                </p>
+              </div>
             </Reveal>
           </div>
         </div>

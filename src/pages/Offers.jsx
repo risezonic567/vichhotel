@@ -316,7 +316,7 @@ const Offers = () => {
 
           <p className="text-sm text-[#666] leading-7 mt-5 mb-8">
             Explore our hotels, discover your perfect stay and experience
-            the distinctive hospitality of Vicoh.
+            the distinctive Hotel of Vicoh.
           </p>
 
           <Link

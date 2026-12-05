@@ -82,35 +82,39 @@ export default function Destination() {
         </div>
       </section>
 
-      {hasDestinationContent && (
-        <>
-          <SectionDivider variant="doors" />
-          <Reveal as="section" variant="doors" className="px-6 py-20 md:px-12">
-            <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-3">
-              <div className="space-y-5 lg:col-span-2">
-                {destinationCopy.description?.map((paragraph) => (
-                  <p key={paragraph} className="text-base leading-8 text-[#1C1C1C]/70">
-                    {paragraph}
-                  </p>
-                ))}
-              </div>
-              {quickFacts.length > 0 && (
-                <aside className="h-fit border border-[#D4AF37]/30 bg-white p-7">
-                  <h2 className="mb-6 font-serif text-2xl">Quick Facts</h2>
-                  <dl className="space-y-5">
-                    {quickFacts.map(({ label, value }) => (
-                      <div key={label}>
-                        <dt className="mb-1 text-[10px] uppercase tracking-widest text-black/45">{label}</dt>
-                        <dd className="text-sm leading-relaxed">{value}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                </aside>
-              )}
+      <SectionDivider variant="doors" />
+      <Reveal as="section" variant="doors" className="px-6 py-20 md:px-12">
+        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-3">
+          <div className="space-y-5 lg:col-span-2">
+            <div className="mb-8">
+              <p className="mb-3 text-xs uppercase tracking-[0.25em] text-[#666]">
+                DISCOVER <span className="font-bold text-[#1C1C1C]">{name}</span>
+              </p>
+              <h2 className="font-serif text-3xl font-normal tracking-wide text-[#1C1C1C] md:text-5xl">
+                {destinationCopy?.introHeading || `Stay in ${name}`}
+              </h2>
             </div>
-          </Reveal>
-        </>
-      )}
+            {destinationCopy?.description?.map((paragraph) => (
+              <p key={paragraph} className="text-base leading-8 text-[#1C1C1C]/70">
+                {paragraph}
+              </p>
+            ))}
+          </div>
+          {quickFacts.length > 0 && (
+            <aside className="h-fit border border-[#D4AF37]/30 bg-white p-7">
+              <h2 className="mb-6 font-serif text-2xl">Quick Facts</h2>
+              <dl className="space-y-5">
+                {quickFacts.map(({ label, value }) => (
+                  <div key={label}>
+                    <dt className="mb-1 text-[10px] uppercase tracking-widest text-black/45">{label}</dt>
+                    <dd className="text-sm leading-relaxed">{value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </aside>
+          )}
+        </div>
+      </Reveal>
 
       <SectionDivider variant="arch" />
       <Reveal as="section" variant="arch" className="px-6 pb-20 md:px-12">

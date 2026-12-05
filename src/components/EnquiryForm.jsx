@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import emailjs from '@emailjs/browser';
 import { siteConfig } from '../data/siteConfig';
 import { getDestinations } from '../utils/slug';
 
@@ -15,16 +16,13 @@ const destinations = [
   { name: "Haven't decided", slug: null },
 ];
 
+const emptyForm = { name: '', email: '', phone: '', message: '' };
+
 const EnquiryForm = () => {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    phone: '',
-    message: '',
-  });
+  const [formData, setFormData] = useState(emptyForm);
   const [enquiryType, setEnquiryType] = useState('');
   const [selectedDestinations, setSelectedDestinations] = useState([]);
-  const [emailNotice, setEmailNotice] = useState(false);
+  const [status, setStatus] = useState('idle'); 
 
   const handleChange = (event) => {
     setFormData((current) => ({ ...current, [event.target.name]: event.target.value }));
@@ -43,25 +41,41 @@ const EnquiryForm = () => {
     });
   };
 
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
     event.preventDefault();
-    const details = [
-      `Name: ${formData.name}`,
-      `Email: ${formData.email}`,
-      `Phone: ${formData.phone || 'Not provided'}`,
-      `Enquiry: ${enquiryType || 'Not specified'}`,
-      `Places: ${selectedDestinations.join(', ') || 'Not specified'}`,
-      '',
-      'Message:',
-      formData.message || 'No message provided',
-    ].join('\n');
-    const query = new URLSearchParams({
-      subject: 'Website enquiry for VICOH',
-      body: details,
-    });
+    if (status === 'sending') return;
 
-    setEmailNotice(true);
-    window.location.href = `mailto:${siteConfig.email}?${query.toString()}`;
+    setStatus('sending');
+
+    const templateParams = {
+      name: formData.name.trim(),
+      email: formData.email.trim(),
+      phone: formData.phone.trim() || 'Not provided',
+      enquiry_type: enquiryType || 'General enquiry',
+      place: selectedDestinations.join(', ') || 'Not selected',
+      message: formData.message.trim() || 'No message added',
+      time: new Date().toLocaleString('en-IN', {
+        dateStyle: 'medium',
+        timeStyle: 'short',
+      }),
+    };
+
+    try {
+      await emailjs.send(
+       'service_z9umfei',
+        'template_8pf4jm8',
+        templateParams,
+        { publicKey: 'P8hAPgwG5-LzHZvim' }
+      );
+
+      setStatus('success');
+      setFormData(emptyForm);
+      setEnquiryType('');
+      setSelectedDestinations([]);
+    } catch (error) {
+      console.error('EmailJS error:', error);
+      setStatus('error');
+    }
   };
 
   const chipClass = (selected) =>
@@ -70,6 +84,8 @@ const EnquiryForm = () => {
         ? 'border-[#1C1C1C] bg-[#1C1C1C] text-white'
         : 'border-[#E5DCC3] bg-white text-[#555] hover:border-[#B8941F]'
     }`;
+
+  const isSending = status === 'sending';
 
   return (
     <div className="border border-[#E5DCC3] bg-white p-6 shadow-sm md:p-9">
@@ -185,17 +201,28 @@ const EnquiryForm = () => {
 
         <button
           type="submit"
-          className="w-full bg-[#1C1C1C] px-6 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-white transition-colors hover:bg-[#B8941F]"
+          disabled={isSending}
+          className="w-full bg-[#1C1C1C] px-6 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-white transition-colors hover:bg-[#B8941F] disabled:cursor-not-allowed disabled:opacity-60"
         >
-          Send Message
+          {isSending ? 'Sending...' : 'Send Message'}
         </button>
         <p className="text-center text-xs leading-5 text-[#777]">
           We&apos;ll only use your details to reply to you.
         </p>
-        {emailNotice && (
-          <p role="status" className="text-center text-sm leading-6 text-[#555]">
-            Your email app should open with your message ready. Press Send there
-            to contact us. If it doesn&apos;t open, email{' '}
+
+        {status === 'success' && (
+          <p role="status" className="border border-[#D4AF37]/40 bg-[#FAF9F6] p-4 text-center text-sm leading-6 text-[#1C1C1C]">
+            Thank you. Your message has been sent, and someone from our team will get back to you soon.
+          </p>
+        )}
+
+        {status === 'error' && (
+          <p role="alert" className="border border-red-200 bg-red-50 p-4 text-center text-sm leading-6 text-red-700">
+            Sorry, your message could not be sent. Please try again, or call us on{' '}
+            <a className="underline underline-offset-4" href={`tel:${siteConfig.phone.replace(/\s/g, '')}`}>
+              {siteConfig.phone}
+            </a>{' '}
+            or email{' '}
             <a className="underline underline-offset-4" href={`mailto:${siteConfig.email}`}>
               {siteConfig.email}
             </a>

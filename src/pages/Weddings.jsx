@@ -149,7 +149,7 @@ VICOH weddings take place across seven destinations in India. Each one has its o
                         className="text-[#D4AF37] mb-3"
                       />
                       <h4 className="text-sm font-semibold">
-                        Luxury Hospitality
+                        Luxury Hotel Stays
                       </h4>
                       <p className="text-xs text-[#777] mt-1">
                         Thoughtful service throughout
