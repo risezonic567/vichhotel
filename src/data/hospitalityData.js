@@ -113,7 +113,7 @@ export const ourHotelsData = [
     category: "Mountain Retreat",
 
     shortDescription:
-      "A tranquil mountain retreat in Manali featuring centrally heated rooms, personal balconies, and stunning scenic views.",
+      "Wake up to Himalayan views from your own balcony. Sparklyn View is a quiet 17-room retreat in Manali, made for slow mornings and cold evenings.",
 
     description:
       "Set against the dramatic landscape of Manali, VICOH Sparklyn View offers a peaceful escape with 17 well-appointed rooms, including 9 centrally heated rooms and personal balcony spaces for breathtaking views.",
@@ -191,7 +191,7 @@ export const ourHotelsData = [
     category: "Private Villa",
 
     shortDescription:
-      "A private 4-bedroom pool villa in Saligao, just 10 minutes from Calangute Beach, made for family vacations and friends' getaways.",
+      "A private pool villa for families and groups who want space and privacy, a short drive from the beaches of North Goa.",
 
     description:
       "Cielorra Villas is a beautifully designed private retreat in Saligao, North Goa, only 10 minutes from Calangute Beach. With four spacious bedrooms, a private swimming pool, aesthetic living areas and a fully equipped kitchen, it is perfect for family vacations, friends' getaways, celebrations and special occasions in Goa.",
@@ -266,7 +266,7 @@ export const ourHotelsData = [
     category: "Private Villa",
 
     shortDescription:
-      "A peaceful 3-bedroom pool villa in Assagao, one of Goa's most sought-after locations, close to Anjuna, Calangute and Candolim.",
+      "A relaxed three-bedroom pool villa in Assagao for families and smaller groups. Sleeps up to 6.",
 
     description:
       "Cielorra Villas in Assagao is a private luxury retreat in North Goa with three spacious bedrooms, a private swimming pool, an elegant living and dining area and a fully equipped kitchen. Perfect for family holidays, friends' getaways and celebrations, it offers a peaceful stay close to Anjuna Beach, Parra Coconut Tree Road, Calangute and Candolim.",
@@ -351,7 +351,7 @@ export const ourHotelsData = [
 
 
     shortDescription:
-      "A 6-acre nature resort in Choii, Ramnagar with 54 rooms, suites and pool villas, a multi-cuisine restaurant, conference halls and wedding lawns, close to Hanuman Dhaam.",
+      "Swap the noise of the city for six acres of green, close to Jim Corbett. Choose from rooms, suites and pool villas, and enjoy a multi-cuisine restaurant and wedding lawns.",
 
     description:
       "Onyxx Nature Resort is set across 6 acres in Choii, Ramnagar, Nainital, close to Hanuman Dhaam Temple. With 54 rooms across Superior Rooms, Family Suites, Jacuzzi Suites and Pool Villas, it is designed for family holidays, weddings, events and conferences. Guests can dine at Spice Deck, the multi-cuisine restaurant, and host gatherings at the Regency Hall, Onyxx Lounge or the Royal Lawn.",
@@ -539,16 +539,17 @@ export const ourHotelsData = [
 
   {
     ...draft(6, "crestmont-ashapurna-jaipur", "Crestmont Ashapurna", "Jaipur", "Jaipur, Rajasthan"),
+    shortDescription: "A comfortable base in the Pink City, close to its forts, palaces and bazaars.",
     metaTitle: "Crestmont Ashapurna Jaipur | VICOH Hotel & Resorts",
     metaDescription: "Discover Crestmont Ashapurna in Jaipur, Rajasthan. Explore this Vicoh destination and plan your stay in Jaipur.",
   },
   
-  draft(7, "crestmont-royals-jaipur", "Crestmont Royals", "Jaipur", "Jaipur, Rajasthan"),
-  draft(8, "crestmont-admire-udaipur", "Crestmont Admire", "Udaipur", "Udaipur, Rajasthan"),
-  draft(9, "crestmont-nirvana-delhi", "Crestmont Nirvana", "Delhi", "Delhi"),
-  draft(10, "crestmont-sunshine-dehradun", "Crestmont Sunshine", "Dehradun", "Dehradun, Uttarakhand"),
-  draft(11, "crestmont-snowview-ranikhet", "Crestmont Snowview", "Ranikhet", "Ranikhet, Uttarakhand"),
-  draft(12, "cielorra-villas-calangute", "Cielorra Villas – Calangute Beach", "Goa", "Calangute Beach, North Goa, India"),
+  { ...draft(7, "crestmont-royals-jaipur", "Crestmont Royals", "Jaipur", "Jaipur, Rajasthan"), shortDescription: "Stay in Jaipur and spend your days at its forts and old markets. Come back to a calm room in the evening." },
+  { ...draft(8, "crestmont-admire-udaipur", "Crestmont Admire", "Udaipur", "Udaipur, Rajasthan"), shortDescription: "Udaipur is known for its lakes and palaces, and Crestmont Admire makes a good base to explore the City of Lakes at your own pace." },
+  { ...draft(9, "crestmont-nirvana-delhi", "Crestmont Nirvana", "Delhi", "Delhi"), shortDescription: "Old monuments, busy markets and modern Delhi, all within reach of one comfortable stay." },
+  { ...draft(10, "crestmont-sunshine-dehradun", "Crestmont Sunshine", "Dehradun", "Dehradun, Uttarakhand"), shortDescription: "A stay that mixes city comforts with the green foothills around Dehradun. Good for short breaks and for trips into the hills." },
+  { ...draft(11, "crestmont-snowview-ranikhet", "Crestmont Snowview", "Ranikhet", "Ranikhet, Uttarakhand"), shortDescription: "Pine forests, fresh mountain air and a slower pace. Crestmont Snowview is for people who want to unwind in Ranikhet." },
+  { ...draft(12, "cielorra-villas-calangute", "Cielorra Villas – Calangute Beach", "Goa", "Calangute Beach, North Goa, India"), shortDescription: "Close to the beach, local cafés and shacks. A good pick for an easy coastal holiday with family or friends." },
 
 
 ];

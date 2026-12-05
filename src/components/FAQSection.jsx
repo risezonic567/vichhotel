@@ -4,6 +4,7 @@ import { ChevronDown } from 'lucide-react';
 import Reveal from './Reveal';
 
 export default function FAQSection({ 
+  eyebrow,
   subtitle = "NEED HELP?",
   title = "Frequently Asked Questions", 
   data = [],
@@ -24,7 +25,11 @@ export default function FAQSection({
       <div className="max-w-4xl mx-auto">
         {/* Subtitle & Title */}
         <div className="text-center mb-14">
-          {subtitle && (
+          {eyebrow ? (
+            <span className="text-xs uppercase tracking-[0.25em] text-[#D4AF37] font-semibold mb-3 block">
+              {eyebrow}
+            </span>
+          ) : subtitle && (
             <span className="text-xs uppercase tracking-[0.25em] text-amber-500 font-semibold mb-3 block">
               {subtitle}
             </span>

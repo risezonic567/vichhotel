@@ -25,38 +25,16 @@ export const HomeFaqData = [
     answer: "Pick your destination and dates on the website and complete the online hotel booking. If you'd rather talk to someone, call +91 93105 40905 or email book@vicohhotel.com."
   }
 ];
-
 export const HotelFaqData = [
-  {
-    question: "Where are VICOH properties located?",
-    answer: " We have stays in Jim Corbett, Manali, Goa, Jaipur, Rishikesh, Bhimtal, and Dehradun. In Goa, our villas are in Saligao, Assagao and Anjuna."
-  },
-  {
-    question: "Do your Goa villas have a private pool?",
-    answer: "Yes. Every Cielorra villa has its own private swimming pool."
-  },
-  {
-    question: "How many guests can stay in a villa?",
-    answer: "Our 3-bedroom villas in Assagao and Anjuna host up to 6 guests. The 4-bedroom villa in Saligao hosts up to 10."
-  },
-  {
-    question: "Can I book a private chef?",
-    answer: "Yes, at our Goa villas. A private chef and a barbecue setup are both available on request."
-  },
-  {
-    question: "How do I book or enquire?",
-    answer: " Click Enquire on any property, or call us[+91 93105 40905]"
-  },
-  {
-    question: "What are the check-in and check-out times?",
-    answer: "Our team will confirm timings for your property when you enquire. †"
-  },
-  {
-    question: "What is your cancellation and refund policy?",
-    answer: " Policies can differ by property and season. Please ask our team before you book, and we’ll share the exact terms. "
-  }
+  { question: "Where are Vicoh hotels located?", answer: "Vicoh Hotel & Resorts has stays in Manali, Goa, Jim Corbett, Jaipur, Udaipur, Delhi, Dehradun and Ranikhet. That covers mountains, forests, beaches and cities." },
+  { question: "Do your Goa villas have a private pool?", answer: "Yes. Cielorra Heritage Villa and Cielorra Villas – Assagao both have private pools, which suits guests who want privacy." },
+  { question: "How many guests can stay in a villa?", answer: "It depends on the villa. Cielorra Villas – Assagao sleeps up to 6, and Cielorra Heritage Villa sleeps up to 10. For other properties, call us on +91 93105 40905." },
+  { question: "Can I book a private chef?", answer: "Yes, at our Goa villas. We can also set up a poolside barbecue evening on request." },
+  { question: "How do I book a Vicoh hotel or enquire?", answer: "Pick a hotel on this page, click Enquire and share your dates. Our team will confirm availability and rates. You can also call or WhatsApp +91 93105 40905." },
+  { question: "What is your cancellation and refund policy?", answer: "It varies. A peak-season weekend in Manali won't carry the same terms as a midweek stay in Jaipur. Message us before you pay, and we'll tell you the exact cancellation and refund terms for your dates." },
+  { question: "Are Vicoh hotels premium hotels in India?", answer: "That depends on what you're looking for. Some of our stays are private pool villas in Goa, where a personal chef is available on request. Others are mountain retreats, and a few are city hotels in Jaipur, Udaipur and Delhi. Each hotel page lists its rooms, facilities and rates, so you can compare before you send an enquiry." },
+  { question: "How do I make a luxury hotel booking with Vicoh?", answer: "Choose your destination, open the hotel page and send an enquiry with your dates. We'll check availability and share the details. Ask us as well if you want a hotel stay package for a longer trip." }
 ];
-
 export const WeddingFaqData = [
   {
     question: "Where can I have a destination wedding with VICOH?",

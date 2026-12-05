@@ -15,6 +15,7 @@ import { HotelFaqData } from "../data/faqData";
 import { getCloudinaryImageUrl } from "../utils/cloudinaryImage";
 import Reveal from "../components/Reveal";
 import SectionDivider from "../components/SectionDivider";
+import { siteConfig } from "../data/siteConfig";
 
 export default function Hotel() {
   return (
@@ -37,15 +38,15 @@ export default function Hotel() {
 
         <div className="relative z-10 text-center text-white max-w-4xl px-6">
           <p className="text-[#D4AF37] uppercase tracking-[0.25em] text-xs mb-4 font-semibold">
-            Our Properties
+            Vicoh Hotel & Resorts
           </p>
 
           <h1 className="font-serif text-5xl md:text-7xl font-light mb-6">
-           VICOH Hotels & Villas Across India
+           Our Hotels Across India
           </h1>
 
           <p className="text-white text-[20px] max-w-2xl mx-auto leading-relaxed  font-light">
-           Seven destinations, from the Himalayan foothills to North Goa. Find the stay that fits your trip.
+           Vicoh hotels in India, from Himalayan hill stations to private pool villas in North Goa. Eight destinations, one team, and a stay that fits your trip.
           </p>
         </div>
       </section>
@@ -60,11 +61,14 @@ export default function Hotel() {
           </p>
 
           <h2 className="font-serif text-3xl md:text-5xl font-light mb-6 text-[#1C1C1C]">
-           One Brand, Seven Very Different Trips
+           One Brand, Eight Very Different Trips
           </h2>
 
+          <p className="text-[#1C1C1C]/70 leading-relaxed text-base sm:text-lg font-light mb-4">
+            A weekend in Manali and a week in Goa don't look anything alike, and our stays don't either. Some are hotels with a view and a restaurant. Others are whole villas with a pool you won't have to share.
+          </p>
           <p className="text-[#1C1C1C]/70 leading-relaxed text-base sm:text-lg font-light">
-           A weekend in Manali and a week in Goa don’t look anything alike, and our stays don’t either. Some are hotels with a view and a restaurant. Others are whole villas with a pool you won’t have to share.What stays the same is the basics. A clean room, honest details on this page, and a real person to call when you need a hand.
+            Vicoh Hotel & Resorts is built around the basics: a clean room, honest details on every page, and a real person to call when you need a hand. Whether you're after premium hotels in India for a family break or a luxury hotel booking for a special occasion, you can compare every property here and pick the one that suits you.
           </p>
         </div>
       </Reveal>
@@ -75,6 +79,7 @@ export default function Hotel() {
         <SectionTitle
           subtitle="Our Properties"
           title="Pick Your Destination"
+          paragraph="Hotels in Manali, Goa, Jaipur and more, all in one place."
         />
 
         {/* Issue #8 Fixed: Grid alignment fix on 2-column viewports */}
@@ -91,23 +96,22 @@ export default function Hotel() {
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy" decoding="async" width={1200} height={800} />
 
-                {/* Issue #4 Fixed: Category label formatting */}
-                <div className="absolute top-4 left-4">
+                {hotel.category && <div className="absolute top-4 left-4">
                   <span className="bg-white/95 px-3 py-1.5 text-xs font-medium tracking-wide text-[#1C1C1C] shadow-sm">
                     {hotel.category}
                   </span>
-                </div>
+                </div>}
               </div>
 
               <div className="p-6 flex-1 flex flex-col justify-between">
                 <div>
                   {/* Issue #5 Fixed: Text size standardized to text-xs */}
-                  <div className="flex items-center gap-1.5 mb-2">
+                  {hotel.location && <div className="flex items-center gap-1.5 mb-2">
                     <MapPin className="w-3.5 h-3.5 text-[#D4AF37]" />
                     <span className="text-xs uppercase tracking-wider text-[#D4AF37] font-semibold">
                       {hotel.location}
                     </span>
-                  </div>
+                  </div>}
 
                   {/* NAME */}
                   <h3 className="text-2xl font-serif text-[#1C1C1C] mb-3">
@@ -119,31 +123,31 @@ export default function Hotel() {
                   </p>
 
                   {/* ACCOMMODATION & DINING STATS */}
-                  <div className="grid grid-cols-2 gap-3 mb-6">
-                    <div className="border border-[#E5DCC3] p-3">
+                  {(hotel.rooms || hotel.dining?.length > 0) && <div className="grid grid-cols-2 gap-3 mb-6">
+                    {hotel.rooms && <div className="border border-[#E5DCC3] p-3">
                       <BedDouble className="w-4 h-4 text-[#D4AF37] mb-2" />
                       <p className="text-xs uppercase tracking-wider text-[#1C1C1C]/50">
                         Accommodation
                       </p>
                       <p className="text-sm font-medium mt-1 text-[#1C1C1C]">
-                        {hotel.rooms}
+                        {hotel.rooms || "Details on enquiry"}
                       </p>
-                    </div>
+                    </div>}
 
-                    <div className="border border-[#E5DCC3] p-3">
-                      <UtensilsCrossed className="w-4 h-4 text-[#D4AF37] mb-2" />
+                    {hotel.dining?.length > 0 && <div className="border border-[#E5DCC3] p-3">
+                      <Sparkles className="w-4 h-4 text-[#D4AF37] mb-2" />
                       <p className="text-xs uppercase tracking-wider text-[#1C1C1C]/50">
-                        Dining
+                        Experiences
                       </p>
                       <p className="text-sm font-medium mt-1 text-[#1C1C1C]">
-                        {hotel.dining?.length || 0} Experiences
+                        {hotel.dining.length}
                       </p>
-                    </div>
-                  </div>
+                    </div>}
+                  </div>}
 
                   {/* RATING + PRICE */}
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="flex items-center gap-2">
+                  {(hotel.rating != null && hotel.reviews != null || hotel.price > 0) && <div className="flex items-center justify-between mb-6">
+                    {hotel.rating != null && hotel.reviews != null && <div className="flex items-center gap-2">
                       <div className="flex items-center gap-1 bg-[#1C1C1C] text-white px-2.5 py-1">
                         <Star className="w-3 h-3 fill-[#D4AF37] text-[#D4AF37]" />
                         <span className="text-xs font-semibold">
@@ -153,21 +157,17 @@ export default function Hotel() {
                       <span className="text-xs text-[#1C1C1C]/60">
                         {hotel.reviews} reviews
                       </span>
-                    </div>
+                    </div>}
 
-                    <div className="text-right">
+                    {hotel.price > 0 && <div className="text-right">
                       <p className="text-xs uppercase tracking-wider text-[#1C1C1C]/50">
                         Starting from
                       </p>
                       <p className="font-serif text-lg text-[#1C1C1C] font-medium">
-                        {hotel.currency}
-                        {hotel.price.toLocaleString("en-IN")}
-                        <span className="text-xs font-sans text-[#1C1C1C]/60 font-normal">
-                          {" "}/ night
-                        </span>
+                        {hotel.currency}{hotel.price.toLocaleString("en-IN")}<span className="text-xs font-sans text-[#1C1C1C]/60 font-normal"> / night</span>
                       </p>
-                    </div>
-                  </div>
+                    </div>}
+                  </div>}
                 </div>
 
                 {/* Issue #12 Fixed: Primary action hierarchy updated for 'Discover Hotel' */}
@@ -203,8 +203,9 @@ export default function Hotel() {
       >
         <div className="mx-auto max-w-5xl">
           <SectionTitle
-            subtitle="Not Sure Where to Go?"
+            subtitle="Not Sure Where To Go?"
             title="Which Stay Suits Your Trip?"
+            paragraph="Every destination has its own mood. Use this as a quick guide to find the Vicoh stay that matches yours."
           />
 
           <ul className="grid gap-4 sm:grid-cols-2">
@@ -216,12 +217,12 @@ export default function Hotel() {
               >
                 Jim Corbett
               </Link>
-              .
+              , with Onyxx Nature Resort as your base.
             </li>
             <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
               Cool air and mountains:{' '}
               <Link
-                to="/our-hotels/sparklyn-view-manali"
+                to="/our-hotels#properties"
                 className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
               >
                 Manali
@@ -236,24 +237,14 @@ export default function Hotel() {
               .
             </li>
             <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
-              A quiet lake:{' '}
+              A quiet hill escape:{' '}
               <Link
                 to="/our-hotels#properties"
                 className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
               >
-                Bhimtal
+              Ranikhet
               </Link>
-              .
-            </li>
-            <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
-              Yoga and the river:{' '}
-              <Link
-                to="/our-hotels#properties"
-                className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
-              >
-                Rishikesh
-              </Link>
-              .
+              , for pine forests and a slow pace.
             </li>
             <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
               Forts, palaces and shopping:{' '}
@@ -263,7 +254,24 @@ export default function Hotel() {
               >
                 Jaipur
               </Link>
+              {' '}and{' '}
+              <Link
+                to="/our-hotels#properties"
+                className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
+              >
+                Udaipur
+              </Link>
               .
+            </li>
+            <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
+              City break:{' '}
+              <Link
+                to="/our-hotels#properties"
+                className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
+              >
+                Delhi
+              </Link>
+              , for history, food and markets.
             </li>
             <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
               Beaches and a big group:{' '}
@@ -296,9 +304,7 @@ export default function Hotel() {
                 Stays That Match the Place
               </h3>
               <p className="text-sm text-[#1C1C1C]/70 leading-relaxed font-light">
-                We don’t make every property look the same. A pool villa in
-                Goa and a mountain stay in Manali are built for different
-                trips, so we run them differently.
+                We don't make every property look the same. A pool villa in Goa and a mountain stay in Manali are built for different trips, so we run them differently.
               </p>
             </div>
             </Reveal>
@@ -310,9 +316,7 @@ export default function Hotel() {
                 Food Your Way
               </h3>
               <p className="text-sm text-[#1C1C1C]/70 leading-relaxed font-light">
-                At our Goa villas, you can book a private chef and a barbecue
-                evening. Other properties serve meals on site, and our team can
-                help with local recommendations.
+                At our Goa villas, you can ask for a private chef and a poolside barbecue evening. At our other properties, meals are served on site, and our team can suggest good local places to eat.
               </p>
             </div>
             </Reveal>
@@ -324,13 +328,9 @@ export default function Hotel() {
                 Someone Picks Up
               </h3>
               <p className="text-sm text-[#1C1C1C]/70 leading-relaxed font-light">
-                Got a question before you book, or a problem during your stay?{' '}
-                <Link
-                  to="/contact"
-                  className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
-                >
-                  Call or message us. [Phone / WhatsApp]
-                </Link>
+                Got a question before you book, or a problem during your stay? Call or message us on{' '}
+                <a href="tel:+919310540905" className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]">+91 93105 40905</a>{' '}
+                <a href={siteConfig.whatsapp} className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]">(phone / WhatsApp)</a>.
               </p>
             </div>
             </Reveal>
@@ -351,9 +351,7 @@ export default function Hotel() {
           </h2>
 
           <p className="text-[#1C1C1C]/70 max-w-2xl mx-auto leading-relaxed mb-10 font-light">
-            Weddings, team offsites, family functions. We host events at all
-            seven destinations. Tell us your dates and guest count, and we’ll
-            show you what works.
+            Destination weddings, family functions, conferences and team offsites: we host events across all eight destinations. Tell us your dates and guest count, and we'll suggest the right property.
           </p>
 
           {/* Issue #6 & #10 Fixed: Standardized button styles using original theme colors */}
@@ -388,8 +386,7 @@ export default function Hotel() {
           </h2>
 
           <p className="text-[#1C1C1C]/70 leading-relaxed mb-8 font-light">
-            Tell us your dates, your group size, and what kind of trip you
-            want. We’ll suggest the right place.
+            Tell us your dates, group size and the kind of trip you want. We'll suggest the right place and help you book your stay package.
           </p>
 
           <Link
@@ -402,7 +399,7 @@ export default function Hotel() {
         </div>
 
         <SectionDivider variant="doors" />
-        <FAQSection title="Hotel FAQs" data={HotelFaqData} />
+        <FAQSection eyebrow="Need Help?" title="Hotel FAQs" data={HotelFaqData} />
       </Reveal>
 
     </div>
