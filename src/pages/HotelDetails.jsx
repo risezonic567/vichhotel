@@ -359,7 +359,7 @@ import {
 } from "lucide-react"
 
 import { ourHotelsData } from "../data/hospitalityData";
-import { getCloudinaryImageUrl } from "../utils/cloudinaryImage";
+import { getCloudinaryImageSrcSet, getCloudinaryImageUrl } from "../utils/cloudinaryImage";
 import Reveal from "../components/Reveal";
 import SectionDivider from "../components/SectionDivider";
 
@@ -474,6 +474,8 @@ const HotelDetails = () => {
         {hotel.heroImage && (
           <img
             src={getCloudinaryImageUrl(hotel.heroImage, 2000)}
+            srcSet={getCloudinaryImageSrcSet(hotel.heroImage, [768, 1200, 1600, 2000])}
+            sizes="100vw"
             alt={hotel.name}
             className="absolute inset-0 w-full h-full object-cover"
             fetchPriority="high" decoding="async" loading="eager" width={2000} height={1200} />
@@ -633,6 +635,8 @@ const HotelDetails = () => {
                   <Reveal key={index} variant="arch" delay={index * 0.12} className="group block">
                     <LazyLoadImage
                       src={getCloudinaryImageUrl(image, 900)}
+                      srcSet={getCloudinaryImageSrcSet(image, [480, 768, 900])}
+                      sizes="(min-width: 768px) 33vw, 100vw"
                       alt={`${hotel.name} ${index + 1}`}
                       effect="blur"
                       wrapperClassName="block w-full h-[300px] overflow-hidden"

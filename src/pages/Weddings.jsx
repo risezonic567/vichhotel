@@ -16,16 +16,13 @@ import { WeddingFaqData } from "../data/faqData";
 import Reveal from "../components/Reveal";
 import SectionDivider from "../components/SectionDivider";
 import { siteConfig } from "../data/siteConfig";
+import { getImageSrcSet, getOptimizedImageUrl } from "../utils/cloudinaryImage";
 
 const Weddings = () => {
   return (
     <div className="bg-[#FAF9F6] text-[#1C1C1C]">
         <section
-          className="relative md:h-[550px] min-h-[65vh] flex items-center justify-center overflow-hidden bg-fixed bg-center bg-cover"
-          style={{
-            backgroundImage:
-              "url('/images/Banner/Vicoh Wedding banner.webp')",
-          }}
+          className="wedding-banner relative md:h-[550px] min-h-[65vh] flex items-center justify-center overflow-hidden md:bg-fixed bg-center bg-cover"
         >
 
         {/* <img
@@ -95,7 +92,9 @@ VICOH weddings take place across seven destinations in India. Each one has its o
                 >
                   <div className="h-[420px] md:h-[500px]">
                     <img
-                      src={wedding.heroImage}
+                      src={getOptimizedImageUrl(wedding.heroImage, 1200)}
+                      srcSet={getImageSrcSet(wedding.heroImage, [480, 768, 1200, 1600])}
+                      sizes="(min-width: 768px) 50vw, 100vw"
                       alt={wedding.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" decoding="async" loading="lazy" width={1200} height={800} />
                   </div>

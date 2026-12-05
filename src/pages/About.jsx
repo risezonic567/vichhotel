@@ -104,8 +104,7 @@ export default function About() {
   return (
     <main className="bg-[#FAF9F6] text-[#1C1C1C]">
       <section
-        className="relative flex min-h-[65vh] items-center justify-center overflow-hidden bg-fixed bg-cover bg-center px-6 text-center md:h-[550px]"
-        style={{ backgroundImage: "url('/images/Banner/Vicoh About Us banner.webp')" }}
+        className="about-banner relative flex min-h-[65vh] items-center justify-center overflow-hidden md:bg-fixed bg-cover bg-center px-6 text-center md:h-[550px]"
       >
         <div className="absolute inset-0 bg-black/25" />
         <div className="relative z-10 mx-auto max-w-4xl text-white">

@@ -12,6 +12,7 @@ import {
   ConciergeBell,
 } from "lucide-react";
 import { weddingsData } from "../data/hospitalityData";
+import { getImageSrcSet, getOptimizedImageUrl } from "../utils/cloudinaryImage";
 import Reveal from "../components/Reveal";
 import SectionDivider from "../components/SectionDivider";
 
@@ -76,7 +77,9 @@ const WeddingDetails = () => {
     <main className="bg-[#FAF9F6] text-[#1C1C1C]">
       <section className="relative h-[65vh] md:min-h-[600px] overflow-hidden">
         <img
-          src={w.heroImage}
+          src={getOptimizedImageUrl(w.heroImage, 1600)}
+          srcSet={getImageSrcSet(w.heroImage, [480, 768, 1200, 1600])}
+          sizes="100vw"
           alt={w.title}
           className="absolute inset-0 w-full h-full object-cover" decoding="async" loading="eager" fetchPriority="high" width={1200} height={800} />
 
@@ -247,7 +250,9 @@ const WeddingDetails = () => {
       <SectionDivider variant="bloom" />
       <Reveal as="section" variant="bloom" className="relative py-24 md:py-32 overflow-hidden">
         <img
-          src={w.heroImage}
+          src={getOptimizedImageUrl(w.heroImage, 1600)}
+          srcSet={getImageSrcSet(w.heroImage, [480, 768, 1200, 1600])}
+          sizes="100vw"
           alt=""
           className="absolute inset-0 w-full h-full object-cover" decoding="async" loading="lazy" width={1200} height={800} />
 

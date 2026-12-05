@@ -18,8 +18,7 @@ const nextSteps = [
 const Contact = () => (
   <div className="bg-[#FAF9F6] text-[#1C1C1C]">
     <section
-      className="relative flex min-h-[65vh] items-center justify-center overflow-hidden bg-cover bg-center px-6 py-20 text-center text-white md:h-[550px]"
-      style={{ backgroundImage: "url('/images/Banner/Image.webp')" }}
+      className="contact-banner relative flex min-h-[65vh] items-center justify-center overflow-hidden bg-cover bg-center px-6 py-20 text-center text-white md:h-[550px]"
     >
       <div className="absolute inset-0 bg-black/40" />
       <Reveal variant="arch" className="relative z-10">

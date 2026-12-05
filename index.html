@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <link rel="icon" type="image/webp" href="/images/logo/logo.webp" />
-  <link rel="preload" as="image" href="/images/Banner/homepagebanner.webp" imagesrcset="/images/Banner/homepagebanner-800.webp 800w, /images/Banner/homepagebanner.webp 1600w" imagesizes="100vw" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/avif" href="/images/Banner/hero-home-480.avif" imagesrcset="/images/Banner/hero-home-480.avif 480w, /images/Banner/hero-home-768.avif 768w, /images/Banner/hero-home-1200.avif 1200w, /images/Banner/hero-home-1600.avif 1600w" imagesizes="100vw" fetchpriority="high" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Hotels and Resorts in India | Vicoh Hotel & Resorts</title>
@@ -31,11 +31,13 @@
       script.src = 'https://www.googletagmanager.com/gtag/js?id=G-THB5Q5QV4C';
       document.head.appendChild(script);
     }
-    if ('requestIdleCallback' in window) {
-      window.requestIdleCallback(loadGoogleAnalytics, { timeout: 2000 });
-    } else {
-      window.addEventListener('load', loadGoogleAnalytics, { once: true });
-    }
+    window.addEventListener('load', function deferAnalyticsUntilIdle() {
+      if ('requestIdleCallback' in window) {
+        window.requestIdleCallback(loadGoogleAnalytics, { timeout: 5000 });
+      } else {
+        window.setTimeout(loadGoogleAnalytics, 1000);
+      }
+    }, { once: true });
   </script>
 </head>
 

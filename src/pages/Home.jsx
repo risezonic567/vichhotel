@@ -1,6 +1,6 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { lazy, useState, useRef, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
+import { m, AnimatePresence } from 'framer-motion';
 import {
   MapPin,
   Calendar,
@@ -11,26 +11,21 @@ import {
   ChevronRight,
 } from 'lucide-react';
 
-import { Swiper, SwiperSlide } from 'swiper/react';
-import { Navigation, Pagination, Autoplay } from 'swiper/modules';
-
-import 'swiper/css';
-import 'swiper/css/navigation';
-import 'swiper/css/pagination';
-
 import SectionTitle from '../components/SectionTitle';
-import WhyVibeCollective from '../components/home/WhyVibeCollective';
-import Testimonials from '../components/home/Testimonials';
-import LocationMap from '../components/home/LocationMap';
-
+import DeferredSection from '../components/DeferredSection';
 import { weddingsData, galleryData, ourHotelsData } from '../data/hospitalityData';
-import FeaturedHotel from '../components/Featured';
-import DiningExperience from '../components/DiningExperience';
-import { getCloudinaryImageUrl } from '../utils/cloudinaryImage';
-import FAQSection from '../components/FAQSection';
-import { HomeFaqData } from '../data/faqData';
+import { getImageSrcSet, getOptimizedImageUrl } from '../utils/cloudinaryImage';
 import SectionDivider from '../components/SectionDivider';
 import { getDestinations } from '../utils/slug';
+import { HomeFaqData } from '../data/faqData';
+
+const WhyVibeCollective = lazy(() => import('../components/home/WhyVibeCollective'));
+const Testimonials = lazy(() => import('../components/home/Testimonials'));
+const LocationMap = lazy(() => import('../components/home/LocationMap'));
+const HomeHotelCarousel = lazy(() => import('../components/home/HomeHotelCarousel'));
+const FeaturedHotel = lazy(() => import('../components/Featured'));
+const DiningExperience = lazy(() => import('../components/DiningExperience'));
+const FAQSection = lazy(() => import('../components/FAQSection'));
 
 // Framer Motion Animation Variants
 const fadeInUp = {
@@ -232,18 +227,30 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-auto min-h-[600px] lg:h-[600px] flex items-end pb-12 lg:pb-16 justify-center">
         <div className="absolute inset-0 z-0 overflow-hidden">
-          <img
-            src="/images/Sunset Infinity Pool Retreat (1).png"
-
-            sizes="100vw"
-            alt=""
-            fetchPriority="high"
-            loading="eager"
-            width={1600}
-            height={500}
-            decoding="async"
-            className="w-full h-full object-cover filter brightness-90"
-          />
+          <picture className="absolute inset-0 block h-full w-full">
+            <source
+              type="image/avif"
+              srcSet="/images/Banner/hero-home-480.avif 480w, /images/Banner/hero-home-768.avif 768w, /images/Banner/hero-home-1200.avif 1200w, /images/Banner/hero-home-1600.avif 1600w"
+              sizes="100vw"
+            />
+            <source
+              type="image/webp"
+              srcSet="/images/Banner/hero-home-480.webp 480w, /images/Banner/hero-home-768.webp 768w, /images/Banner/hero-home-1200.webp 1200w, /images/Banner/hero-home-1600.webp 1600w"
+              sizes="100vw"
+            />
+            <img
+              src="/images/Banner/hero-home-1600.webp"
+              srcSet="/images/Banner/hero-home-480.webp 480w, /images/Banner/hero-home-768.webp 768w, /images/Banner/hero-home-1200.webp 1200w, /images/Banner/hero-home-1600.webp 1600w"
+              sizes="100vw"
+              alt=""
+              fetchPriority="high"
+              loading="eager"
+              width={1672}
+              height={941}
+              decoding="async"
+              className="w-full h-full object-cover filter brightness-90"
+            />
+          </picture>
           <div className="absolute inset-0 bg-gradient-to-t from-[#1C1C1C]/70 via-[#1C1C1C]/20 to-black/20" />
         </div>
 
@@ -326,7 +333,7 @@ export default function Home() {
                   {/* Calendar Dropdown Animation */}
                   <AnimatePresence>
                     {isCalendarOpen && (
-                      <motion.div
+                      <m.div
                         ref={calendarRef}
                         initial={{ opacity: 0, y: 10, scale: 0.98 }}
                         animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -374,7 +381,7 @@ export default function Home() {
                             )}
                           </div>
                         </div>
-                      </motion.div>
+                      </m.div>
                     )}
                   </AnimatePresence>
                 </div>
@@ -397,7 +404,7 @@ export default function Home() {
                   {/* Guest Dropdown Animation */}
                   <AnimatePresence>
                     {isGuestOpen && (
-                      <motion.div
+                      <m.div
                         initial={{ opacity: 0, y: 10, scale: 0.98 }}
                         animate={{ opacity: 1, y: 0, scale: 1 }}
                         exit={{ opacity: 0, y: 10, scale: 0.98 }}
@@ -491,21 +498,21 @@ export default function Home() {
                           </div>
                         </div>
 
-                        <motion.button
+                        <m.button
                           whileTap={{ scale: 0.97 }}
                           type="button"
                           onClick={() => setIsGuestOpen(false)}
                           className="w-full mt-3 py-2.5 bg-[#D4AF37] text-gray-900 text-xs font-semibold uppercase tracking-widest rounded hover:bg-[#C5A028] transition"
                         >
                           Done
-                        </motion.button>
-                      </motion.div>
+                        </m.button>
+                      </m.div>
                     )}
                   </AnimatePresence>
                 </div>
 
                 <div className="lg:col-span-2 px-2 h-12 flex items-center justify-center">
-                  <motion.button
+                  <m.button
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
                     type="submit"
@@ -513,7 +520,7 @@ export default function Home() {
                   >
                     <Search className="w-4 h-4 transition-transform group-hover:scale-110" />
                     <span>Search</span>
-                  </motion.button>
+                  </m.button>
                 </div>
               </form>
             </div>
@@ -526,7 +533,7 @@ export default function Home() {
       {/* Welcome Section */}
       {/* TODO: client verify homepage property and location claims in this welcome copy. */}
       <section className="py-10 px-4 md:px-12 max-w-7xl mx-auto">
-        <motion.div
+        <m.div
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: '-50px' }}
@@ -542,16 +549,16 @@ export default function Home() {
             We run hotels and resorts in India across very different places: the mountains of Manali, the beach villages of North Goa, the forests around Jim Corbett National Park, and the old cities of Jaipur and Udaipur. The rooms are comfortable, the staff are easy to talk to, and booking doesn't take a long form or three phone calls. Choose a destination, pick your dates, and our team handles the rest.
           </p>
 
-          <motion.button
+          <m.button
             whileHover={{ x: 5 }}
             onClick={() => navigate(`/about-us`)}
             className="text-sm uppercase tracking-widest text-[#1C1C1C] font-semibold cursor-pointer border-b border-[#1C1C1C] mt-6 text-center mx-auto flex items-center pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors"
           >
             Our Story {'\u2192'}
-          </motion.button>
-        </motion.div>
+          </m.button>
+        </m.div>
 
-        <motion.div
+        <m.div
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, margin: '-50px' }}
@@ -559,112 +566,40 @@ export default function Home() {
           className="mt-10 flex justify-center"
         >
           <img
-            src="https://res.cloudinary.com/vax63czu/image/upload/v1790580914/room6.jpg"
+            src={getOptimizedImageUrl('https://res.cloudinary.com/vax63czu/image/upload/v1790580914/room6.jpg', 1200)}
+            srcSet={getImageSrcSet('https://res.cloudinary.com/vax63czu/image/upload/v1790580914/room6.jpg', [768, 1200])}
+            sizes="(min-width: 768px) 66vw, 100vw"
             alt="A guest room at Sparklyn View, Manali"
             className="w-full max-w-4xl h-[300px] md:h-[400px] object-cover rounded-2xl shadow-lg transition-transform duration-500 hover:scale-[1.02]" decoding="async" loading="lazy" width={1200} height={800} />
-        </motion.div>
+        </m.div>
       </section>
 
       <SectionDivider variant="arch" />
-      <WhyVibeCollective />
+      <DeferredSection minHeight={420}>
+        <WhyVibeCollective />
+      </DeferredSection>
 
       <SectionDivider variant="arch" />
-      <FeaturedHotel hotel={featuredHotel} homePage />
+      <DeferredSection minHeight={700}>
+        <FeaturedHotel hotel={featuredHotel} homePage />
+      </DeferredSection>
 
       {/* Our Hotels Grid */}
       <SectionDivider variant="doors" />
-      <section className="py-16 px-6 md:px-12 max-w-7xl mx-auto">
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-50px' }}
-          variants={fadeInUp}
-        >
-          <SectionTitle subtitle="OUR PROPERTIES" title="Hotels & Villas Across India" paragraph="Wildlife trips, beach holidays and mountain breaks. Find a stay in the destination you love, with the comfort you'd expect from premium hotels in India." />
-        </motion.div>
-
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-50px' }}
-          variants={containerVariants}
-          className="mt-12 relative"
-        >
-          <Swiper
-            modules={[Navigation, Pagination, Autoplay]}
-            spaceBetween={32}
-            slidesPerView={1}
-            navigation
-            pagination={{ clickable: true }}
-            autoplay={{ delay: 3500, disableOnInteraction: false, pauseOnMouseHover: true }}
-            loop={ourHotelsData.slice(1, 4).length > 3}
-            breakpoints={{
-              640: { slidesPerView: 1.5 },
-              768: { slidesPerView: 2 },
-              1024: { slidesPerView: 3 },
-            }}
-            className="!pb-12"
-          >
-            {homePropertyCopy.map((hotel) => (
-              <SwiperSlide key={hotel.id} className="!h-auto">
-                <motion.div
-                  variants={itemVariants}
-                  whileHover={{ y: -6 }}
-                  className="group h-full bg-white border border-[#E5DCC3] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300"
-                >
-                  <div className="h-64 overflow-hidden relative">
-                    <img
-                      src={getCloudinaryImageUrl(hotel.heroImage, 900)}
-                      alt={hotel.name}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      loading="lazy"
-                      decoding="async"
-                      width={1200}
-                      height={800}
-                    />
-                  </div>
-
-                  <div className="p-6">
-                    <span className="text-[10px] uppercase tracking-widest text-[#D4AF37] font-semibold block mb-1">
-                      {hotel.location}
-                    </span>
-
-                    <h3 className="text-lg font-serif text-[#1C1C1C] mb-3">{hotel.name}</h3>
-
-                    <p className="text-xs text-[#555] leading-relaxed mb-6 line-clamp-2">
-                      {hotel.description}
-                    </p>
-
-                    <div className="flex items-center justify-between mb-6">
-                      <div className="text-right">
-                        <p className="font-serif text-lg text-[#1C1C1C]">
-                          From &#8377;{hotel.price} / night
-                        </p>
-                      </div>
-                    </div>
-
-                    <Link
-                      to={`/our-hotels/${hotel.slug}`}
-                      className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold cursor-pointer border-b border-[#1C1C1C] pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors inline-block"
-                    >
-                      Discover Hotel {'\u2192'}
-                    </Link>
-                  </div>
-                </motion.div>
-              </SwiperSlide>
-            ))}
-          </Swiper>
-        </motion.div>
-      </section>
+      <DeferredSection minHeight={720}>
+        <HomeHotelCarousel hotels={homePropertyCopy} SectionTitle={SectionTitle} />
+      </DeferredSection>
 
       {/* <SectionDivider variant="doors" /> */}
       <SectionDivider variant="cloche" />
 
-      <DiningExperience homePage />
+      <DeferredSection minHeight={820}>
+        <DiningExperience homePage />
+      </DeferredSection>
       <SectionDivider variant="bloom" />
 
       <section className="py-16 px-6 md:px-12 max-w-7xl mx-auto">
-        <motion.div
+        <m.div
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: '-50px' }}
@@ -672,9 +607,9 @@ export default function Home() {
         >
           <SectionTitle subtitle="WEDDINGS & CONFERENCES" title="Celebrations and Meetings, All in One Place" paragraph="A wedding and a conference are very different events, but both need the same things: a good venue, a team that plans ahead, and people who stay calm on the day. VICOH hosts both across our destinations, with one team looking after setup, food and guest comfort." />
 
-        </motion.div>
+        </m.div>
 
-        <motion.div
+        <m.div
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: '-50px' }}
@@ -684,7 +619,7 @@ export default function Home() {
           {weddingsData.slice(0, 3).map((sourceWedding, weddingIndex) => {
             const wedding = { ...sourceWedding, ...homeWeddingCopy[weddingIndex] };
             return (
-              <motion.div
+              <m.div
                 key={wedding.id}
                 variants={itemVariants}
                 whileHover={{ y: -6 }}
@@ -692,7 +627,9 @@ export default function Home() {
               >
                 <div className="h-64 overflow-hidden relative">
                   <img
-                    src={wedding.heroImage}
+                    src={getOptimizedImageUrl(wedding.heroImage, 900)}
+                    srcSet={getImageSrcSet(wedding.heroImage, [480, 768, 900])}
+                    sizes="(min-width: 768px) 33vw, 100vw"
                     alt={wedding.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width={1200} height={800} />
                 </div>
@@ -711,25 +648,25 @@ export default function Home() {
                     Explore Package {'\u2192'}
                   </Link>
                 </div>
-              </motion.div>
+              </m.div>
             );
           })}
-        </motion.div>
+        </m.div>
       </section>
 
       {/* Gallery Section */}
       <SectionDivider variant="bloom" />
       <section className="py-24 px-6 md:px-12 max-w-7xl mx-auto">
-        <motion.div
+        <m.div
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: '-50px' }}
           variants={fadeInUp}
         >
           <SectionTitle subtitle="VISUAL STORYTELLING" title="A Glimpse Into Luxury" paragraph="Rooms, balconies, wedding decor and evening lights. A small look at what a stay with VICOH feels like." />
-        </motion.div>
+        </m.div>
 
-        <motion.div
+        <m.div
           layout
           initial="hidden"
           whileInView="visible"
@@ -739,7 +676,7 @@ export default function Home() {
         >
           <AnimatePresence>
             {(showAllGallery ? galleryData : galleryData.slice(0, 6)).map((img, idx) => (
-              <motion.div
+              <m.div
                 layout
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
@@ -749,7 +686,9 @@ export default function Home() {
                 className="group relative h-72 overflow-hidden shadow-md cursor-pointer"
               >
                 <img
-                  src={img.url}
+                  src={getOptimizedImageUrl(img.url, 900)}
+                  srcSet={getImageSrcSet(img.url, [480, 768, 900])}
+                  sizes="(min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"
                   alt={img.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" decoding="async" loading="lazy" width={1200} height={800} />
 
@@ -758,14 +697,14 @@ export default function Home() {
                     {img.title}
                   </span>
                 </div>
-              </motion.div>
+              </m.div>
             ))}
           </AnimatePresence>
-        </motion.div>
+        </m.div>
 
         {galleryData.length > 6 && (
           <div className="flex justify-center mt-12">
-            <motion.button
+            <m.button
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
               type="button"
@@ -773,19 +712,25 @@ export default function Home() {
               className="px-8 py-3 border border-[#D4AF37] cursor-pointer text-[#1C1C1C] text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#D4AF37] transition-all duration-300"
             >
               {showAllGallery ? 'Show Less' : 'Show More'}
-            </motion.button>
+            </m.button>
           </div>
         )}
       </section>
 
       <SectionDivider variant="arch" />
-      <Testimonials />
+      <DeferredSection minHeight={650}>
+        <Testimonials />
+      </DeferredSection>
 
       <SectionDivider variant="arch" />
-      <FAQSection subtitle={null} title='Hotel FAQs' data={HomeFaqData} />
+      <DeferredSection minHeight={600}>
+        <FAQSection subtitle={null} title='Hotel FAQs' data={HomeFaqData} />
+      </DeferredSection>
 
       <SectionDivider variant="arch" />
-      <LocationMap />
+      <DeferredSection minHeight={400}>
+        <LocationMap />
+      </DeferredSection>
     </div>
   );
 }

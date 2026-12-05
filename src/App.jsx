@@ -1,6 +1,6 @@
 import { Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import { MotionConfig } from 'framer-motion';
+import { LazyMotion, MotionConfig, domAnimation } from 'framer-motion';
 
 import Navbar from './components/Navbar';
 
@@ -36,12 +36,13 @@ export default function App() {
   return (
     <Router>
       <MotionConfig reducedMotion="user">
+      <LazyMotion features={domAnimation}>
       <Seo  />
       <div className="min-h-screen flex flex-col font-sans bg-[#FAF9F6] text-[#1C1C1C] antialiased">
         <ScrollToTop />
         <Navbar />
         <main className="flex-grow pt-[80px] md:pt-[92px]">
-          <Suspense fallback={null}>
+          <Suspense fallback={<div aria-hidden="true" className="min-h-[60vh]" />}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about-us" element={<About />} />
@@ -77,6 +78,7 @@ export default function App() {
         <Footer />
         <FloatingContact />
       </div>
+      </LazyMotion>
       </MotionConfig>
     </Router>
   );

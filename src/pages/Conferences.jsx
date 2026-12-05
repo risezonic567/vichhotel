@@ -109,10 +109,7 @@ export default function Conferences() {
   return (
     <div className="bg-[#FAF9F6] text-[#1C1C1C]">
       <section
-        className="relative flex min-h-[65vh] items-center justify-center overflow-hidden bg-fixed bg-cover bg-center md:h-[550px]"
-        style={{
-          backgroundImage: "url('/images/Banner/Vicoh Confrence banner.webp')",
-        }}
+        className="conference-banner relative flex min-h-[65vh] items-center justify-center overflow-hidden md:bg-fixed bg-cover bg-center md:h-[550px]"
       >
         <div className="absolute inset-0 bg-black/25" />
         <div className="relative z-10 max-w-4xl px-6 text-center text-white">

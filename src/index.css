@@ -34,6 +34,37 @@
 @layer utilities {
 }
 
+.hotel-list-banner { background-image: url('/images/Banner/vicoh-our-hotel-banner-1600.webp'); }
+.destinations-banner { background-image: url('/images/Banner/vicoh-our-hotel-banner-1600.webp'); }
+.contact-banner { background-image: url('/images/Banner/image-1600.webp'); }
+.about-banner { background-image: url('/images/Banner/vicoh-about-us-banner-1600.webp'); }
+.wedding-banner { background-image: url('/images/Banner/vicoh-wedding-banner-1600.webp'); }
+.conference-banner { background-image: url('/images/Banner/vicoh-confrence-banner-1600.webp'); }
+
+@media (max-width: 600px) {
+  .hotel-list-banner, .destinations-banner { background-image: url('/images/Banner/vicoh-our-hotel-banner-480.webp'); }
+  .contact-banner { background-image: url('/images/Banner/image-480.webp'); }
+  .about-banner { background-image: url('/images/Banner/vicoh-about-us-banner-480.webp'); }
+  .wedding-banner { background-image: url('/images/Banner/vicoh-wedding-banner-480.webp'); }
+  .conference-banner { background-image: url('/images/Banner/vicoh-confrence-banner-480.webp'); }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .hotel-list-banner, .destinations-banner { background-image: url('/images/Banner/vicoh-our-hotel-banner-768.webp'); }
+  .contact-banner { background-image: url('/images/Banner/image-768.webp'); }
+  .about-banner { background-image: url('/images/Banner/vicoh-about-us-banner-768.webp'); }
+  .wedding-banner { background-image: url('/images/Banner/vicoh-wedding-banner-768.webp'); }
+  .conference-banner { background-image: url('/images/Banner/vicoh-confrence-banner-768.webp'); }
+}
+
+@media (min-width: 901px) and (max-width: 1400px) {
+  .hotel-list-banner, .destinations-banner { background-image: url('/images/Banner/vicoh-our-hotel-banner-1200.webp'); }
+  .contact-banner { background-image: url('/images/Banner/image-1200.webp'); }
+  .about-banner { background-image: url('/images/Banner/vicoh-about-us-banner-1200.webp'); }
+  .wedding-banner { background-image: url('/images/Banner/vicoh-wedding-banner-1200.webp'); }
+  .conference-banner { background-image: url('/images/Banner/vicoh-confrence-banner-1200.webp'); }
+}
+
 .swiper-button-next,
 .swiper-button-prev {
   color: #D4AF37;

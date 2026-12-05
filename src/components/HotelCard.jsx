@@ -1,6 +1,6 @@
 import { ArrowRight, BedDouble, MapPin, Sparkles, Star } from "lucide-react";
 import { Link } from "react-router-dom";
-import { getCloudinaryImageUrl } from "../utils/cloudinaryImage";
+import { getImageSrcSet, getOptimizedImageUrl } from "../utils/cloudinaryImage";
 
 const FALLBACK_IMAGE = "/images/Banner/Vicoh Our hotel banner.webp";
 
@@ -15,7 +15,9 @@ export default function HotelCard({ hotel }) {
     <div className="group flex h-full flex-col overflow-hidden border border-[#E5DCC3] bg-white shadow-sm transition-all duration-300 hover:shadow-xl">
       <div className="relative h-72 overflow-hidden">
         <img
-          src={getCloudinaryImageUrl(hotel.heroImage || FALLBACK_IMAGE, 900)}
+          src={getOptimizedImageUrl(hotel.heroImage || FALLBACK_IMAGE, 900)}
+          srcSet={getImageSrcSet(hotel.heroImage || FALLBACK_IMAGE, [480, 768, 900, 1200])}
+          sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
           alt={hotel.name}
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
           loading="lazy"

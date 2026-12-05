@@ -60,7 +60,7 @@ export default function Destination() {
   return (
     <main className="bg-[#FAF9F6] text-[#1C1C1C]">
       <section
-        className="relative flex min-h-[65vh] items-center justify-center overflow-hidden bg-fixed bg-cover bg-center px-6 py-20 text-center text-white md:h-[550px]"
+        className="relative flex min-h-[65vh] items-center justify-center overflow-hidden md:bg-fixed bg-cover bg-center px-6 py-20 text-center text-white md:h-[550px]"
         style={{ backgroundImage: `url('${heroImage}')` }}
       >
         <div className="absolute inset-0 bg-black/45" />

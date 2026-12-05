@@ -16,11 +16,7 @@ export default function Hotel() {
 
       {/* ================= HERO ================= */}
       <section
-        className="relative md:h-[550px] min-h-[65vh] flex items-center justify-center overflow-hidden bg-fixed bg-center bg-cover"
-        style={{
-          backgroundImage:
-            "url('/images/Banner/Vicoh Our hotel banner.webp')",
-        }}
+        className="hotel-list-banner relative md:h-[550px] min-h-[65vh] flex items-center justify-center overflow-hidden md:bg-fixed bg-center bg-cover"
       >
         {/* <img
           src="/images/Banner/Vicoh Our hotel banner.webp"

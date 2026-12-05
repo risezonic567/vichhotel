@@ -10,7 +10,7 @@ import {
   BedDouble,
 } from "lucide-react";
 import SectionTitle from "./SectionTitle";
-import { getCloudinaryImageUrl } from "../utils/cloudinaryImage";
+import { getImageSrcSet, getOptimizedImageUrl } from "../utils/cloudinaryImage";
 import Reveal from "./Reveal";
 import { themeFor } from "../config/sectionThemes";
 
@@ -34,7 +34,9 @@ export default function FeaturedHotel({ hotel, homePage = false, copy }) {
           <div className="relative h-[420px] md:h-[520px] lg:h-[600px] overflow-hidden group">
 
             <img
-              src={getCloudinaryImageUrl(hotel.heroImage, 1400)}
+              src={getOptimizedImageUrl(hotel.heroImage, 1400)}
+              srcSet={getImageSrcSet(hotel.heroImage, [768, 1200, 1400])}
+              sizes="(min-width: 1024px) 50vw, 100vw"
               alt={hotel.name}
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               loading="lazy" decoding="async" width={1200} height={800} />
