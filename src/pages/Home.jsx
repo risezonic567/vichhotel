@@ -27,7 +27,6 @@ const FeaturedHotel = lazy(() => import('../components/Featured'));
 const DiningExperience = lazy(() => import('../components/DiningExperience'));
 const FAQSection = lazy(() => import('../components/FAQSection'));
 
-// Framer Motion Animation Variants
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
   visible: {
@@ -60,13 +59,11 @@ const itemVariants = {
 export default function Home() {
   const navigate = useNavigate();
 
-  // Dropdown States
   const [isGuestOpen, setIsGuestOpen] = useState(false);
   const [isCalendarOpen, setIsCalendarOpen] = useState(false);
   const [showAllGallery, setShowAllGallery] = useState(false);
   const [activeTab, setActiveTab] = useState('Hotel');
 
-  // Form State
   const [formData, setFormData] = useState({
     destination: '',
     checkIn: null,
@@ -78,7 +75,6 @@ export default function Home() {
 
   const [currentMonth, setCurrentMonth] = useState(new Date());
 
-  // Component Refs for Outside Click Handling
   const calendarRef = useRef(null);
   const guestDropdownRef = useRef(null);
 
@@ -224,7 +220,6 @@ export default function Home() {
 
   return (
     <div className="bg-[#FAF9F6] overflow-x-clip">
-      {/* Hero Section */}
       <section className="relative h-auto min-h-[600px] lg:h-[600px] flex items-end pb-12 lg:pb-16 justify-center">
         <div className="absolute inset-0 z-0 overflow-hidden">
           <picture className="absolute inset-0 block h-full w-full">
