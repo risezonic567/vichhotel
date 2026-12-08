@@ -53,16 +53,16 @@ export const WeddingFaqData = [
     answer: "Usually, yes. Tell us where you're planning the wedding, how many guests need rooms and for which dates, and we'll check availability. Rooms depend on the property and your wedding dates."
   },
   {
-    question:"Can we customise our wedding?",
-    answer:"Yes, within what each property can offer. We go through the food, stays and function plans with you and adjust them to your family's needs. What's possible depends on the destination, the property and the dates."
-  },
-   {
-    question:"How far in advance should I book?",
-    answer:"As early as you can, especially if your dates are fixed or you're planning in peak wedding season. An early enquiry gives us more room to find the right venue and rooms for your dates."
+    question: "Can we customise our wedding?",
+    answer: "Yes, within what each property can offer. We go through the food, stays and function plans with you and adjust them to your family's needs. What's possible depends on the destination, the property and the dates."
   },
   {
-    question:"How do I get a quote?",
-    answer:"Send us your preferred dates, approximate guest count, destination and the basics of what you want. We'll go through the destination wedding packages available and share a quote.",
+    question: "How far in advance should I book?",
+    answer: "As early as you can, especially if your dates are fixed or you're planning in peak wedding season. An early enquiry gives us more room to find the right venue and rooms for your dates."
+  },
+  {
+    question: "How do I get a quote?",
+    answer: "Send us your preferred dates, approximate guest count, destination and the basics of what you want. We'll go through the destination wedding packages available and share a quote.",
   }
 ];
 

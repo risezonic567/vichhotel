@@ -1060,9 +1060,6 @@ const offerPageSchema = {
 }
 
 
-// Add each route's JSON-LD object here when its page-specific schema is ready.
-// Example: '/about-us': { '@context': 'https://schema.org', '@type': 'AboutPage', ... }
-// Detail pages can use their full pathname, e.g. '/our-hotels/sparklyn-view-manali'.
 
 export const pageSchemas = {
   '/': homePageSchema,
