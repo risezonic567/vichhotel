@@ -1,11 +1,12 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { MapPin, Mail, Phone, ArrowUp } from "lucide-react";
-import { FaInstagram, FaYoutube, FaPinterestP } from "react-icons/fa";
+import { FaInstagram, FaYoutube, FaPinterestP, FaFacebook } from "react-icons/fa";
 import { siteConfig } from "../data/siteConfig";
 
 const socialLinks = [
   { label: "Instagram", url: siteConfig.instagram, Icon: FaInstagram },
+  { label: "Facebook", url: siteConfig.facebook, Icon: FaFacebook },
   { label: "Pinterest", url: siteConfig.pinterest, Icon: FaPinterestP },
   { label: "YouTube", url: siteConfig.youtube, Icon: FaYoutube },
 ].filter((item) => item.url);

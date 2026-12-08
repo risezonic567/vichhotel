@@ -325,7 +325,6 @@ export default function Home() {
                     )}
                   </div>
 
-                  {/* Calendar Dropdown Animation */}
                   <AnimatePresence>
                     {isCalendarOpen && (
                       <m.div
@@ -525,8 +524,6 @@ export default function Home() {
 
       <SectionDivider variant="arch" />
 
-      {/* Welcome Section */}
-      {/* TODO: client verify homepage property and location claims in this welcome copy. */}
       <section className="py-10 px-4 md:px-12 max-w-7xl mx-auto">
         <m.div
           initial="hidden"

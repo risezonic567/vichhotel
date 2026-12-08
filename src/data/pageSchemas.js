@@ -57,9 +57,10 @@ const homePageSchema = {
         availableLanguage: ['English', 'Hindi'],
       },
       sameAs: [
-        'http://instagram.com/vicohhotels/',
+        'https://www.instagram.com/vicohhotels/',
         'https://in.pinterest.com/vicohhotelsresorts/',
         'https://www.youtube.com/@VicohHotelsResorts',
+        'https://www.facebook.com/vicohhotelsresorts'
       ],
     },
     {
@@ -451,96 +452,613 @@ const hotelsPageSchema = {
 };
 
 const aboutPageSchema = {
-"@context": "https://schema.org",
-"@graph": [
-{
-"@type": "AboutPage",
-"@id": "https://vicohhotel.com/about-us#webpage",
-"url": "https://vicohhotel.com/about-us",
-"name": "About Vicoh Hotel & Resorts | The Story Behind Your Stay",
-"description": "Get to know Vicoh Hotel & Resorts and our collection of stays across India, from hill escapes in Manali and Ranikhet to hotels in Goa, Jaipur and Udaipur.",
-"inLanguage": "en-IN",
-"isPartOf": { "@id": "https://vicohhotel.com/#website" },
-"about": { "@id": "https://vicohhotel.com/#organization" },
-"mainEntity": { "@id": "https://vicohhotel.com/#organization" },
-"breadcrumb": { "@id": "https://vicohhotel.com/about-us#breadcrumb" }
-},
-{
-"@type": "BreadcrumbList",
-"@id": "https://vicohhotel.com/about-us#breadcrumb",
-"itemListElement": [
-{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vicohhotel.com/" },
-{ "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://vicohhotel.com/about-us" }
-]
-},
-{
-"@type": "WebSite",
-"@id": "https://vicohhotel.com/#website",
-"url": "https://vicohhotel.com/",
-"name": "VICOH Hotel & Resorts",
-"inLanguage": "en-IN",
-"publisher": { "@id": "https://vicohhotel.com/#organization" }
-},
-{
-"@type": "Hotel",
-"@id": "https://vicohhotel.com/#organization",
-"name": "VICOH Hotel & Resorts",
-"alternateName": "Vicoh Hotel",
-"url": "https://vicohhotel.com/",
-"logo": {
-"@type": "ImageObject",
-"@id": "https://vicohhotel.com/#logo",
-"url": "https://vicohhotel.com/images/logo/logo.webp",
-"contentUrl": "https://vicohhotel.com/images/logo/logo.webp",
-"width": 170,
-"height": 192,
-"caption": "VICOH Hotel & Resorts"
-},
-"image": "https://vicohhotel.com/images/Banner/homepagebanner.webp",
-"description": "VICOH Hotel & Resorts runs hotels, resorts and private pool villas across India, with stays in Manali, Goa, Jim Corbett, Jaipur, Udaipur, Delhi, Dehradun and Ranikhet.",
-"telephone": "+91-93105-40905",
-"email": "book@vicohhotel.com",
-"address": {
-"@type": "PostalAddress",
-"streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No. 3, Palam Dwarka Road",
-"addressLocality": "Delhi",
-"addressRegion": "Delhi",
-"postalCode": "110045",
-"addressCountry": "IN"
-},
-"geo": {
-"@type": "GeoCoordinates",
-"latitude": 28.58868005275443,
-"longitude": 77.08253479255086
-},
-"hasMap": "https://www.google.com/maps/search/?api=1&query=RZ11%2FD%2C%20Palam%20Dwarka%20Road%2C%20Delhi%20110045",
-"areaServed": [
-{ "@type": "City", "name": "Manali" },
-{ "@type": "City", "name": "Goa" },
-{ "@type": "City", "name": "Jim Corbett" },
-{ "@type": "City", "name": "Jaipur" },
-{ "@type": "City", "name": "Udaipur" },
-{ "@type": "City", "name": "Delhi" },
-{ "@type": "City", "name": "Dehradun" },
-{ "@type": "City", "name": "Ranikhet" }
-],
-"contactPoint": {
-"@type": "ContactPoint",
-"telephone": "+91-93105-40905",
-"email": "book@vicohhotel.com",
-"contactType": "reservations",
-"areaServed": "IN",
-"availableLanguage": ["English", "Hindi"]
-},
-"sameAs": [
-"https://www.instagram.com/vicohhotels/",
-"https://in.pinterest.com/vicohhotelsresorts/",
-"https://www.youtube.com/@VicohHotelsResorts",
-"https://www.facebook.com/vicohhotelsresorts"
-]
-}
-]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://vicohhotel.com/about-us#webpage",
+      "url": "https://vicohhotel.com/about-us",
+      "name": "About Vicoh Hotel & Resorts | The Story Behind Your Stay",
+      "description": "Get to know Vicoh Hotel & Resorts and our collection of stays across India, from hill escapes in Manali and Ranikhet to hotels in Goa, Jaipur and Udaipur.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://vicohhotel.com/#website" },
+      "about": { "@id": "https://vicohhotel.com/#organization" },
+      "mainEntity": { "@id": "https://vicohhotel.com/#organization" },
+      "breadcrumb": { "@id": "https://vicohhotel.com/about-us#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/about-us#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vicohhotel.com/" },
+        { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://vicohhotel.com/about-us" }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "inLanguage": "en-IN",
+      "publisher": { "@id": "https://vicohhotel.com/#organization" }
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "alternateName": "Vicoh Hotel",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://vicohhotel.com/#logo",
+        "url": "https://vicohhotel.com/images/logo/logo.webp",
+        "contentUrl": "https://vicohhotel.com/images/logo/logo.webp",
+        "width": 170,
+        "height": 192,
+        "caption": "VICOH Hotel & Resorts"
+      },
+      "image": "https://vicohhotel.com/images/Banner/homepagebanner.webp",
+      "description": "VICOH Hotel & Resorts runs hotels, resorts and private pool villas across India, with stays in Manali, Goa, Jim Corbett, Jaipur, Udaipur, Delhi, Dehradun and Ranikhet.",
+      "telephone": "+91-93105-40905",
+      "email": "book@vicohhotel.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No. 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "addressRegion": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 28.58868005275443,
+        "longitude": 77.08253479255086
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=RZ11%2FD%2C%20Palam%20Dwarka%20Road%2C%20Delhi%20110045",
+      "areaServed": [
+        { "@type": "City", "name": "Manali" },
+        { "@type": "City", "name": "Goa" },
+        { "@type": "City", "name": "Jim Corbett" },
+        { "@type": "City", "name": "Jaipur" },
+        { "@type": "City", "name": "Udaipur" },
+        { "@type": "City", "name": "Delhi" },
+        { "@type": "City", "name": "Dehradun" },
+        { "@type": "City", "name": "Ranikhet" }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-93105-40905",
+        "email": "book@vicohhotel.com",
+        "contactType": "reservations",
+        "areaServed": "IN",
+        "availableLanguage": ["English", "Hindi"]
+      },
+      "sameAs": [
+        "https://www.instagram.com/vicohhotels/",
+        "https://in.pinterest.com/vicohhotelsresorts/",
+        "https://www.youtube.com/@VicohHotelsResorts",
+        "https://www.facebook.com/vicohhotelsresorts"
+      ]
+    }
+  ]
 };
+
+const conferencesPageSchema = {
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "Vicoh Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/logo/logo.webp"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91 93105 40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B21/UD, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91 93105 40905",
+        "email": "book@vicohhotel.com",
+        "contactType": "reservations",
+        "areaServed": "IN",
+        "availableLanguage": ["English", "Hindi"]
+      },
+      "sameAs": [
+        "https://www.instagram.com/vicohhotels",
+        "https://www.pinterest.com/vicohhotelsresorts",
+        "https://www.youtube.com/@VicohHotelsResorts",
+        "https://www.facebook.com/vicohhotelsresorts"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/conferences#webpage",
+      "url": "https://vicohhotel.com/conferences",
+      "name": "Conference Venues in India | Vicoh Hotel & Resorts",
+      "description": "Looking for conference venues in India? Vicoh Hotel & Resorts hosts meetings and offsites in 8 destinations. Send us your city, dates and group size.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "about": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/conferences#breadcrumb"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "Vicoh Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/conferences#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Conferences",
+          "item": "https://vicohhotel.com/conferences"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vicohhotel.com/conferences#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where can I hold a conference with Vicoh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We host conferences and corporate events in Manali, Goa, Jim Corbett, Jaipur, Udaipur, Delhi, Dehradun and Ranikhet. Tell us your preferred city and we'll suggest the best venue for your group."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the maximum number of guests?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It varies by venue. The Grand Conference Hall fits up to 1,200 in theatre style, Vicoh Destination Events up to 500, and the Executive Boardroom 24. Smaller groups usually do better in our villas and resorts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What audio-visual equipment is available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most venues can arrange a projector, screen, microphones and speakers. It differs from property to property, so tell us what you need and we'll confirm it before you book."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can guests stay at the same property?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, yes. Our properties work as conference hotels too, so guests can sleep and meet under one roof. Tell us how many people need rooms and for which dates, and we'll check what's free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you arrange meals and tea breaks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can. Let us know your timings, menu preferences and any dietary needs, and lunch, tea breaks and dinner get built around your schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the enquiry form, call +91 93105 40905 or write to book@vicohhotel.com. Mention your city, dates, group size and the type of event, and we'll reply with options."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer packages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tell us your dates, headcount, rooms and budget, and we'll put a package together around the venue you choose."
+          }
+        }
+      ]
+    }
+  ]
+
+}
+
+const weddingsPageSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "Vicoh Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/logo/logo.webp"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91 93105 40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91 93105 40905",
+        "email": "book@vicohhotel.com",
+        "contactType": "reservations",
+        "areaServed": "IN",
+        "availableLanguage": ["English", "Hindi"]
+      },
+      "sameAs": [
+        "https://www.instagram.com/vicohhotels",
+        "https://www.pinterest.com/vicohhotelsresorts",
+        "https://www.youtube.com/@VicohHotelsResorts",
+        "https://www.facebook.com/vicohhotelsresorts"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "Vicoh Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/weddings#webpage",
+      "url": "https://vicohhotel.com/weddings",
+      "name": "Destination Wedding Venues in India | Vicoh Hotel & Resorts",
+      "description": "Planning a destination wedding in India? Explore Udaipur, Goa and Uttarakhand with Vicoh Hotel & Resorts. Share your dates and guest count to get started.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "about": {
+        "@id": "https://vicohhotel.com/weddings#service"
+      },
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/weddings#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://vicohhotel.com/weddings#service",
+      "name": "Destination Wedding Planning",
+      "serviceType": "Destination wedding venues and planning",
+      "description": "Destination wedding planning with Vicoh Hotel & Resorts in Udaipur, Goa and Uttarakhand, including Jim Corbett, Dehradun and Ranikhet, with guest stays, food and event arrangements.",
+      "provider": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Udaipur"
+        },
+        {
+          "@type": "State",
+          "name": "Goa"
+        },
+        {
+          "@type": "State",
+          "name": "Uttarakhand"
+        },
+        {
+          "@type": "City",
+          "name": "Jaipur"
+        }
+      ],
+      "url": "https://vicohhotel.com/weddings"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/weddings#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Weddings",
+          "item": "https://vicohhotel.com/weddings"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vicohhotel.com/weddings#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where can I have a destination wedding with VICOH?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We plan destination weddings in Udaipur, Goa and Uttarakhand, including Jim Corbett, Dehradun and Ranikhet. If you'd like a destination wedding in Jaipur, we can look at that too. Tell us the feel you want and we'll point you to the right place."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which destination is best for a wedding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the wedding you're picturing. Udaipur suits a regal, lakeside celebration. Goa is the pick for a laid-back beach wedding where friends and fun matter as much as the ceremony. Uttarakhand is a good fit for couples who love mountains, forests and quiet. Share your guest count and season, and we'll help you narrow it down."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I have a small, intimate wedding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Many couples want only close family and friends around. Tell us your guest count, dates and preferred destination, and we'll suggest options that suit a smaller gathering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my guests stay with you?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, yes. Tell us where you're planning the wedding, how many guests need rooms and for which dates, and we'll check availability. Rooms depend on the property and your wedding dates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we customise our wedding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, within what each property can offer. We go through the food, stays and function plans with you and adjust them to your family's needs. What's possible depends on the destination, the property and the dates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far in advance should I book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As early as you can, especially if your dates are fixed or you're planning in peak wedding season. An early enquiry gives us more room to find the right venue and rooms for your dates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get a quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send us your preferred dates, approximate guest count, destination and the basics of what you want. We'll go through the destination wedding packages available and share a quote."
+          }
+        }
+      ]
+    }
+  ]
+
+
+
+}
+
+const offerPageSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "Vicoh Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/logo/logo.webp"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91 93105 40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91 93105 40905",
+        "email": "book@vicohhotel.com",
+        "contactType": "reservations",
+        "areaServed": "IN",
+        "availableLanguage": ["English", "Hindi"]
+      },
+      "sameAs": [
+        "https://www.instagram.com/vicohhotels",
+        "https://www.pinterest.com/vicohhotelsresorts",
+        "https://www.youtube.com/@VicohHotelsResorts",
+        "https://www.facebook.com/vicohhotelsresorts"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "Vicoh Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/offers#webpage",
+      "url": "https://vicohhotel.com/offers",
+      "name": "Hotel Offers and Holiday Deals | Vicoh Hotel & Resorts",
+      "description": "Check the latest hotel offers from Vicoh Hotel & Resorts for weekend getaways and longer stays. Ask our team what's available for your dates before you book.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "about": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/offers#offerlist"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/offers#breadcrumb"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://vicohhotel.com/offers#offerlist",
+      "name": "Vicoh Hotel & Resorts Hotel Offers",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Service",
+            "name": "Stay Longer, Experience More",
+            "description": "A longer-stay offer with daily breakfast, a complimentary room upgrade and late check-out.",
+            "provider": {
+              "@id": "https://vicohhotel.com/#organization"
+            },
+            "url": "https://vicohhotel.com/offers"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Service",
+            "name": "A Weekend Worth Remembering",
+            "description": "A weekend escape with luxury accommodation, breakfast for two and a welcome amenity.",
+            "provider": {
+              "@id": "https://vicohhotel.com/#organization"
+            },
+            "url": "https://vicohhotel.com/offers"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Service",
+            "name": "Dine, Stay & Indulge",
+            "description": "A dining escape with breakfast included, a dining credit and premium room benefits.",
+            "provider": {
+              "@id": "https://vicohhotel.com/#organization"
+            },
+            "url": "https://vicohhotel.com/offers"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/offers#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Offers",
+          "item": "https://vicohhotel.com/offers"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vicohhotel.com/offers#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I book one of these offers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Enquire Now on the offer you like, or call +91 93105 40905. Share your destination, dates and number of guests, and we'll confirm what's available and the rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the offers available at every property?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. Offers vary by property, season and dates, so tell us where you want to stay and we'll check what applies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I get the best room rate for my dates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Booking early and keeping your dates flexible usually helps, and weekdays can be easier on the budget than peak weekends. If you want an affordable hotel booking, share your budget with us and we'll suggest what fits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add an offer to a longer stay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, yes. You can ask us about adding a weekend package to extra nights, and we'll check whether it can be arranged for your dates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the offers include meals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some do. Daily breakfast comes with the longer-stay offer, and the dining offer includes breakfast and a dining credit. Check the inclusions on each offer, or ask us before you book."
+          }
+        }
+      ]
+    }
+  ]
+
+
+
+}
+
 
 // Add each route's JSON-LD object here when its page-specific schema is ready.
 // Example: '/about-us': { '@context': 'https://schema.org', '@type': 'AboutPage', ... }
@@ -550,6 +1068,9 @@ export const pageSchemas = {
   '/': homePageSchema,
   '/about-us': aboutPageSchema,
   '/our-hotels': hotelsPageSchema,
+  '/conferences': conferencesPageSchema,
+  '/weddings': weddingsPageSchema,
+  '/offers': offerPageSchema
 };
 
 export function getPageSchema(pathname) {

@@ -567,7 +567,7 @@ export const conferenceData = [
       "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=1800&auto=format&fit=crop",
 
     shortDescription:
-      "A sophisticated venue for conferences, corporate gatherings, business summits, and large-scale events.",
+      "A large hall for conferences, corporate gatherings, business summits and big annual meets.",
 
     description:
       "The Grand Conference Hall at Vicoh Grand Mumbai is designed for impactful corporate gatherings and sophisticated business events. With flexible seating arrangements, modern presentation facilities, and dedicated event support, the venue provides a seamless environment for conferences and professional occasions.",
@@ -615,7 +615,7 @@ export const conferenceData = [
       "https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1800&auto=format&fit=crop",
 
     shortDescription:
-      "An intimate executive space created for leadership meetings, strategy sessions, and confidential business discussions.",
+      "A closed-door room for leadership meetings, strategy sessions and talks that need to stay private.",
 
     description:
       "The Executive Boardroom offers a private and sophisticated environment for senior leadership meetings, strategy sessions, and executive discussions. Modern technology and personalized service ensure that every meeting runs smoothly.",
@@ -660,7 +660,7 @@ export const conferenceData = [
       "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1800&auto=format&fit=crop",
 
     shortDescription:
-      "A distinctive destination venue for corporate retreats, conferences, incentive events, and business celebrations.",
+      "A venue where work and leisure sit side by side. It suits corporate retreats, conferences, incentive trips and company celebrations.",
 
     description:
       "Vicoh Destination Events combines business and leisure in a unique coastal setting. From leadership retreats to destination conferences, the venue provides flexible indoor and outdoor spaces supported by professional event planning and luxury hospitality.",
@@ -675,7 +675,6 @@ export const conferenceData = [
       "Banquet Style – 300 Guests",
       "Outdoor Setup – 450 Guests",
     ],
-
     facilities: [
       "Indoor Conference Hall",
       "Outdoor Event Lawn",

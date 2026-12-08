@@ -6,7 +6,7 @@ export default function TermsConditions() {
   return (
     <div className="bg-stone-50 min-h-screen py-16 px-4 sm:px-6 lg:px-8 text-stone-800">
       <div className="max-w-4xl mx-auto bg-white p-8 sm:p-12 rounded-2xl shadow-sm border border-stone-200/80">
-        
+
         {/* Header */}
         <Reveal variant="arch" className="border-b border-stone-200 pb-8 mb-8 text-center sm:text-left">
           <span className="text-xs font-semibold tracking-widest text-amber-600 uppercase block mb-2">
@@ -15,11 +15,9 @@ export default function TermsConditions() {
           <h1 className="text-3xl sm:text-4xl font-serif font-medium text-stone-900 mb-2">
             VICOH Hotel & Resorts Terms of Service
           </h1>
-          {/* TODO: client verify the publication date and terms text. */}
           <p className="text-stone-500 text-sm">Last updated: 29 October 2026</p>
         </Reveal>
 
-        {/* Content */}
         <div className="space-y-8 text-stone-600 leading-relaxed font-light text-sm sm:text-base">
           <SectionDivider variant="arch" />
           <Reveal as="section" variant="arch">

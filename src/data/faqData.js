@@ -38,61 +38,40 @@ export const HotelFaqData = [
 export const WeddingFaqData = [
   {
     question: "Where can I have a destination wedding with VICOH?",
-    answer: "We host weddings in Goa, Jim Corbett, Manali, Bhimtal, Dehradun, Jaipur, and Rishikesh."
+    answer: "We plan destination weddings in Udaipur, Goa and Uttarakhand, including Jim Corbett, Dehradun and Ranikhet. If you'd like a destination wedding in Jaipur, we can look at that too. Tell us the feel you want and we'll point you to the right place."
   },
   {
     question: "Which destination is best for a wedding?",
-    answer: "It depends on your guests and the mood you want. Goa suits a beach celebration, Manali and Bhimtal suit a hill setting, Jaipur suits a royal feel, and Rishikesh suits a peaceful one. Tell us your plans, and we'll guide you."
+    answer: "It depends on the wedding you're picturing. Udaipur suits a regal, lakeside celebration. Goa is the pick for a laid-back beach wedding where friends and fun matter as much as the ceremony. Uttarakhand is a good fit for couples who love mountains, forests and quiet. Share your guest count and season, and we'll help you narrow it down."
   },
   {
     question: "Can I have a small, intimate wedding?",
-    answer: "Yes. Many of our destinations work well for close family weddings as well as larger celebrations."
+    answer: "Yes. Many couples want only close family and friends around. Tell us your guest count, dates and preferred destination, and we'll suggest options that suit a smaller gathering."
   },
   {
     question: "Can my guests stay with you?",
-    answer: "Yes, We'll confirm room availability for your dates when you enquire."
+    answer: "Usually, yes. Tell us where you're planning the wedding, how many guests need rooms and for which dates, and we'll check availability. Rooms depend on the property and your wedding dates."
   },
   {
     question:"Can we customise our wedding?",
-    answer:"Yes. Share your ideas, and we'll plan around them."
+    answer:"Yes, within what each property can offer. We go through the food, stays and function plans with you and adjust them to your family's needs. What's possible depends on the destination, the property and the dates."
   },
    {
     question:"How far in advance should I book?",
-    answer:"As early as you can, especially for peak wedding months. Dates fill up fast."
+    answer:"As early as you can, especially if your dates are fixed or you're planning in peak wedding season. An early enquiry gives us more room to find the right venue and rooms for your dates."
   },
   {
     question:"How do I get a quote?",
-    answer:"Fill in the enquiry form or call us. Packages depend on the destination, dates, and guest count.",
+    answer:"Send us your preferred dates, approximate guest count, destination and the basics of what you want. We'll go through the destination wedding packages available and share a quote.",
   }
 ];
 
 export const ConferencesFaqData = [
-  {
-    question: "Where can I hold a conference with VICOH?",
-    answer: "We host events at all seven of our destinations: Jim Corbett, Manali, Goa, Jaipur, Rishikesh, Bhimtal and Dehradun."
-  },
-  {
-    question: "What is the maximum number of guests?",
-    answer: "It depends on the property and the type of event. Please call us with your guest count, and we’ll tell you which venue fits."
-  },
-  {
-    question: "What audio-visual equipment is available?",
-    answer: "Equipment varies by property. Tell us what you need, such as a projector, screen, or microphones, and we’ll confirm for your dates."
-  },
-  {
-    question: "Can guests stay at the same property?",
-    answer: "Yes. Our properties offer rooms, so your group can stay and meet in the same place. We’ll confirm the room count for your dates."
-  },
-  {
-    question: "Can you arrange meals and tea breaks?",
-    answer: "Yes, we can plan meals around your agenda. Menus are confirmed when you enquire."
-  },
-  {
-    question: "How do I book?",
-    answer: "Fill in the enquiry form or call us. Our team will respond with options and next steps. [Phone / WhatsApp]"
-  },
-  {
-    question: "Do you offer packages?",
-    answer: "Packages depend on the venue, dates, and group size. Ask our team for a quote."
-  }
+  { question: "Where can I hold a conference with Vicoh?", answer: "We host conferences and corporate events in Manali, Goa, Jim Corbett, Jaipur, Udaipur, Delhi, Dehradun and Ranikhet. Tell us your preferred city and we'll suggest the best venue for your group." },
+  { question: "What is the maximum number of guests?", answer: "It varies by venue. The Grand Conference Hall fits up to 1,200 in theatre style, Vicoh Destination Events up to 500, and the Executive Boardroom 24. Smaller groups usually do better in our villas and resorts." },
+  { question: "What audio-visual equipment is available?", answer: "Most venues can arrange a projector, screen, microphones and speakers. It differs from property to property, so tell us what you need and we'll confirm it before you book." },
+  { question: "Can guests stay at the same property?", answer: "Usually, yes. Our properties work as conference hotels too, so guests can sleep and meet under one roof. Tell us how many people need rooms and for which dates, and we'll check what's free." },
+  { question: "Can you arrange meals and tea breaks?", answer: "We can. Let us know your timings, menu preferences and any dietary needs, and lunch, tea breaks and dinner get built around your schedule." },
+  { question: "How do I book?", answer: "Use the enquiry form, call +91 93105 40905 or write to book@vicohhotel.com. Mention your city, dates, group size and the type of event, and we'll reply with options." },
+  { question: "Do you offer packages?", answer: "Yes, Tell us your dates, headcount, rooms and budget, and we'll put a package together around the venue you choose." }
 ];

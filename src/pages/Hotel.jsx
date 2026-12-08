@@ -98,7 +98,7 @@ export default function Hotel() {
             <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
               Safari and wildlife:{' '}
               <Link
-                to="/our-hotels#properties"
+                to="/destinations/corbett"
                 className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
               >
                 Jim Corbett
@@ -108,14 +108,14 @@ export default function Hotel() {
             <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
               Cool air and mountains:{' '}
               <Link
-                to="/our-hotels#properties"
+                to="/destinations/manali"
                 className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
               >
                 Manali
               </Link>{' '}
               or{' '}
               <Link
-                to="/our-hotels#properties"
+                to="/destinations/dehradun"
                 className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
               >
                 Dehradun
@@ -125,7 +125,7 @@ export default function Hotel() {
             <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
               A quiet hill escape:{' '}
               <Link
-                to="/our-hotels#properties"
+                to="/destinations/ranikhet"
                 className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
               >
                 Ranikhet
@@ -135,14 +135,14 @@ export default function Hotel() {
             <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
               Forts, palaces and shopping:{' '}
               <Link
-                to="/our-hotels#properties"
+                to="/destinations/jaipur"
                 className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
               >
                 Jaipur
               </Link>
               {' '}and{' '}
               <Link
-                to="/our-hotels#properties"
+                to="/destinations/udaipur"
                 className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
               >
                 Udaipur
@@ -152,7 +152,7 @@ export default function Hotel() {
             <li className="border border-[#E5DCC3] p-5 leading-relaxed text-[#1C1C1C]/80">
               City break:{' '}
               <Link
-                to="/our-hotels#properties"
+                to="/destinations/delhi"
                 className="font-medium text-[#1C1C1C] underline decoration-[#D4AF37] decoration-2 underline-offset-4 hover:text-[#D4AF37]"
               >
                 Delhi
