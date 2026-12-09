@@ -27,73 +27,6 @@ const draft = (id, slug, name, destination, location) => ({
 });
 
 export const ourHotelsData = [
-  // {
-  //   id: 1,
-  //   slug: "vicoh-grand-mumbai",
-
-  //   name: "Vicoh Grand Mumbai",
-
-  //   location: "Mumbai, Maharashtra",
-
-  //   heroImage:
-  //     "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop",
-
-  //   rating: 4.8,
-  //   reviews: 324,
-  //   price: 8500,
-  //   currency: "₹",
-
-  //   category: "Luxury Hotel",
-
-  //   shortDescription:
-  //     "A sophisticated urban retreat combining contemporary luxury, refined hospitality, and exceptional city experiences.",
-
-  //   description:
-  //     "Vicoh Grand Mumbai offers an elegant stay in the heart of the city, thoughtfully designed for both business and leisure travellers. From beautifully appointed rooms to curated dining and attentive service, every element is designed around comfort and effortless luxury.",
-
-  //   rooms: "185 Rooms & Suites",
-
-  //   checkIn: "2:00 PM",
-
-  //   checkOut: "12:00 PM",
-
-  //   gallery: [
-  //     "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop",
-
-  //     "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1600&auto=format&fit=crop",
-
-  //     "https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=1600&auto=format&fit=crop",
-  //   ],
-
-  //   amenities: [
-  //     "Luxury Rooms & Suites",
-  //     "Fine Dining Restaurant",
-  //     "Rooftop Lounge",
-  //     "Fitness Centre",
-  //     "Swimming Pool",
-  //     "24/7 Concierge",
-  //     "Business Centre",
-  //     "Valet Parking",
-  //   ],
-
-  //   dining: [
-  //     "All-Day Dining Restaurant",
-  //     "Signature Fine Dining",
-  //     "Rooftop Lounge",
-  //     "In-Room Dining",
-  //   ],
-
-  //   experiences: [
-  //     "Central city location",
-  //     "Premium rooms and suites",
-  //     "Curated dining experiences",
-  //     "Dedicated concierge service",
-  //   ],
-
-  //   phone: "+91 93105 40905",
-
-  //   email: "reservations@vicohhotel.com",
-  // },
 
   {
     id: 2,
@@ -538,18 +471,671 @@ export const ourHotelsData = [
   },
 
   {
-    ...draft(6, "crestmont-ashapurna-jaipur", "Crestmont Ashapurna", "Jaipur", "Jaipur, Rajasthan"),
-    shortDescription: "A comfortable base in the Pink City, close to its forts, palaces and bazaars.",
+    id: 6,
+    slug: "crestmont-ashapurna-jaipur",
+    name: "Crestmont Ashapurna, Jaipur",
     metaTitle: "Crestmont Ashapurna Jaipur | VICOH Hotel & Resorts",
     metaDescription: "Discover Crestmont Ashapurna in Jaipur, Rajasthan. Explore this Vicoh destination and plan your stay in Jaipur.",
+    destination: "Jaipur",
+    location: "Jaipur, Rajasthan",
+    heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1796806207/CRESTMONT_ASHAPURNA_P-2.jpg.jpg",
+
+    rating: 4.6,
+    reviews: 210,
+    price: 5500,
+    currency: "₹",
+
+    category: "City Heritage Stay",
+
+    shortDescription:
+      "A comfortable base in the Pink City, close to its forts, palaces and bazaars.",
+
+    description:
+      "Crestmont Ashapurna is a comfortable stay in the heart of Jaipur, close to Amer Fort, City Palace and the local bazaars.",
+
+    rooms: "30 Keys / Rooms",
+
+    checkIn: "2:00 PM",
+    checkOut: "12:00 PM",
+
+    gallery: [
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806177/398533556.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806177/329591448.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806182/398536113.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806188/398549551.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806195/521890138.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806199/521891176.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806201/521891184.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806199/521890167.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806181/398536111.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806180/398536094.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806192/398556791.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806194/521890134.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796806210/Bathroom.png',
+    ],
+
+    amenities: [
+      "30 Keys / Rooms",
+      "Air-Conditioned Rooms",
+      "Free Wi-Fi",
+      "Multi-Cuisine Restaurant",
+      "24x7 Front Desk",
+      "Travel Desk",
+      "Parking",
+    ],
+
+    dining: [
+      "Multi-Cuisine Restaurant",
+      "Rajasthani Thali",
+      "In-Room Dining",
+    ],
+
+    experiences: [
+      "Easy access to Amer Fort and City Palace",
+      "Shopping in the local bazaars",
+      "Local sightseeing through the travel desk",
+    ],
+
+    phone: "+91 93105 40905",
+    email: "reservations@vicohhotel.com",
   },
-  
-  { ...draft(7, "crestmont-royals-jaipur", "Crestmont Royals", "Jaipur", "Jaipur, Rajasthan"), shortDescription: "Stay in Jaipur and spend your days at its forts and old markets. Come back to a calm room in the evening." },
-  { ...draft(8, "crestmont-admire-udaipur", "Crestmont Admire", "Udaipur", "Udaipur, Rajasthan"), shortDescription: "Udaipur is known for its lakes and palaces, and Crestmont Admire makes a good base to explore the City of Lakes at your own pace." },
-  { ...draft(9, "crestmont-nirvana-delhi", "Crestmont Nirvana", "Delhi", "Delhi"), shortDescription: "Old monuments, busy markets and modern Delhi, all within reach of one comfortable stay." },
-  { ...draft(10, "crestmont-sunshine-dehradun", "Crestmont Sunshine", "Dehradun", "Dehradun, Uttarakhand"), shortDescription: "A stay that mixes city comforts with the green foothills around Dehradun. Good for short breaks and for trips into the hills." },
-  { ...draft(11, "crestmont-snowview-ranikhet", "Crestmont Snowview", "Ranikhet", "Ranikhet, Uttarakhand"), shortDescription: "Pine forests, fresh mountain air and a slower pace. Crestmont Snowview is for people who want to unwind in Ranikhet." },
-  { ...draft(12, "cielorra-villas-calangute", "Cielorra Villas – Calangute Beach", "Goa", "Calangute Beach, North Goa, India"), shortDescription: "Close to the beach, local cafés and shacks. A good pick for an easy coastal holiday with family or friends." },
+
+  {
+    id: 7,
+    slug: "crestmont-royals-jaipur",
+    name: "Crestmont Royals, Jaipur",
+    metaTitle: "Crestmont Royals Jaipur | VICOH Hotel & Resorts",
+    metaDescription: "Discover Crestmont Royals in Jaipur, Rajasthan. Explore this Vicoh destination and plan your stay in Jaipur.",
+    destination: "Jaipur",
+    location: "Jaipur, Rajasthan",
+    heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1796801854/R-8.png",
+
+    rating: 4.5,
+    reviews: 185,
+    price: 6500,
+    currency: "₹",
+
+    category: "City Heritage Stay",
+
+    shortDescription:
+      "Stay in Jaipur and spend your days at its forts and old markets. Come back to a calm room in the evening.",
+
+    description:
+      "Crestmont Royals is a calm and comfortable stay in Jaipur, a short drive from the city's forts, palaces and old markets.",
+
+    rooms: "25 Keys / Rooms",
+
+    checkIn: "2:00 PM",
+    checkOut: "12:00 PM",
+
+    gallery: [
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796801854/PXL_20260206_112634613.jpg.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796801854/PXL_20260206_110917307.jpg.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796801853/4_3.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796801853/PXL_20260206_110912194.jpg.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796801853/2_10.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796801853/PXL_20260206_110654091.jpg.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796801853/PXL_20260206_110738860.jpg.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796801854/PXL_20260206_112330552.jpg.jpg',
+
+    ],
+
+    amenities: [
+      "25 Keys / Rooms",
+      "Air-Conditioned Rooms",
+      "Free Wi-Fi",
+      "Restaurant",
+      "Room Service",
+      "Travel Desk",
+      "Parking",
+    ],
+
+    dining: [
+      "Restaurant",
+      "Rajasthani Cuisine",
+      "In-Room Dining",
+    ],
+
+    experiences: [
+      "Day trips to the forts and palaces of Jaipur",
+      "Evenings at the old markets",
+      "Local cabs and sightseeing support",
+    ],
+
+    phone: "+91 93105 40905",
+    email: "reservations@vicohhotel.com",
+  },
+
+  /// Done
+  {
+    id: 8,
+    slug: "crestmont-admire-udaipur",
+    name: "Crestmont Admire, Udaipur",
+    metaTitle: "Crestmont Admire Udaipur | VICOH Hotel & Resorts",
+    metaDescription: "Discover Crestmont Admire in Udaipur, Rajasthan. Explore this Vicoh destination and plan your stay in Udaipur.",
+    destination: "Udaipur",
+    location: "Udaipur, Rajasthan",
+    heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1796810609/Fasad.jpg",
+
+    rating: 4.7,
+    reviews: 240,
+    price: 7500,
+    currency: "₹",
+
+    category: "Lake City Stay",
+
+    shortDescription:
+      "Udaipur is known for its lakes and palaces, and Crestmont Admire makes a good base to explore the City of Lakes at your own pace.",
+
+    description:
+      "Crestmont Admire is a relaxed stay in Udaipur, close to Lake Pichola, the City Palace and the old town lanes.",
+
+    rooms: "28 Keys / Rooms",
+
+    checkIn: "2:00 PM",
+    checkOut: "12:00 PM",
+
+    gallery: [
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810622/Resturant_entry.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810620/Recption_1.12.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810616/Reception_1.2.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810618/Reception_1.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810610/Lobby_Room.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810594/Copy_of_Room_twin_4.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810593/Copy_of_Room_Twin_3.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810589/Copy_of_Room_2.2.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810585/Copy_of_Room_1.7.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810583/Copy_of_Room_1.6.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810580/Copy_of_Resturant_Setting_Area_1.8.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810574/Conference_Area_1.2.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810574/Conference_Area_1.2_2.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810599/Copy_of_Washroom_1.2.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796810603/Copy_of_Washroom_3.2.png',
+    ],
+
+    amenities: [
+      "28 Keys / Rooms",
+      "Air-Conditioned Rooms",
+      "Free Wi-Fi",
+      "Rooftop Seating",
+      "Multi-Cuisine Restaurant",
+      "Travel Desk",
+      "Parking",
+    ],
+
+    dining: [
+      "Multi-Cuisine Restaurant",
+      "Rooftop Dining",
+      "Mewari Cuisine",
+    ],
+
+    experiences: [
+      "Boat rides on Lake Pichola",
+      "City Palace and Jagdish Temple visits",
+      "Sunset views over the old town",
+      // NEW (client)
+      "Nature trek",
+    ],
+
+    // ---------------- NEW (client data) ----------------
+
+    roomFacilities: [
+      "Tea / coffee maker",
+      "Cable / satellite LED TV",
+      "Wi-Fi in room",
+      "Bottled water in room",
+    ],
+
+    // CPAI -> epCp column, MAPAI -> map column. AP not given, so it shows "-"
+    tariff: [
+      { name: "Deluxe Room", epCp: 3000, map: 3500 },
+      { name: "Super Deluxe Room", epCp: 3700, map: 4000 },
+      { name: "Interconnected Rooms", epCp: 7000, map: 7500 },
+    ],
+
+    tariffNotes: {
+      extraAdult: "Child 12 yrs and above with bed is considered an adult: ₹1,000 per head per night on CP, ₹1,400 on MAP",
+      extraChild: "Child 6 to 12 yrs: ₹800 per head per night on CP, ₹1,000 on MAP",
+      gst: "Any change in taxes in the new Budget will be paid by the travel company or the guest directly",
+      seasonalTariff: "Rates are valid for all seasons",
+      weekendTariff: "Not valid for long weekends and festive seasons",
+      occupancy: "Deluxe and Super Deluxe rates are on double occupancy; Interconnected Rooms on quad occupancy",
+    },
+
+    facilities: {
+      parking: "Free parking",
+      travelDesk: "Available",
+      conferenceFacilities: "Conference hall and meeting rooms available",
+      other: "Nature trek, Doctor on call, Children's play area, Welcome drink on arrival day",
+    },
+
+    // Shows in "Conference, Banquet & Lawns" section
+    banquet: {
+      halls: [
+        { name: "Conference Hall (up to 50 pax)", area: "610 sq. ft." },
+      ],
+    },
+
+    cancellationPolicy: [
+      { period: "30 days or more before arrival", charge: "10% deduction" },
+      { period: "16 to 30 days before arrival", charge: "50% of the total package cost" },
+      { period: "Within 10 days of arrival / no show", charge: "No refund" },
+    ],
+
+    termsAndConditions: [
+      "Without a 30% advance payment, the reservation will not be held on a confirmed basis.",
+      "The above rates are not valid for long weekends and festive seasons.",
+      "In case of wedding or group events over your booking dates, we reserve the right to cancel unconfirmed reservations (without advance payment) without prior notice.",
+      "No refunds after issuing of the confirmation.",
+      "Accommodation shall be provided only for dates confirmed.",
+      "No refunds for unused nights.",
+      "Postponement amounts to cancellation.",
+      "No refunds in full or part for any service provided due to technical or other reasons beyond our control.",
+      "Non refundable / non transferable.",
+      "All disputes are subject to Delhi court jurisdiction only.",
+    ],
+
+    phone: "+91 93105 40905",
+    email: "reservations@vicohhotel.com",
+  },
+
+  ///Done
+ {
+    id: 9,
+    slug: "crestmont-nirvana-delhi",
+    name: "Crestmont Nirvana, Delhi",
+    metaTitle: "Crestmont Nirvana Delhi | VICOH Hotel & Resorts",
+    metaDescription: "Discover Crestmont Nirvana in Delhi. Explore this Vicoh destination and plan your stay in Delhi.",
+    destination: "Delhi",
+    location: "Delhi",
+    heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1796809887/Nirvana_Hotel.png",
+
+    rating: 4.5,
+    reviews: 300,
+    price: 6000,
+    currency: "₹",
+
+    category: "City Stay",
+
+    shortDescription:
+      "Old monuments, busy markets and modern Delhi, all within reach of one comfortable stay.",
+
+    description:
+      "Crestmont Nirvana is a well-connected stay in Delhi, close to its monuments, markets and metro stations.",
+
+    rooms: "40 Keys / Rooms",
+
+    checkIn: "2:00 PM",
+    checkOut: "12:00 PM",
+
+    gallery: [
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796809886/Deluxe-Room.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796809885/conference_Delhi.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796809882/2025-07-15.webp',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796809881/2025-06-08.webp',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796809879/2024-11-06.webp',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796809877/2024-10-27.webp',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796809894/WhatsApp_Image_2026-11-19_at_11.36.57_AM.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796809893/WhatsApp_Image_2026-11-19_at_11.36.57_AM_2.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796809891/WhatsApp_Image_2026-11-19_at_11.36.57_AM_1.jpg'
+    ],
+
+    amenities: [
+      "40 Keys / Rooms",
+      "Air-Conditioned Rooms",
+      "Free Wi-Fi",
+      "Restaurant",
+      "Meeting Room",
+      "24x7 Front Desk",
+      "Airport Transfers",
+    ],
+
+    dining: [
+      "Multi-Cuisine Restaurant",
+      "North Indian Cuisine",
+      "In-Room Dining",
+    ],
+
+    experiences: [
+      "Red Fort, India Gate and Humayun's Tomb",
+      "Street food and shopping in Old Delhi",
+      "Easy metro access across the city",
+    ],
+
+    // ---------------- NEW (client data) ----------------
+
+    roomFacilities: [
+      "Tea / coffee maker",
+      "Cable / satellite LED TV",
+      "Wi-Fi in room",
+      "Bottled water in room",
+    ],
+
+    // CPAI -> epCp column, MAPAI -> map column. AP not given, so it shows "-"
+    tariff: [
+      { name: "Deluxe Room", epCp: 4000, map: 5000 },
+      { name: "Super Deluxe Room", epCp: 5000, map: 6000 },
+    ],
+
+    tariffNotes: {
+      extraAdult: "Child 12 yrs and above with bed is considered an adult: ₹1,000 per head per night on CP, ₹1,400 on MAP",
+      extraChild: "Child 6 to 12 yrs: ₹800 per head per night on CP, ₹1,000 on MAP",
+      gst: "Any change in taxes in the new Budget will be paid by the travel company or the guest directly",
+      seasonalTariff: "Season special rates valid from 1 April 2026 to 1 March 2027",
+      weekendTariff: "Not valid for long weekends and festive seasons",
+      occupancy: "All rates are on double occupancy",
+    },
+
+    facilities: {
+      parking: "Free parking",
+      travelDesk: "Available",
+      conferenceFacilities: "Conference hall and meeting rooms available",
+      other: "Doctor on call, Children's play area, Welcome drink on arrival day",
+    },
+
+    // Shows in "Conference, Banquet & Lawns" section
+    banquet: {
+      halls: [
+        { name: "Conference Hall (up to 40-50 pax)", area: "800-1000 sq. ft." },
+      ],
+    },
+
+    cancellationPolicy: [
+      { period: "30 days or more before arrival", charge: "10% deduction" },
+      { period: "16 to 30 days before arrival", charge: "50% of the total package cost" },
+      { period: "Within 10 days of arrival / no show", charge: "No refund" },
+    ],
+
+    termsAndConditions: [
+      "Without a 30% advance payment, the reservation will not be held on a confirmed basis.",
+      "The above rates are not valid for long weekends and festive seasons.",
+      "In case of wedding or group events over your booking dates, we reserve the right to cancel unconfirmed reservations (without advance payment) without prior notice.",
+      "No refunds after issuing of the confirmation.",
+      "Accommodation shall be provided only for dates confirmed.",
+      "No refunds for unused nights.",
+      "Postponement amounts to cancellation.",
+      "No refunds in full or part for any service provided due to technical or other reasons beyond our control.",
+      "Non refundable / non transferable.",
+      "All disputes are subject to Delhi court jurisdiction only.",
+    ],
+
+    phone: "+91 93105 40905",
+    email: "reservations@vicohhotel.com",
+  },
+
+
+
+  {
+    id: 10,
+    slug: "crestmont-sunshine-dehradun",
+    name: "Crestmont Sunshine, Dehradun",
+    metaTitle: "Crestmont Sunshine Dehradun | VICOH Hotel & Resorts",
+    metaDescription: "Discover Crestmont Sunshine in Dehradun, Uttarakhand. Explore this Vicoh destination and plan your stay in Dehradun.",
+    destination: "Dehradun",
+    location: "Dehradun, Uttarakhand",
+    heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1796802456/Facade_3.png",
+
+    rating: 4.5,
+    reviews: 160,
+    price: 5000,
+    currency: "₹",
+
+    category: "Foothills Stay",
+
+    shortDescription:
+      "A stay that mixes city comforts with the green foothills around Dehradun. Good for short breaks and for trips into the hills.",
+
+    description:
+      "Crestmont Sunshine is a friendly stay in Dehradun with easy access to Mussoorie, Rishikesh and the green foothills nearby.",
+
+    rooms: "24 Keys / Rooms",
+
+    checkIn: "2:00 PM",
+    checkOut: "12:00 PM",
+
+    gallery: [
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796802457/Lobby_Entr.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796802457/Lobby_Entr.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796802457/La_Crest_Restaurant.webp',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796802462/Room1.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796802461/Rasturant.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796802460/Premium_Room.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796802451/Confrance.png',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796802449/conference_hall_sunshine.webp',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796802448/Banquet_Hall.webp',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796802450/Coffee_Shop_2.png'
+    ],
+
+    amenities: [
+      "24 Keys / Rooms",
+      "Air-Conditioned Rooms",
+      "Free Wi-Fi",
+      "Garden Seating",
+      "Restaurant",
+      "Travel Desk",
+      "Parking",
+    ],
+
+    dining: [
+      "Multi-Cuisine Restaurant",
+      "Garhwali Cuisine",
+      "In-Room Dining",
+    ],
+
+    experiences: [
+      "Day trips to Mussoorie",
+      "Easy drive to Rishikesh and Haridwar",
+      "Cafés and markets in the city",
+    ],
+
+    phone: "+91 93105 40905",
+    email: "reservations@vicohhotel.com",
+  },
+
+
+///Done
+  {
+    id: 11,
+    slug: "crestmont-snowview-ranikhet",
+    name: "Crestmont Snowview, Ranikhet",
+    metaTitle: "Crestmont Snowview Ranikhet | VICOH Hotel & Resorts",
+    metaDescription: "Discover Crestmont Snowview in Ranikhet, Uttarakhand. Explore this Vicoh destination and plan your stay in Ranikhet.",
+    destination: "Ranikhet",
+    location: "Ranikhet, Uttarakhand",
+    heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1796808009/WhatsApp_Image_2024-05-21_at_3.22.24_PM_1.jpg",
+
+    rating: 4.7,
+    reviews: 140,
+    price: 5500,
+    currency: "₹",
+
+    category: "Hill Retreat",
+
+    shortDescription:
+      "Pine forests, fresh mountain air and a slower pace. Crestmont Snowview is for people who want to unwind in Ranikhet.",
+
+    description:
+      "Crestmont Snowview is a quiet retreat in Ranikhet, surrounded by pine forests and mountain views.",
+
+    rooms: "18 Keys / Rooms",
+
+    checkIn: "2:00 PM",
+    checkOut: "12:00 PM",
+
+    gallery: [
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796808019/WhatsApp_Image_2024-06-11_at_9.34.57_PM_1.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796807993/IMG_3670.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796808000/IMG_3676.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796807957/IMG_3456.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796807956/IMG_3455.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796807978/IMG_3646.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796807980/IMG_3647.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796807987/IMG_3659.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796808010/WhatsApp_Image_2024-05-21_at_3.22.24_PM.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796807961/IMG_3458.jpg',
+
+    ],
+
+    amenities: [
+      "18 Keys / Rooms",
+      "Mountain View Rooms",
+      "Room Heaters",
+      "Free Wi-Fi",
+      "Restaurant",
+      "Bonfire Area",
+      "Parking",
+    ],
+
+    dining: [
+      "Mountain View Restaurant",
+      "Kumaoni Cuisine",
+      "Bonfire Dining",
+      // NEW (client)
+      "Multi-Cuisine Restaurant",
+      "Café Area",
+    ],
+
+    experiences: [
+      "Walks through pine forests",
+      "Himalayan views on clear days",
+      "Quiet evenings by the bonfire",
+      // NEW (client)
+      "Nature trek",
+    ],
+
+    // ---------------- NEW (client data) ----------------
+
+    // "In Every Room" list on the details page
+    roomFacilities: [
+      "Himalayas-facing room with balcony",
+      "Private balcony",
+      "Tea / coffee maker",
+      "Cable / satellite LED TV",
+      "Wi-Fi in room",
+      "Bottled water in room",
+    ],
+
+    // Tariff table (CP -> epCp column). AP not given by client, so it shows "-"
+    tariff: [
+      { name: "Mountain View Room with Balcony", epCp: 3000, map: 4000 },
+      { name: "Valley View Room with Balcony", epCp: 4500, map: 5000 },
+      { name: "Snow View Room with Balcony", epCp: 5500, map: 6000 },
+    ],
+
+    tariffNotes: {
+      extraAdult: "Child 12 yrs and above with bed is considered an adult: ₹1,000 per head per night on CP, ₹1,500 on MAP",
+      extraChild: "Child 6 to 12 yrs: ₹600 per head per night on CP, ₹800 on MAP",
+      gst: "Any change in taxes in the new Budget will be paid by the travel company or the guest directly",
+      seasonalTariff: "Rates are valid for all seasons",
+      weekendTariff: "Not valid for long weekends and festive seasons",
+      occupancy: "All rates are on double occupancy",
+    },
+
+    // "Other Property Facilities" block (keys are the ones the page already knows)
+    facilities: {
+      parking: "Free parking",
+      travelDesk: "Available",
+      conferenceFacilities: "Conference hall available",
+      other: "Nature trek, Doctor on call, Children's play area, Welcome drink on arrival day",
+    },
+
+    // New "Policies & Terms" section (needs the page addition)
+    cancellationPolicy: [
+      { period: "30 days or more before arrival", charge: "10% deduction" },
+      { period: "16 to 30 days before arrival", charge: "50% of the total package cost" },
+      { period: "Within 10 days of arrival / no show", charge: "No refund" },
+    ],
+
+    termsAndConditions: [
+      "Without a 30% advance payment, the reservation will not be held on a confirmed basis.",
+      "The above rates are not valid for long weekends and festive seasons.",
+      "In case of wedding or group events over your booking dates, we reserve the right to cancel unconfirmed reservations (without advance payment) without prior notice.",
+      "No refunds after issuing of the confirmation.",
+      "Accommodation shall be provided only for dates confirmed.",
+      "No refunds for unused nights.",
+      "Postponement amounts to cancellation.",
+      "No refunds in full or part for any service provided due to technical or other reasons beyond our control.",
+      "Non refundable / non transferable.",
+      "All disputes are subject to Delhi court jurisdiction only.",
+    ],
+
+    phone: "+91 93105 40905",
+    email: "reservations@vicohhotel.com",
+  },
+
+  {
+    id: 12,
+    slug: "cielorra-villas-calangute",
+    name: "Cielorra Villas – Calangute Beach",
+    metaTitle: "Cielorra Villas Calangute Beach Goa | VICOH Hotel & Resorts",
+    metaDescription: "Discover Cielorra Villas in Calangute Beach, North Goa, India. Explore this Vicoh destination and plan your stay in Goa.",
+    destination: "Goa",
+    location: "Calangute Beach, North Goa, India",
+    heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1796811515/WhatsApp_Image_2024-01-24_at_2.08.30_PM_3.jpg",
+
+    rating: 4.8,
+    reviews: 275,
+    price: 12000,
+    currency: "₹",
+
+    category: "Beach Villa",
+
+    shortDescription:
+      "Close to the beach, local cafés and shacks. A good pick for an easy coastal holiday with family or friends.",
+
+    description:
+      "Cielorra Villas offers spacious villa stays a short distance from Calangute Beach, close to local cafés and beach shacks.",
+
+    rooms: "10 Villas",
+
+    checkIn: "2:00 PM",
+    checkOut: "11:00 AM",
+
+    gallery: [
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796812000/WhatsApp_Image_2024-01-24_at_2.05.29_PM.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796811997/WhatsApp_Image_2024-01-24_at_2.05.28_PM.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796811522/WhatsApp_Image_2024-01-24_at_2.08.52_PM_4.jpg ',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796811519/WhatsApp_Image_2024-01-24_at_2.08.50_PM_3.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796812007/_I2A0515.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796812026/_MG_8581.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796812022/_MG_8574.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796812024/_MG_8575.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796812017/_MG_8566.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796811993/ataraxia-1672.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796811990/ataraxia-1669.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796811987/ataraxia-1667.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796811983/Ataraxia_Spa-5393.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796812039/Ataraxia_Spa-5382.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796812032/Ataraxia_Spa-5373.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796811487/_I2A0417.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796811489/_I2A0421.jpg'
+    ],
+
+    amenities: [
+      "10 Villas",
+      "Private Villas",
+      "Swimming Pool",
+      "Air-Conditioned Rooms",
+      "Free Wi-Fi",
+      "Kitchenette",
+      "Parking",
+    ],
+
+    dining: [
+      "In-Villa Dining",
+      "Goan Cuisine",
+      "Nearby Beach Shacks",
+    ],
+
+    experiences: [
+      "Short walk to Calangute Beach",
+      "Cafés and shacks nearby",
+      "Trips to Baga, Anjuna and Fort Aguada",
+    ],
+
+    phone: "+91 93105 40905",
+    email: "reservations@vicohhotel.com",
+  },
 
 
 ];
@@ -740,30 +1326,30 @@ export const weddingsData = [
     }
   },
 
-{
-  id: "uttarakhand-himalayan-wedding",
-  slug: "uttarakhand-himalayan-wedding",
-  title: "Uttarakhand Himalayan & Riverside Weddings",
-  metaTitle: "Uttarakhand Destination Wedding | VICOH Hotel & Resorts",
-  metaDescription: "Plan a Uttarakhand destination wedding among Himalayan hill resorts, riverside venues and forest retreats near Rishikesh and Jim Corbett.",
-  destination: "Uttarakhand, India",
-  heroImage: "/images/Banner/Mountain Haldi Celebration in the Pines.png",
-  shortDesc: "Misty mountain views, forest resorts and peaceful riverside settings for a wedding that feels calm and unforgettable.",
-  overview: "Uttarakhand brings together nature, tradition and comfort in one destination. From riverside ceremonies near Rishikesh and forest resorts in Jim Corbett to hill-top lawns in Mussoorie, every setting gives your celebration a peaceful backdrop and beautiful photographs.",
-  features: [
-    "Himalayan Mountain View Venues",
-    "Riverside and Ganga Aarti Style Ceremonies",
-    "Private Forest Resort Privatization"
-  ],
-  details: {
-    venue: "Hill Resorts, Riverside Lawns & Forest Retreats",
-    accommodation: "Comfortable Resort Rooms, Cottages & Boutique Stays",
-    decor: "Floral Mandaps, Fairy Lights & Nature-Inspired Themes",
-    catering: "North Indian, Pahadi & Multi-Cuisine Menus",
-    transfers: "Guest Pickup from Dehradun and Delhi, Local Vehicles for Families",
-    hospitality: "Dedicated Planner for Guests, Rooms & Ceremony Support"
+  {
+    id: "uttarakhand-himalayan-wedding",
+    slug: "uttarakhand-himalayan-wedding",
+    title: "Uttarakhand Himalayan & Riverside Weddings",
+    metaTitle: "Uttarakhand Destination Wedding | VICOH Hotel & Resorts",
+    metaDescription: "Plan a Uttarakhand destination wedding among Himalayan hill resorts, riverside venues and forest retreats near Rishikesh and Jim Corbett.",
+    destination: "Uttarakhand, India",
+    heroImage: "/images/Banner/Mountain Haldi Celebration in the Pines.png",
+    shortDesc: "Misty mountain views, forest resorts and peaceful riverside settings for a wedding that feels calm and unforgettable.",
+    overview: "Uttarakhand brings together nature, tradition and comfort in one destination. From riverside ceremonies near Rishikesh and forest resorts in Jim Corbett to hill-top lawns in Mussoorie, every setting gives your celebration a peaceful backdrop and beautiful photographs.",
+    features: [
+      "Himalayan Mountain View Venues",
+      "Riverside and Ganga Aarti Style Ceremonies",
+      "Private Forest Resort Privatization"
+    ],
+    details: {
+      venue: "Hill Resorts, Riverside Lawns & Forest Retreats",
+      accommodation: "Comfortable Resort Rooms, Cottages & Boutique Stays",
+      decor: "Floral Mandaps, Fairy Lights & Nature-Inspired Themes",
+      catering: "North Indian, Pahadi & Multi-Cuisine Menus",
+      transfers: "Guest Pickup from Dehradun and Delhi, Local Vehicles for Families",
+      hospitality: "Dedicated Planner for Guests, Rooms & Ceremony Support"
+    }
   }
-}
 ];
 
 
