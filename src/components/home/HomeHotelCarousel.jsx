@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Navigation, Pagination } from 'swiper/modules';
 import 'swiper/css';
@@ -22,19 +22,26 @@ const itemVariants = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] } },
 };
 
-export default function HomeHotelCarousel({ hotels, SectionTitle }) {
+export default function HomeHotelCarousel({ hotels = [], SectionTitle }) {
+  // Infinite loop tabhi jab slides kaafi hon, warna rewind (last ke baad wapas first)
+  const canLoop = hotels.length >= 6;
+
   return (
     <section className="py-16 px-6 md:px-12 max-w-7xl mx-auto">
-      <motion.div
+      <m.div
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: '-50px' }}
         variants={fadeInUp}
       >
-        <SectionTitle subtitle="OUR PROPERTIES" title="Hotels & Villas Across India" paragraph="Wildlife trips, beach holidays and mountain breaks. Find a stay in the destination you love, with the comfort you'd expect from premium hotels in India." />
-      </motion.div>
+        <SectionTitle
+          subtitle="OUR PROPERTIES"
+          title="Hotels & Villas Across India"
+          paragraph="Wildlife trips, beach holidays and mountain breaks. Find a stay in the destination you love, with the comfort you'd expect from premium hotels in India."
+        />
+      </m.div>
 
-      <motion.div
+      <m.div
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: '-50px' }}
@@ -45,10 +52,16 @@ export default function HomeHotelCarousel({ hotels, SectionTitle }) {
           modules={[Navigation, Pagination, Autoplay]}
           spaceBetween={32}
           slidesPerView={1}
+          speed={700}
           navigation
           pagination={{ clickable: true }}
-          autoplay={{ delay: 3500, disableOnInteraction: false, pauseOnMouseHover: true }}
-          loop={hotels.length > 3}
+          autoplay={{
+            delay: 3500,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          }}
+          loop={canLoop}
+          rewind={!canLoop}
           breakpoints={{
             640: { slidesPerView: 1.5 },
             768: { slidesPerView: 2 },
@@ -57,8 +70,8 @@ export default function HomeHotelCarousel({ hotels, SectionTitle }) {
           className="!pb-12"
         >
           {hotels.map((hotel) => (
-            <SwiperSlide key={hotel.id} className="!h-auto">
-              <motion.div
+            <SwiperSlide key={hotel.slug} className="!h-auto">
+              <m.div
                 variants={itemVariants}
                 whileHover={{ y: -6 }}
                 className="group h-full bg-white border border-[#E5DCC3] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300"
@@ -82,12 +95,14 @@ export default function HomeHotelCarousel({ hotels, SectionTitle }) {
                     {hotel.location}
                   </span>
                   <h3 className="text-lg font-serif text-[#1C1C1C] mb-3">{hotel.name}</h3>
-                  <p className="text-xs text-[#555] leading-relaxed mb-6 line-clamp-2">{hotel.description}</p>
+                  <p className="text-xs text-[#555] leading-relaxed mb-6 line-clamp-2">
+                    {hotel.description}
+                  </p>
 
                   <div className="flex items-center justify-between mb-6">
-                    <div className="text-right">
-                      <p className="font-serif text-lg text-[#1C1C1C]">From &#8377;{hotel.price} / night</p>
-                    </div>
+                    <p className="font-serif text-lg text-[#1C1C1C]">
+                      From &#8377;{hotel.price} / night
+                    </p>
                   </div>
 
                   <Link
@@ -97,11 +112,11 @@ export default function HomeHotelCarousel({ hotels, SectionTitle }) {
                     Discover Hotel {'\u2192'}
                   </Link>
                 </div>
-              </motion.div>
+              </m.div>
             </SwiperSlide>
           ))}
         </Swiper>
-      </motion.div>
+      </m.div>
     </section>
   );
 }

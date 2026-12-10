@@ -207,11 +207,16 @@ export default function Home() {
   const featuredHotel = ourHotelsData.find(
     (hotel) => hotel.slug === "sparklyn-view-manali"
   );
-  const homePropertyCopy = [
+  const homePropertyOverrides = [
     { slug: 'cielorra-villas-goa', name: 'Cielorra Heritage Villa', location: 'Anjuna, North Goa', description: "This villa is a 130-year-old Portuguese-style home, so it has more character than a typical holiday rental. Three bedrooms, a private pool and room for up to 6 guests. Good for families, or for friends who'd like a house to themselves instead of a hotel corridor.", price: '18,000' },
     { slug: 'cielorra-villas-assagao', name: 'Cielorra Villas \u2013 Assagao', location: 'Assagao, North Goa', description: "A peaceful 3-bedroom villa with a private pool, in one of the most sought-after parts of North Goa. Anjuna, Calangute and Candolim are a short drive away, so you can go out for the day and come back to your own quiet corner. Sleeps up to 6 guests.", price: '17,000' },
     { slug: 'onyxx-nature-resort', name: 'Onyxx Nature Resort', location: 'Choii, Ramnagar, Uttarakhand', description: 'A 6-acre resort with open green space around it. It has 54 suites and pool villas, and a multi-cuisine restaurant on site. A sensible base for a Jim Corbett trip, and large enough for a family gathering, a wedding or a team offsite.', price: '7,500' },
-  ].map((copy) => ({ ...ourHotelsData.find((hotel) => hotel.slug === copy.slug), ...copy }));
+  ];
+
+  const homePropertyCopy = ourHotelsData.map((hotel) => {
+    const override = homePropertyOverrides.find((c) => c.slug === hotel.slug);
+    return override ? { ...hotel, ...override } : hotel;
+  });
   const homeWeddingCopy = [
     { title: 'Udaipur Destination Wedding', destination: 'Udaipur', shortDesc: 'Udaipur is already a wedding city, with lakes, palaces and candlelit ghats. We help you plan around that setting so the ceremony feels royal without feeling over-staged.' },
     { title: 'Goa Luxury Beachfront Nuptials', destination: 'Goa', shortDesc: "Vows at golden hour, bohemian decor, and a celebration that spills onto the sand. Goa weddings work best when they feel relaxed, and that's how we plan them." },
