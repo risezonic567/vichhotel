@@ -1,29 +1,5 @@
 
-const draft = (id, slug, name, destination, location) => ({
-  id,
-  slug,
-  name,
-  destination,
-  location,
-  metaTitle: `${name} | VICOH Hotel & Resorts`,
-  metaDescription: `Explore ${name} in ${location}. Discover the stay and experiences available at this Vicoh Hotel & Resorts destination.`,
-  heroImage: "",
-  price: 0,
-  currency: "₹",
-  category: "",
-  shortDescription: "",
-  description: "",
-  rooms: "",
-  checkIn: "",
-  checkOut: "",
-  gallery: [],
-  amenities: [],
-  dining: [],
-  experiences: [],
-  phone: "+91 93105 40905",
-  email: "",
-  draft: true,
-});
+
 
 export const ourHotelsData = [
 
