@@ -52,7 +52,7 @@ const TARIFF_NOTE_LABELS = {
   seasonalTariff: "Seasonal Tariff",
   weekendTariff: "Weekend Tariff",
   specialPackages: "Special Packages",
-  occupancy: "Occupancy",   
+  occupancy: "Occupancy",
 };
 
 const DISTANCE_LABELS = {
@@ -714,7 +714,7 @@ const HotelDetails = () => {
         </>
       )}
 
-       {/* NEW: Cancellation Policy & Terms */}
+      {/* NEW: Cancellation Policy & Terms */}
       {(hotel.cancellationPolicy?.length > 0 || hotel.termsAndConditions?.length > 0) && (
         <>
           <SectionDivider variant="arch" />

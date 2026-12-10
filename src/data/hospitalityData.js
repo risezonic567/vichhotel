@@ -1,5 +1,4 @@
-// Centralized editable placeholder data for Vibe Collective Hospitality
-// TODO: client verify property/event details, contacts, prices and review claims before publishing.
+
 const draft = (id, slug, name, destination, location) => ({
   id,
   slug,
@@ -470,6 +469,7 @@ export const ourHotelsData = [
     factSheet: { preparedBy: "Arjun Sharma", date: "" },
   },
 
+  //Done Ashapurna
   {
     id: 6,
     slug: "crestmont-ashapurna-jaipur",
@@ -534,12 +534,90 @@ export const ourHotelsData = [
       "Easy access to Amer Fort and City Palace",
       "Shopping in the local bazaars",
       "Local sightseeing through the travel desk",
+      // NEW (client)
+      "Nature trek",
+    ],
+
+    // ---------------- NEW (client data) ----------------
+
+    // client wrote "Bani park" next to the hotel name
+    address: "Bani Park, Jaipur, Rajasthan",
+
+    roomFacilities: [
+      "Private balcony rooms",
+      "Tea / coffee maker",
+      "Cable / satellite LED TV",
+      "Wi-Fi in room",
+      "Bottled water in room",
+    ],
+
+    // WINTER rates (1 Oct 2026 - 31 Mar 2027) are live right now.
+    // CPAI -> epCp column, MAPAI -> map column. AP not given, so it shows "-"
+    tariff: [
+      { name: "Deluxe Room", epCp: 3500, map: 4000 },
+      { name: "Premium Room", epCp: 4000, map: 4500 },
+      { name: "Suite Room", epCp: 4500, map: 5000 },
+    ],
+
+    // SUMMER rates (1 Apr 2026 - 30 Sep 2026) are over. Keep this for next April:
+    // tariff: [
+    //   { name: "Deluxe Room", epCp: 2500, map: 3000 },
+    //   { name: "Premium Room", epCp: 3000, map: 3500 },
+    //   { name: "Suite Room", epCp: 3500, map: 4000 },
+    // ],
+
+    tariffNotes: {
+      extraAdult: "Child 12 yrs and above with bed is considered an adult: ₹1,000 per head per night on CP, ₹1,400 on MAP",
+      extraChild: "Child 6 to 12 yrs: ₹800 per head per night on CP, ₹1,000 on MAP",
+      gst: "Any change in taxes in the new Budget will be paid by the travel company or the guest directly",
+      seasonalTariff: "Winter rates valid from 1 October 2026 to 31 March 2027",
+      weekendTariff: "Not valid for long weekends and festive seasons",
+      occupancy: "All rates are on double occupancy",
+    },
+
+    facilities: {
+      parking: "Free parking",
+      travelDesk: "Available",
+      conferenceFacilities: "Conference hall and meeting rooms available",
+      other: "Nature trek, Doctor on call, Children's play area, Welcome drink on arrival day",
+    },
+
+    // Shows in "Conference, Banquet & Lawns" section
+    banquet: {
+      halls: [
+        { name: "Conference Hall", area: "1,500 sq. ft.", theatre: "100", cluster: "70" },
+      ],
+    },
+
+    lawns: {
+      eventCapacity: "200 to 250 pax for weddings, events, groups etc.",
+    },
+
+    cancellationPolicy: [
+      { period: "30 days or more before arrival", charge: "10% deduction" },
+      { period: "16 to 30 days before arrival", charge: "50% of the total package cost" },
+      { period: "Within 10 days of arrival / no show", charge: "No refund" },
+    ],
+
+    termsAndConditions: [
+      "Without a 30% advance payment, the reservation will not be held on a confirmed basis.",
+      "The above rates are not valid for long weekends and festive seasons.",
+      "In case of wedding or group events over your booking dates, we reserve the right to cancel unconfirmed reservations (without advance payment) without prior notice.",
+      "No refunds after issuing of the confirmation.",
+      "Accommodation shall be provided only for dates confirmed.",
+      "No refunds for unused nights.",
+      "Postponement amounts to cancellation.",
+      "No refunds in full or part for any service provided due to technical or other reasons beyond our control.",
+      "Non refundable / non transferable.",
+      "All disputes are subject to Delhi court jurisdiction only.",
     ],
 
     phone: "+91 93105 40905",
     email: "reservations@vicohhotel.com",
   },
 
+
+  //Done Royal
   {
     id: 7,
     slug: "crestmont-royals-jaipur",
@@ -594,19 +672,96 @@ export const ourHotelsData = [
       "Restaurant",
       "Rajasthani Cuisine",
       "In-Room Dining",
+      // NEW (client)
+      "Multi-Cuisine Restaurant",
     ],
 
     experiences: [
       "Day trips to the forts and palaces of Jaipur",
       "Evenings at the old markets",
       "Local cabs and sightseeing support",
+      // NEW (client)
+      "Nature trek",
+    ],
+
+    // ---------------- NEW (client data) ----------------
+
+    // client wrote "Rajapark" next to the hotel name
+    address: "Rajapark, Jaipur, Rajasthan",
+
+    roomFacilities: [
+      "Private balcony rooms",
+      "Tea / coffee maker",
+      "Cable / satellite LED TV",
+      "Wi-Fi in room",
+      "Bottled water in room",
+    ],
+
+    // WINTER rates (1 Oct 2026 - 31 Mar 2027) are live right now.
+    // CPAI -> epCp column, MAPAI -> map column. AP not given, so it shows "-"
+    tariff: [
+      { name: "Deluxe Room", epCp: 4000, map: 4500 },
+      { name: "Premium Room", epCp: 5000, map: 6500 },
+      { name: "Suite Room", epCp: 6500, map: 7000 },
+    ],
+
+    // SUMMER rates (1 Apr 2026 - 30 Sep 2026) are over. Keep this for next April:
+    // the client's header only named "Deluxe" and "Suite", the middle column had no
+    // name, so "Premium Room" below is an assumption, confirm with the client.
+    // tariff: [
+    //   { name: "Deluxe Room", epCp: 3000, map: 3500 },
+    //   { name: "Premium Room", epCp: 3500, map: 4000 },
+    //   { name: "Suite Room", epCp: 4500, map: 5500 },
+    // ],
+
+    tariffNotes: {
+      extraAdult: "Child 12 yrs and above with bed is considered an adult: ₹1,000 per head per night on CP, ₹1,400 on MAP",
+      extraChild: "Child 6 to 12 yrs: ₹800 per head per night on CP, ₹1,000 on MAP",
+      gst: "Any change in taxes in the new Budget will be paid by the travel company or the guest directly",
+      seasonalTariff: "Winter rates valid from 1 October 2026 to 31 March 2027",
+      weekendTariff: "Not valid for long weekends and festive seasons",
+      occupancy: "All rates are on double occupancy",
+    },
+
+    facilities: {
+      parking: "Free parking",
+      travelDesk: "Available",
+      conferenceFacilities: "Conference halls and meeting rooms available",
+      other: "Nature trek, Doctor on call, Children's play area, Welcome drink on arrival day",
+    },
+
+    // Shows in "Conference, Banquet & Lawns" section
+    banquet: {
+      halls: [
+        { name: "Rang Mahal", area: "2,800 sq. ft. (height 10 ft)" },
+        { name: "Kala Mahal", area: "2,600 sq. ft. (height 14 ft)" },
+      ],
+    },
+
+    cancellationPolicy: [
+      { period: "30 days or more before arrival", charge: "10% deduction" },
+      { period: "16 to 30 days before arrival", charge: "50% of the total package cost" },
+      { period: "Within 10 days of arrival / no show", charge: "No refund" },
+    ],
+
+    termsAndConditions: [
+      "Without a 30% advance payment, the reservation will not be held on a confirmed basis.",
+      "The above rates are not valid for long weekends and festive seasons.",
+      "In case of wedding or group events over your booking dates, we reserve the right to cancel unconfirmed reservations (without advance payment) without prior notice.",
+      "No refunds after issuing of the confirmation.",
+      "Accommodation shall be provided only for dates confirmed.",
+      "No refunds for unused nights.",
+      "Postponement amounts to cancellation.",
+      "No refunds in full or part for any service provided due to technical or other reasons beyond our control.",
+      "Non refundable / non transferable.",
+      "All disputes are subject to Delhi court jurisdiction only.",
     ],
 
     phone: "+91 93105 40905",
     email: "reservations@vicohhotel.com",
   },
 
-  /// Done
+  /// Done admire udaipur
   {
     id: 8,
     slug: "crestmont-admire-udaipur",
@@ -739,8 +894,8 @@ export const ourHotelsData = [
     email: "reservations@vicohhotel.com",
   },
 
-  ///Done
- {
+  ///Done delhi nirvana
+  {
     id: 9,
     slug: "crestmont-nirvana-delhi",
     name: "Crestmont Nirvana, Delhi",
@@ -863,8 +1018,7 @@ export const ourHotelsData = [
     email: "reservations@vicohhotel.com",
   },
 
-
-
+  // Done sunshine dehradun
   {
     id: 10,
     slug: "crestmont-sunshine-dehradun",
@@ -928,12 +1082,81 @@ export const ourHotelsData = [
       "Cafés and markets in the city",
     ],
 
+    // ---------------- NEW (client data) ----------------
+
+    // client wrote "Sahastradhara Road" next to the hotel name
+    address: "Sahastradhara Road, Dehradun, Uttarakhand",
+
+    // Room counts given by client (size not given, so it is left out)
+    roomCategories: [
+      { name: "Deluxe Room", rooms: 21 },
+      { name: "Executive Room", rooms: 6 },
+      { name: "Premium Room", rooms: 3 },
+    ],
+
+    roomFacilities: [
+      "Well-appointed, neat and clean rooms",
+      "Cable / satellite LED TV",
+      "Bottled water in room",
+    ],
+
+    // CPAI -> epCp column, MAPAI -> map column. AP not given, so it shows "-"
+    tariff: [
+      { name: "Deluxe Room", epCp: 4500, map: 5500 },
+      { name: "Executive Room", epCp: 5500, map: 6500 },
+      { name: "Premium Room", epCp: 6500, map: 7500 },
+    ],
+
+    tariffNotes: {
+      extraAdult: "Child 12 yrs and above with bed is considered an adult: ₹2,100 per head per night on CP, ₹2,600 on MAP",
+      extraChild: "Child 6 to 12 yrs: ₹1,500 per head per night on CP, ₹1,800 on MAP",
+      gst: "Any change in taxes in the new Budget will be paid by the travel company or the guest directly",
+      seasonalTariff: "Rates are valid for all seasons",
+      weekendTariff: "Not valid for long weekends and festive seasons",
+      occupancy: "All rates are on double occupancy",
+    },
+
+    facilities: {
+      travelDesk: "Available",
+      conferenceFacilities: "Conference hall available",
+      weddingEventFacilities: "Two banquet halls for weddings, events and groups",
+      other: "Doctor on call, Welcome drink on arrival day, 3 Deluxe twin bed rooms and 1 Premium twin bed room",
+    },
+
+    // Shows in "Conference, Banquet & Lawns" section.
+    // "type" needs the one-line page change (see reply), otherwise the card label says "Conference Hall"
+    banquet: {
+      halls: [
+        { type: "Banquet Hall", name: "Banquet Hall I", area: "Up to 300 guests for weddings, events and groups" },
+        { type: "Banquet Hall", name: "Banquet Hall II", area: "Up to 250 guests for birthday parties, anniversaries etc." },
+      ],
+    },
+
+    cancellationPolicy: [
+      { period: "30 days or more before arrival", charge: "10% deduction" },
+      { period: "16 to 30 days before arrival", charge: "50% of the total package cost" },
+      { period: "Within 10 days of arrival / no show", charge: "No refund" },
+    ],
+
+    termsAndConditions: [
+      "Without a 30% advance payment, the reservation will not be held on a confirmed basis.",
+      "The above rates are not valid for long weekends and festive seasons.",
+      "In case of wedding or group events over your booking dates, we reserve the right to cancel unconfirmed reservations (without advance payment) without prior notice.",
+      "No refunds after issuing of the confirmation.",
+      "Accommodation shall be provided only for dates confirmed.",
+      "No refunds for unused nights.",
+      "Postponement amounts to cancellation.",
+      "No refunds in full or part for any service provided due to technical or other reasons beyond our control.",
+      "Non refundable / non transferable.",
+      "All disputes are subject to Delhi court jurisdiction only.",
+    ],
+
     phone: "+91 93105 40905",
     email: "reservations@vicohhotel.com",
   },
 
 
-///Done
+  ///Done ranikhet snowview
   {
     id: 11,
     slug: "crestmont-snowview-ranikhet",
@@ -1063,14 +1286,16 @@ export const ourHotelsData = [
     email: "reservations@vicohhotel.com",
   },
 
-  {
+
+  // Done ataraxia dehradun
+ {
     id: 12,
-    slug: "cielorra-villas-calangute",
-    name: "Cielorra Villas – Calangute Beach",
-    metaTitle: "Cielorra Villas Calangute Beach Goa | VICOH Hotel & Resorts",
-    metaDescription: "Discover Cielorra Villas in Calangute Beach, North Goa, India. Explore this Vicoh destination and plan your stay in Goa.",
-    destination: "Goa",
-    location: "Calangute Beach, North Goa, India",
+    slug: "crestmont-ataraxia-dehradun",
+    name: "Crestmont Ataraxia Resort, Dehradun",
+    metaTitle: "Crestmont Ataraxia Resort Dehradun | VICOH Hotel & Resorts",
+    metaDescription: "Discover Crestmont Ataraxia Resort in Dehradun, Uttarakhand. Explore this Vicoh destination and plan your stay in Dehradun.",
+    destination: "Dehradun",
+    location: "Dehradun, Uttarakhand",
     heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1796811515/WhatsApp_Image_2024-01-24_at_2.08.30_PM_3.jpg",
 
     rating: 4.8,
@@ -1078,15 +1303,15 @@ export const ourHotelsData = [
     price: 12000,
     currency: "₹",
 
-    category: "Beach Villa",
+    category: "Resort Stay",
 
     shortDescription:
-      "Close to the beach, local cafés and shacks. A good pick for an easy coastal holiday with family or friends.",
+      "A resort stay in Dehradun with garden, jungle and pool view rooms. A good pick for a relaxed break with family or friends.",
 
     description:
-      "Cielorra Villas offers spacious villa stays a short distance from Calangute Beach, close to local cafés and beach shacks.",
+      "Crestmont Ataraxia Resort is a peaceful resort stay in Dehradun, with garden view, jungle view and pool view rooms and a lawn for weddings and events.",
 
-    rooms: "10 Villas",
+    rooms: "Garden, Jungle & Pool View Rooms",
 
     checkIn: "2:00 PM",
     checkOut: "11:00 AM",
@@ -1112,31 +1337,236 @@ export const ourHotelsData = [
     ],
 
     amenities: [
-      "10 Villas",
-      "Private Villas",
+      "Garden View Rooms",
+      "Jungle View Rooms",
+      "Pool View Rooms",
       "Swimming Pool",
       "Air-Conditioned Rooms",
-      "Free Wi-Fi",
-      "Kitchenette",
+      "Wi-Fi in Reception Area",
       "Parking",
     ],
 
     dining: [
-      "In-Villa Dining",
-      "Goan Cuisine",
-      "Nearby Beach Shacks",
+      "Multi-Cuisine Restaurant",
+      "Café Area",
     ],
 
     experiences: [
-      "Short walk to Calangute Beach",
-      "Cafés and shacks nearby",
-      "Trips to Baga, Anjuna and Fort Aguada",
+      "Garden, jungle and pool view rooms",
+      "Day trips to Mussoorie and Rishikesh",
+      "Lawn for weddings and events",
+    ],
+
+    // ---------------- NEW (client data) ----------------
+
+    // client wrote "Bisht Gaon" next to the hotel name
+    address: "Bisht Gaon, Dehradun, Uttarakhand",
+
+    roomFacilities: [
+      "Well-appointed, neat and clean rooms",
+      "Tea / coffee maker",
+      "Cable / satellite LED TV",
+      "Bottled water in room",
+    ],
+
+    // Client gave the same rates for 1 Apr - 30 Jun 2026 (Summer) and
+    // 1 Jul 2026 - 30 Mar 2027 (Winter), so one table is enough.
+    // CPAI -> epCp column, MAPAI -> map column. AP not given, so it shows "-"
+    tariff: [
+      { name: "Garden View Room", epCp: 8500, map: 9500 },
+      { name: "Jungle View Room", epCp: 9000, map: 10000 },
+      { name: "Pool View Room", epCp: 10000, map: 10500 },
+    ],
+
+    tariffNotes: {
+      extraAdult: "Child 12 yrs and above with bed is considered an adult: ₹2,100 per head per night on CP, ₹2,600 on MAP",
+      extraChild: "Child 6 to 12 yrs: ₹1,500 per head per night on CP, ₹1,800 on MAP",
+      gst: "Any change in taxes in the new Budget will be paid by the travel company or the guest directly",
+      seasonalTariff: "Same rates for 1 April to 30 June 2026 (summer) and 1 July 2026 to 30 March 2027",
+      weekendTariff: "Not valid for long weekends and festive seasons",
+      occupancy: "All rates are on double occupancy",
+    },
+
+    facilities: {
+      parking: "Free parking",
+      travelDesk: "Available",
+      conferenceFacilities: "Conference hall available",
+      weddingEventFacilities: "Lawn area for weddings, events and groups",
+      other: "Doctor on call, Welcome drink on arrival day",
+    },
+
+    // Shows in "Conference, Banquet & Lawns" section
+    banquet: {
+      halls: [
+        { name: "Conference Hall", boardroom: "25 pax" },
+      ],
+    },
+
+    lawns: {
+      eventCapacity: "150 to 200 pax for weddings, events, groups etc.",
+    },
+
+    cancellationPolicy: [
+      { period: "30 days or more before arrival", charge: "10% deduction" },
+      { period: "16 to 30 days before arrival", charge: "50% of the total package cost" },
+      { period: "Within 10 days of arrival / no show", charge: "No refund" },
+    ],
+
+    termsAndConditions: [
+      "Without a 30% advance payment, the reservation will not be held on a confirmed basis.",
+      "The above rates are not valid for long weekends and festive seasons.",
+      "In case of wedding or group events over your booking dates, we reserve the right to cancel unconfirmed reservations (without advance payment) without prior notice.",
+      "No refunds after issuing of the confirmation.",
+      "Accommodation shall be provided only for dates confirmed.",
+      "No refunds for unused nights.",
+      "Postponement amounts to cancellation.",
+      "No refunds in full or part for any service provided due to technical or other reasons beyond our control.",
+      "Non refundable / non transferable.",
+      "All disputes are subject to Delhi court jurisdiction only.",
     ],
 
     phone: "+91 93105 40905",
     email: "reservations@vicohhotel.com",
   },
 
+  //Corbett
+
+  {
+    id: 13,
+    slug: "crestmont-jungle-gems-jim-corbett",
+    name: "Crestmont The Jungle Gems, Jim Corbett",
+    metaTitle: "Crestmont The Jungle Gems Jim Corbett | VICOH Hotel & Resorts",
+    metaDescription: "Discover Crestmont The Jungle Gems in Jim Corbett, Uttarakhand. Explore this Vicoh destination and plan your stay in Jim Corbett.",
+    destination: "Corbett",
+    location: "Jim Corbett, Uttarakhand",
+    heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1796882344/corbettoutdoor.jpg",
+
+    rating: 4.6,
+    reviews: 120,
+    price: 6500,
+    currency: "₹",
+
+    category: "Jungle Resort",
+
+    shortDescription:
+      "A cottage stay in the jungles of Jim Corbett, with spacious lawns and banquet halls. Made for nature breaks, family trips and celebrations.",
+
+    description:
+      "Crestmont The Jungle Gems is a jungle resort in Jim Corbett, with The Tusker, The Roar and The Hornbill cottages, two banquet halls and large lawns for weddings and events.",
+
+    rooms: "Tusker, Roar & Hornbill Cottages",
+
+    checkIn: "2:00 PM",
+    checkOut: "12:00 PM",
+
+    gallery: [
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796882343/corbettroom2.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796882357/corbettlobby.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796882344/corbettroom3.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796882343/corbettgarden.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796882343/corbett.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796882343/corbettdinning.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796882343/corbettkitchen.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796882343/corbettgarden2.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796882343/corbettbathroom.jpg',
+      'https://res.cloudinary.com/vax63czu/image/upload/v1796882343/corbettroom.jpg',
+    ],
+
+    amenities: [
+      "The Tusker Cottage",
+      "The Roar Cottage",
+      "The Hornbill Cottage",
+      "Banquet Halls",
+      "Two Lawns",
+      "Conference Hall",
+      "Travel Desk",
+      "Doctor on Call",
+    ],
+
+    dining: [
+      "Breakfast on CP Plan",
+      "Breakfast & Dinner on MAP Plan",
+      "All Meals on AP Plan",
+    ],
+
+    experiences: [
+      "Jungle setting in Jim Corbett",
+      "Cottage stays for families and groups",
+      "Lawns for weddings and events",
+    ],
+
+    // ---------------- NEW (client data) ----------------
+
+    // client wrote "Bail Parao" next to the hotel name
+    address: "Bail Parao, Jim Corbett, Uttarakhand",
+
+    roomFacilities: [
+      "Well-appointed, neat and clean rooms",
+      "Cable / satellite LED TV",
+      "Bottled water in room",
+    ],
+
+    // CPAI -> epCp column, MAPAI -> map column, APAI -> ap column
+    tariff: [
+      { name: "The Tusker Cottage", epCp: 6500, map: 7500, ap: 8000 },
+      { name: "The Roar Cottage", epCp: 8500, map: 9000, ap: 9500 },
+      { name: "The Hornbill Cottage", epCp: 12500, map: 14500, ap: 18500 },
+    ],
+
+    tariffNotes: {
+      extraAdult: "Child 12 yrs and above with bed is considered an adult: ₹2,100 per head per night on MAP and AP",
+      extraChild: "Child 6 to 12 yrs: ₹1,500 per head per night on CP",
+      gst: "Any change in taxes in the new Budget will be paid by the travel company or the guest directly",
+      seasonalTariff: "Rates are valid for all seasons",
+      weekendTariff: "Not valid for long weekends and festive seasons",
+      occupancy: "All rates are on double occupancy",
+    },
+
+    facilities: {
+      travelDesk: "Available",
+      conferenceFacilities: "Conference hall available",
+      weddingEventFacilities: "Banquet Hall I for weddings, events and groups; Banquet Hall II for birthday parties, anniversaries etc.; two lawns",
+      other: "Doctor on call, Welcome drink on arrival day",
+    },
+
+    // Shows in "Conference, Banquet & Lawns" section
+    // "type" needs the one-line page change from the Sunshine step, otherwise the card label says "Conference Hall"
+    banquet: {
+      halls: [
+        { type: "Banquet Hall", name: "Banquet Hall I (up to 300 guests)", area: "5,000 sq. ft., ceiling height 22 ft" },
+        { type: "Banquet Hall", name: "Banquet Hall II (50-70 guests)", area: "1,500 sq. ft." },
+      ],
+    },
+
+    lawns: {
+      list: [
+        { name: "Lawn 1", area: "500-600 pax gathering" },
+        { name: "Lawn 2", area: "800-1000 pax gathering" },
+      ],
+    },
+
+    cancellationPolicy: [
+      { period: "30 days or more before arrival", charge: "10% deduction" },
+      { period: "16 to 30 days before arrival", charge: "50% of the total package cost" },
+      { period: "Within 10 days of arrival / no show", charge: "No refund" },
+    ],
+
+    termsAndConditions: [
+      "Without a 30% advance payment, the reservation will not be held on a confirmed basis.",
+      "The above rates are not valid for long weekends and festive seasons.",
+      "In case of wedding or group events over your booking dates, we reserve the right to cancel unconfirmed reservations (without advance payment) without prior notice.",
+      "No refunds after issuing of the confirmation.",
+      "Accommodation shall be provided only for dates confirmed.",
+      "No refunds for unused nights.",
+      "Postponement amounts to cancellation.",
+      "No refunds in full or part for any service provided due to technical or other reasons beyond our control.",
+      "Non refundable / non transferable.",
+      "All disputes are subject to Delhi court jurisdiction only.",
+    ],
+
+    phone: "+91 93105 40905",
+    email: "reservations@vicohhotel.com",
+  },
 
 ];
 
@@ -1358,10 +1788,12 @@ export const galleryData = [
     url: "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto/v1790580901/entrance2.jpg",
     title: "Luxury Resort Sanctuary",
   },
+
   {
     url: "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto/v1790580914/room6.jpg",
     title: "5-Star Heritage Suites",
   },
+
   {
     url: "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto/v1790586451/Gallary.jpg",
     title: "Manali Mountain View",
@@ -1371,10 +1803,12 @@ export const galleryData = [
     url: "https://res.cloudinary.com/vax63czu/image/upload/v1795513524/P1100189.jpg",
     title: "Regal Mandap Celebrations",
   },
+
   {
     url: "https://res.cloudinary.com/vax63czu/image/upload/v1795513525/P1100230.jpg",
     title: "Beachfront Sunset Vows",
   },
+
   {
     url: "https://res.cloudinary.com/vax63czu/image/upload/v1795513473/P1099934.jpg",
     title: "Royal Reception Galas",
@@ -1384,6 +1818,7 @@ export const galleryData = [
     url: "https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=800&auto=format&fit=crop",
     title: "Corporate Summits & Galas",
   },
+
   {
     url: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=800&auto=format&fit=crop",
     title: "Imperial Palace Dinners",
@@ -1393,10 +1828,12 @@ export const galleryData = [
     url: "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?q=80&w=800&auto=format&fit=crop",
     title: "Alpine Chalet Retreats",
   },
+
   {
     url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop",
     title: "Tropical Island Expeditions",
   },
+
   {
     url: "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?q=80&w=800&auto=format&fit=crop",
     title: "Desert Safari Journeys",
