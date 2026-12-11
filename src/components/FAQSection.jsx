@@ -8,9 +8,10 @@ export default function FAQSection({
   subtitle = "NEED HELP?",
   title = "Frequently Asked Questions", 
   data = [],
-  darkMode = false 
+  darkMode = false,
+  defaultOpenFirst = false,
 }) {
-  const [openIndex, setOpenIndex] = useState(null);
+  const [openIndex, setOpenIndex] = useState(defaultOpenFirst && data.length ? 0 : null);
 
   const toggleFAQ = (index) => {
     setOpenIndex(openIndex === index ? null : index);

@@ -36,27 +36,28 @@ export const destinationsData = {
     // TODO: review content
     introHeading: "Sun, Sand and Serenity",
     heroImage: "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto/v1791546574/44.jpg",
-    shortDescription: "A coastal break with beach days, local food and time to explore Goa at your own pace.",
+    shortDescription: "Private pool villas in North Goa, made for slow mornings, long lunches and beach days on your own schedule.",
     description: [
-      "Goa brings together a long coastline, lively markets and a mix of local and Portuguese-influenced history.",
-      "North Goa is known for its beaches, cafés and village lanes. Choose a slower day by the coast or head out to explore the towns and markets.",
+      "Most people picture Goa as one long party. North Goa is that, sometimes. But turn off the main road in Anjuna or Assagao and you'll find quiet lanes, old Portuguese houses painted yellow and blue, and cafés where breakfast runs until 2 pm and nobody minds.",
+      "That's the Goa our villas sit in. Instead of a hotel room and a crowded pool, you get a whole house with your own pool, a kitchen, a garden and enough space for the kids to run around while the adults finally sit down. It's the reason families and friend groups keep choosing villas in Goa over regular hotels. You spend the morning at the beach, come back for a swim and a nap, and head out again when the sun goes down."
     ],
-    bestTimeToVisit: "October to March is generally drier and cooler than the monsoon months.",
+    bestTimeToVisit: "November to February brings sunny days, cool evenings and calm seas, which makes it ideal for beaches and the pool. It's also peak season, so book early if you're coming around Christmas or New Year. October and March are less crowded and often better value. June to September is monsoon season: everything turns green and rates drop, but the sea is rough and most beach shacks shut.",
     nearestAirport: "Manohar International Airport or Dabolim Airport",
     nearestRailwayStation: "Madgaon or Thivim Railway Station",
     howToReach: {
-      byAir: "Goa is served by Manohar International Airport and Dabolim Airport. Check which airport best suits your stay.",
-      byRail: "Madgaon and Thivim are two of Goa's main rail stations; onward travel is by road.",
-      byRoad: "Goa is connected by road with neighbouring states and cities along the west coast.",
+      byAir: "Goa has two airports. Manohar International at Mopa is in the north and usually the quicker drive to Anjuna and Assagao. Dabolim, in South Goa, gets more flights from some cities, so compare both before you book.",
+      byRail: "Thivim is the closest station for North Goa villas. Madgaon is the bigger junction with more trains, but it's a longer drive north. Take a cab from either one.",
+      byRoad: "Goa connects well by road with Mumbai, Pune and Bengaluru. Many guests drive down, and having a car makes it easy to explore beaches beyond the usual ones.",
     },
     nearbyAttractions: ["North Goa beaches", "Mapusa Market", "Chapora Fort"],
     faqs: [
-      { question: "What is Goa known for?", answer: "Goa is known for its beaches, coastal food, markets and historic neighbourhoods." },
-      { question: "When is a good time to visit Goa?", answer: "October to March is generally drier and cooler. The monsoon season brings heavier rain." },
-      { question: "Which airport should I use for Goa?", answer: "Goa has Manohar International Airport and Dabolim Airport. Choose based on your route and where you are staying." },
+      { question: "What is Goa known for?", answer: "Beaches, seafood, Portuguese-era churches and houses, and a laid-back pace of life. North Goa is the livelier half, with popular beaches, cafés, markets and nightlife." },
+      { question: "When is a good time to visit Goa?", answer: "November to February has the best weather. October and March are quieter and easier on the budget. Monsoon (June to September) is green and peaceful, but not ideal for beach days." },
+      { question: "Which airport should I use for Goa?", answer: "If you're staying in North Goa, Manohar International (Mopa) is usually the closer option. Dabolim is in the south, often has more flight options, and is about an hour or more from North Goa villas." },
+      { question: "Are your Goa villas good for families with kids?", answer: "Yes. Each villa is fully private, with its own pool and open space, so kids can play freely and parents can relax. Let us know the children's ages when you enquire and we'll suggest the best fit." },
     ],
-    metaTitle: "Hotels in Goa | Vicoh Hotel & Resorts",
-    metaDescription: "Explore Vicoh stays in Goa. See the destination details and available villas, then send an enquiry for your dates.",
+    metaTitle: "Hotels in Goa | Private Pool Villas in North Goa | VICOH",
+    metaDescription: "Private pool villas in Anjuna and Assagao, North Goa. Family-friendly stays from VICOH Hotel & Resorts for beach holidays with family and friends.",
   },
 
   // TODO: review content

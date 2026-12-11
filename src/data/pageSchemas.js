@@ -1,3 +1,5 @@
+import { destinationsData } from './destinationsData';
+
 const siteUrl = 'https://vicohhotel.com';
 const logoUrl = `${siteUrl}/images/logo/logo.png`;
 
@@ -1255,6 +1257,29 @@ export const pageSchemas = {
 };
 
 export function getPageSchema(pathname) {
+  if (pathname === '/destinations/goa') {
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+            { '@type': 'ListItem', position: 2, name: 'Destinations', item: `${siteUrl}/destinations` },
+            { '@type': 'ListItem', position: 3, name: 'Goa', item: `${siteUrl}/destinations/goa` },
+          ],
+        },
+        {
+          '@type': 'FAQPage',
+          mainEntity: destinationsData.goa.faqs.map(({ question, answer }) => ({
+            '@type': 'Question',
+            name: question,
+            acceptedAnswer: { '@type': 'Answer', text: answer },
+          })),
+        },
+      ],
+    };
+  }
   return pageSchemas[pathname] ?? null;
 }
 

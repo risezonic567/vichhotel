@@ -234,11 +234,13 @@ export default function Home() {
               srcSet="/images/Banner/hero-home-480.avif 480w, /images/Banner/hero-home-768.avif 768w, /images/Banner/hero-home-1200.avif 1200w, /images/Banner/hero-home-1600.avif 1600w"
               sizes="100vw"
             />
+
             <source
               type="image/webp"
               srcSet="/images/Banner/hero-home-480.webp 480w, /images/Banner/hero-home-768.webp 768w, /images/Banner/hero-home-1200.webp 1200w, /images/Banner/hero-home-1600.webp 1600w"
               sizes="100vw"
             />
+
             <img
               src="/images/Banner/hero-home-1600.webp"
               srcSet="/images/Banner/hero-home-480.webp 480w, /images/Banner/hero-home-768.webp 768w, /images/Banner/hero-home-1200.webp 1200w, /images/Banner/hero-home-1600.webp 1600w"
@@ -251,6 +253,7 @@ export default function Home() {
               decoding="async"
               className="w-full h-full object-cover filter brightness-90"
             />
+
           </picture>
           <div className="absolute inset-0 bg-gradient-to-t from-[#1C1C1C]/70 via-[#1C1C1C]/20 to-black/20" />
         </div>
