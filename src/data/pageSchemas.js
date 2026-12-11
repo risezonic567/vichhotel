@@ -1150,6 +1150,97 @@ const blogPageSchema = {
 
 }
 
+const contactPageSchema = {
+    "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "alternateName": "Vicoh Hotel",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/vicoh-logo.png"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91-93105-40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No. 3, Palam Dwarka Road",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "reservations",
+          "telephone": "+91-93105-40905",
+          "email": "book@vicohhotel.com",
+          "areaServed": "IN",
+          "availableLanguage": ["English", "Hindi"]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "name": "Wedding and Conference Enquiries",
+          "telephone": "+91-93105-40905",
+          "email": "book@vicohhotel.com",
+          "areaServed": "IN",
+          "availableLanguage": ["English", "Hindi"]
+        }
+      ],
+      "areaServed": [
+        { "@type": "City", "name": "Manali" },
+        { "@type": "City", "name": "Goa" },
+        { "@type": "Place", "name": "Jim Corbett" },
+        { "@type": "City", "name": "Jaipur" },
+        { "@type": "City", "name": "Udaipur" },
+        { "@type": "City", "name": "Delhi" },
+        { "@type": "City", "name": "Dehradun" },
+        { "@type": "City", "name": "Ranikhet" }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/your-vicoh-handle",
+        "https://www.facebook.com/your-vicoh-page",
+        "https://www.pinterest.com/your-vicoh-profile",
+        "https://www.youtube.com/@your-vicoh-channel"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": { "@id": "https://vicohhotel.com/#organization" },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "ContactPage",
+      "@id": "https://vicohhotel.com/contact#webpage",
+      "url": "https://vicohhotel.com/contact",
+      "name": "Vicoh Hotel Contact | Room, Wedding & Conference Enquiry",
+      "description": "Contact Vicoh Hotel & Resorts for room bookings, weddings and conference enquiries. Call, WhatsApp or send a note and our team will plan it with you.",
+      "isPartOf": { "@id": "https://vicohhotel.com/#website" },
+      "about": { "@id": "https://vicohhotel.com/#organization" },
+      "mainEntity": { "@id": "https://vicohhotel.com/#organization" },
+      "breadcrumb": { "@id": "https://vicohhotel.com/contact#breadcrumb" },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/contact#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vicohhotel.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://vicohhotel.com/contact" }
+      ]
+    }
+  ]
+
+}
+
 
 
 export const pageSchemas = {
@@ -1160,6 +1251,7 @@ export const pageSchemas = {
   '/weddings': weddingsPageSchema,
   '/offers': offerPageSchema,
   '/blog':blogPageSchema,
+  '/contact': contactPageSchema,
 };
 
 export function getPageSchema(pathname) {

@@ -1,5 +1,4 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useEffect, useState } from 'react';
 import emailjs from '@emailjs/browser';
 import { siteConfig } from '../data/siteConfig';
 import { getDestinations } from '../utils/slug';
@@ -18,28 +17,26 @@ const destinations = [
 
 const emptyForm = { name: '', email: '', phone: '', message: '' };
 
-const EnquiryForm = () => {
+const EnquiryForm = ({ initialEnquiryType = '' }) => {
   const [formData, setFormData] = useState(emptyForm);
-  const [enquiryType, setEnquiryType] = useState('');
+  const [enquiryType, setEnquiryType] = useState(initialEnquiryType);
   const [selectedDestinations, setSelectedDestinations] = useState([]);
   const [status, setStatus] = useState('idle'); 
+
+  useEffect(() => {
+    if (initialEnquiryType) setEnquiryType(initialEnquiryType);
+  }, [initialEnquiryType]);
 
   const handleChange = (event) => {
     setFormData((current) => ({ ...current, [event.target.name]: event.target.value }));
   };
 
-  const toggleDestination = (destination) => {
-    setSelectedDestinations((current) => {
-      if (destination === "Haven't decided") {
-        return current.includes(destination) ? [] : [destination];
-      }
-
-      const withoutUndecided = current.filter((item) => item !== "Haven't decided");
-      return withoutUndecided.includes(destination)
-        ? withoutUndecided.filter((item) => item !== destination)
-        : [...withoutUndecided, destination];
-    });
-  };
+  const chipClass = (selected) =>
+    `cursor-pointer rounded-full border px-4 py-2 text-xs transition-colors focus-within:ring-2 focus-within:ring-[#B8941F] ${
+      selected
+        ? 'border-[#1C1C1C] bg-[#1C1C1C] text-white'
+        : 'border-[#E5DCC3] bg-white text-[#555] hover:border-[#B8941F]'
+    }`;
 
   const handleSubmit = async (event) => {
     event.preventDefault();
@@ -53,6 +50,8 @@ const EnquiryForm = () => {
       phone: formData.phone.trim() || 'Not provided',
       enquiry_type: enquiryType || 'General enquiry',
       place: selectedDestinations.join(', ') || 'Not selected',
+      help_type: enquiryType || 'General enquiry',
+      location: selectedDestinations[0] || 'Not selected',
       message: formData.message.trim() || 'No message added',
       time: new Date().toLocaleString('en-IN', {
         dateStyle: 'medium',
@@ -70,20 +69,13 @@ const EnquiryForm = () => {
 
       setStatus('success');
       setFormData(emptyForm);
-      setEnquiryType('');
+      setEnquiryType(initialEnquiryType);
       setSelectedDestinations([]);
     } catch (error) {
       console.error('EmailJS error:', error);
       setStatus('error');
     }
   };
-
-  const chipClass = (selected) =>
-    `cursor-pointer rounded-full border px-4 py-2 text-xs transition-colors focus-within:ring-2 focus-within:ring-[#B8941F] ${
-      selected
-        ? 'border-[#1C1C1C] bg-[#1C1C1C] text-white'
-        : 'border-[#E5DCC3] bg-white text-[#555] hover:border-[#B8941F]'
-    }`;
 
   const isSending = status === 'sending';
 
@@ -109,31 +101,19 @@ const EnquiryForm = () => {
           </div>
         </fieldset>
 
-        <fieldset>
-          <legend className="mb-4 font-serif text-xl">Which place?</legend>
-          <div className="flex flex-wrap gap-2">
-            {destinations.map(({ name, slug }) => (
-              <div key={name} className="flex items-center gap-2">
-                <label className={chipClass(selectedDestinations.includes(name))}>
-                  <input
-                    type="checkbox"
-                    name="destinations"
-                    value={name}
-                    checked={selectedDestinations.includes(name)}
-                    onChange={() => toggleDestination(name)}
-                    className="sr-only"
-                  />
-                  {name}
-                </label>
-                {slug && (
-                  <Link to={`/destinations/${slug}`} className="text-[10px] uppercase tracking-wider text-[#B8941F] underline underline-offset-2">
-                    Explore
-                  </Link>
-                )}
-              </div>
-            ))}
-          </div>
-        </fieldset>
+        <div>
+          <label htmlFor="enquiry-place" className="mb-4 block font-serif text-xl">Which place?</label>
+          <select
+            id="enquiry-place"
+            name="location"
+            value={selectedDestinations[0] || ''}
+            onChange={(event) => setSelectedDestinations(event.target.value ? [event.target.value] : [])}
+            className="w-full border border-[#E5DCC3] bg-[#FAF9F6] px-4 py-3 text-sm focus:border-[#B8941F] focus:outline-none"
+          >
+            <option value="">Choose a destination</option>
+            {destinations.map(({ name }) => <option key={name} value={name}>{name}</option>)}
+          </select>
+        </div>
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
           <div>
