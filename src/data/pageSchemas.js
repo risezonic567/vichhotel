@@ -1059,6 +1059,97 @@ const offerPageSchema = {
 
 }
 
+const blogPageSchema = {
+    "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/vicoh-logo.png"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": { "@id": "https://vicohhotel.com/#organization" },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vicohhotel.com/blog#webpage",
+      "url": "https://vicohhotel.com/blog",
+      "name": "Travel Blog India | Destination Guides & Tips by VICOH",
+      "description": "Honest travel stories from India's hills and beaches. Find places to visit, the best time to visit and holiday planning tips from VICOH Hotel & Resorts.",
+      "isPartOf": { "@id": "https://vicohhotel.com/#website" },
+      "breadcrumb": { "@id": "https://vicohhotel.com/blog#breadcrumb" },
+      "mainEntity": { "@id": "https://vicohhotel.com/blog#blog" },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://vicohhotel.com/blog#blog",
+      "name": "The VICOH Blog",
+      "description": "A travel blog for India trips with destination guides, places to visit, the best time to visit and holiday planning tips from VICOH Hotel & Resorts.",
+      "url": "https://vicohhotel.com/blog",
+      "publisher": { "@id": "https://vicohhotel.com/#organization" },
+      "inLanguage": "en-IN",
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Mountains vs. Beaches: We Finally Settled It (Your Friends Won't Like the Answer)",
+          "url": "https://vicohhotel.com/blog/mountains-vs-beaches",
+          "image": "https://vicohhotel.com/images/blog/mountains-vs-beaches.jpg",
+          "datePublished": "2026-12-02",
+          "articleSection": "Hotel & Resorts",
+          "author": { "@id": "https://vicohhotel.com/#organization" }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Why Mountain People Are Secretly Right (and Beach People Will Say the Same About Us)",
+          "url": "https://vicohhotel.com/blog/why-mountain-people-are-secretly-right",
+          "image": "https://vicohhotel.com/images/blog/mountain-people.jpg",
+          "datePublished": "2026-12-02",
+          "articleSection": "Hotel & Resorts",
+          "author": { "@id": "https://vicohhotel.com/#organization" }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "He Wants Mountains, She Wants Beaches: How to Pick a Honeymoon Without a Fight",
+          "url": "https://vicohhotel.com/blog/how-to-pick-a-honeymoon",
+          "image": "https://vicohhotel.com/images/blog/honeymoon-mountains-beaches.jpg",
+          "datePublished": "2026-12-11",
+          "articleSection": "Travel & Hospitality",
+          "author": { "@id": "https://vicohhotel.com/#organization" }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "The Weekend Escape Formula: Which City Gets You Out in Under 6 Hours?",
+          "url": "https://vicohhotel.com/blog/weekend-escape-formula",
+          "image": "https://vicohhotel.com/images/blog/weekend-escape.jpg",
+          "datePublished": "2026-12-11",
+          "articleSection": "Travel & Hospitality",
+          "author": { "@id": "https://vicohhotel.com/#organization" }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/blog#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vicohhotel.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vicohhotel.com/blog" }
+      ]
+    }
+  ]
+
+}
+
 
 
 export const pageSchemas = {
@@ -1067,7 +1158,8 @@ export const pageSchemas = {
   '/our-hotels': hotelsPageSchema,
   '/conferences': conferencesPageSchema,
   '/weddings': weddingsPageSchema,
-  '/offers': offerPageSchema
+  '/offers': offerPageSchema,
+  '/blog':blogPageSchema,
 };
 
 export function getPageSchema(pathname) {
