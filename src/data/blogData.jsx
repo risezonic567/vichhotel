@@ -526,7 +526,7 @@ export const blogData = [
           <strong>5. What's the intelligent way to plan a weekend getaway with Vicoh Hotel & Resorts?</strong>
         </h2>
         <p>
-          Do let us know your favorite destination, travel dates and group size on the<a href="https://vicohhotel.com/contact" className="underline text-blue-600" target="_blank" rel="noopener noreferrer"> contact us</a> page or call us on<a href="tel:+91 9310540905" className="underline text-blue-600" target="_blank" rel="noopener noreferrer"><strong>+91 93105 40905</strong></a>. Our team will help you to check availability.
+          Do let us know your favorite destination, travel dates and group size on the  contact us  page or call us on<a href="tel:+919310540905" className="underline text-blue-600" target="_blank" rel="noopener noreferrer"><strong>+91 93105 40905</strong></a>. Our team will help you to check availability.
         </p>
       </div>
     ),
