@@ -15,6 +15,7 @@ import SectionTitle from '../components/SectionTitle';
 import DeferredSection from '../components/DeferredSection';
 import { weddingsData, galleryData, ourHotelsData } from '../data/hospitalityData';
 import { getImageSrcSet, getOptimizedImageUrl } from '../utils/cloudinaryImage';
+import WeddingImage from '../components/WeddingImage';
 import SectionDivider from '../components/SectionDivider';
 import { getDestinations } from '../utils/slug';
 import { HomeFaqData } from '../data/faqData';
@@ -611,7 +612,7 @@ export default function Home() {
           whileInView="visible"
           viewport={{ once: true, margin: '-50px' }}
           variants={containerVariants}
-          className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12"
+          className="grid grid-cols-1 md:grid-cols-3 items-stretch gap-8 mt-12"
         >
           {weddingsData.slice(0, 3).map((sourceWedding, weddingIndex) => {
             const wedding = { ...sourceWedding, ...homeWeddingCopy[weddingIndex] };
@@ -619,18 +620,18 @@ export default function Home() {
               <m.div
                 key={wedding.id}
                 variants={itemVariants}
-                whileHover={{ y: -6 }}
-                className="group bg-white border border-[#E5DCC3] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300"
+                className="group flex h-full flex-col bg-white border border-[#E5DCC3] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300"
               >
-                <div className="h-64 overflow-hidden relative">
-                  <img
-                    src={getOptimizedImageUrl(wedding.heroImage, 900)}
-                    srcSet={getImageSrcSet(wedding.heroImage, [480, 768, 900])}
-                    sizes="(min-width: 768px) 33vw, 100vw"
+                <div className="aspect-[4/3] overflow-hidden relative">
+                  <WeddingImage
+                    src={wedding.heroImage}
                     alt={wedding.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width={1200} height={800} />
+                    className="h-full w-full group-hover:scale-105 transition-transform duration-500"
+                    width={1200}
+                    height={800}
+                  />
                 </div>
-                <div className="p-6">
+                <div className="flex flex-1 flex-col p-6">
                   <span className="text-[10px] uppercase tracking-widest text-[#D4AF37] font-semibold block mb-1">
                     {wedding.destination}
                   </span>
@@ -640,7 +641,7 @@ export default function Home() {
                   </p>
                   <Link
                     to={`/weddings/${wedding.slug}`}
-                    className="text-xs uppercase tracking-widest text-[#1C1C1C] cursor-pointer font-semibold border-b border-[#1C1C1C] pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors inline-block"
+                    className="mt-auto self-start text-xs uppercase tracking-widest text-[#1C1C1C] cursor-pointer font-semibold border-b border-[#1C1C1C] pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors inline-block"
                   >
                     Explore Package {'\u2192'}
                   </Link>

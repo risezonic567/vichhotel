@@ -15,7 +15,6 @@ import { getCloudinaryImageSrcSet, getCloudinaryImageUrl } from "../utils/cloudi
 import Reveal from "../components/Reveal";
 import SectionDivider from "../components/SectionDivider";
 
-// Blank ("") ya missing values ko hide karne ke liye
 const hasValue = (value) =>
   value !== undefined && value !== null && String(value).trim() !== "";
 

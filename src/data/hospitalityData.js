@@ -1,6 +1,3 @@
-
-
-
 export const ourHotelsData = [
 
   {
@@ -1406,7 +1403,6 @@ export const ourHotelsData = [
   },
 
   //Corbett
-
   {
     id: 13,
     slug: "crestmont-jungle-gems-jim-corbett",

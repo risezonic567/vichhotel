@@ -35,7 +35,6 @@ const Footer = () => {
   return (
     <footer className="bg-[#1C1C1C] text-[#FAF9F6] border-t border-[#D4AF37]/30 pt-16 pb-10 relative">
       <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-16">
-        {/* Brand */}
         <div className="space-y-4">
           <Link
             to="/"

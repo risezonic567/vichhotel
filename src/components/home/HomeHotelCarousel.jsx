@@ -52,11 +52,11 @@ export default function HomeHotelCarousel({ hotels = [], SectionTitle }) {
           modules={[Navigation, Pagination, Autoplay]}
           spaceBetween={32}
           slidesPerView={1}
-          speed={700}
+          speed={350} // Pehle 700 tha — kam value = fast slide transition
           navigation
           pagination={{ clickable: true }}
           autoplay={{
-            delay: 3500,
+            delay: 1800, // Pehle 3500 tha — kam delay = jaldi next slide
             disableOnInteraction: false,
             pauseOnMouseEnter: true,
           }}
@@ -101,7 +101,7 @@ export default function HomeHotelCarousel({ hotels = [], SectionTitle }) {
 
                   <div className="flex items-center justify-between mb-6">
                     <p className="font-serif text-lg text-[#1C1C1C]">
-                      From &#8377;{hotel.price} / night
+                      From ₹{hotel.price} / night
                     </p>
                   </div>
 

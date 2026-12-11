@@ -7,7 +7,7 @@ export const blogData = [
     title: "Mountains vs. Beaches: We Finally Settled It (Your Friends Won’t Like the Answer)",
     slug: "mountains-vs-beaches-we-finally-settled-it-your-friends-won-t-like-the-answer",
     author: "VICOH Hotel & Resorts",
-    date: "December 2026",
+    date: "02 December 2026",
     category: "Hotel & Resorts",
     thumbnail: "/images/blog/blogimg1/Mountains vs Beaches Travel Showdown.webp",
     metaTitle: "Mountains vs. Beaches: We Finally Settled It (Your Friends Won’t Like the Answer) | VICOH Hotel & Resorts",
@@ -45,7 +45,7 @@ export const blogData = [
         </p>
 
         <img src="/images/blog/blogimg1/Twilight Villa Poolside Dinner.webp" alt="Twilight Villa Poolside Dinner.png" loading="lazy" decoding="async" width={1600} height={900} />
-      
+
         <p>
           <strong>Verdict:</strong> Mountains win, because a cosy room with a view is half the holiday.
         </p>
@@ -76,7 +76,7 @@ export const blogData = [
 
         <img src="/images/blog/blogimg1/Mountains vs Beaches Travel Showdown.webp" alt="Mountains vs Beaches Travel Showdown.png" loading="lazy" decoding="async" width={1600} height={900} />
 
-       
+
         <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
           The Final Verdict
         </h2>
@@ -140,7 +140,7 @@ export const blogData = [
     title: "Why Mountain People Are Secretly Right (and Beach People Will Say the Same About Us)",
     slug: "why-mountain-people-are-secretly-right-and-beach-people-will-say-the-same-about-us",
     author: "VICOH Hotel & Resorts",
-    date: "December 2026",
+    date: "02 December 2026",
     category: "Hotel & Resorts",
     thumbnail: "/images/blog/blog2/Cozy Alpine Balcony Panorama.webp",
     metaTitle: "Why Mountain People Are Secretly Right (and Beach People Will Say the Same About Us) | VICOH Hotel & Resorts",
@@ -263,6 +263,276 @@ export const blogData = [
       </div>
     ),
   },
+
+  {
+    id: 3,
+    title: "He Wants Mountains, She Wants Beaches: How to Pick a Honeymoon Without a Fight",
+    slug: "he-wants-mountains-she-wants-beaches-how-to-pick-a-honeymoon-without-a-fight",
+    author: "VICOH Hotel & Resorts",
+    date: "11 December 2026",
+    category: "Travel & Hospitality",
+    thumbnail: "/images/blog/blog3/Cozy Mountain Chalet Retreat.png",
+    metaTitle: "He Wants Mountains, She Wants Beaches: How to Pick a Honeymoon Without a Fight | VICOH Hotel & Resorts",
+    metaDescription: "It usually starts with one innocent sentence. \"Where should we go for the honeymoon?\" Within minutes, one of you is describing misty peaks and cosy…",
+    metaKeywords: "wants, mountains, beaches, honeymoon, without, travel & hospitality, VICOH",
+    canonical: `${siteConfig.domain}/blog/he-wants-mountains-she-wants-beaches-how-to-pick-a-honeymoon-without-a-fight`,
+    content: (
+      <div className="space-y-6 text-[#555] leading-8">
+        <img
+          src="/images/blog/blog3/Cozy Mountain Chalet Retreat.png"
+          alt="He Wants Mountains, She Wants Beaches: How to Pick a Honeymoon Without a Fight"
+          className="w-full rounded-lg my-6"
+        />
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          He Wants Mountains, She Wants Beaches: How to Pick a Honeymoon Without a Fight
+        </h2>
+        <p>
+          It usually starts with one innocent sentence. "Where should we go for the honeymoon?" Within minutes, one of you is describing misty peaks and cosy blankets, the other is describing sunsets and cold drinks, and the wedding planning stress has found a new home.
+        </p>
+        <p>
+          Take a breath. This is one of the most common couple debates there is, and it doesn't have to end with someone giving in. Choosing among <strong>honeymoon hotels in India</strong> is easier when you stop asking "mountains or beaches?" and start asking "what do we want to feel?" At <a href="https://vicohhotel.com/" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Vicoh Hotel & Resorts</a>, we have stays in the hills and on the Goa coast, so here is a fair way to settle it.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Step 1: Forget the Place, Name the Feeling
+        </h2>
+        <p>
+          Each of you finishes this sentence on your own, without comparing notes: "After the honeymoon, I want to feel ___."
+        </p>
+        <p>
+          Rested, adventurous, close, pampered, unplugged. You'll often find the answers are closer than the destinations. Someone who wants "quiet and cosy" and someone who wants "relaxed and away from everyone" are asking for nearly the same thing.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Step 2: Hear the Case for Each Side
+        </h2>
+        <p>
+          <strong>The case for a mountain honeymoon:</strong> Cool air, slow mornings and long evenings together with nowhere to be. A private balcony with a view becomes your own little world. At <a href="https://vicohhotel.com/our-hotels/sparklyn-view-manali" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Sparklyn View in Manali</a>, the rooms are centrally heated and come with private balconies and mountain views, which is exactly the cosy, quiet setting mountain lovers describe.
+        </p>
+        <img
+          src="/images/blog/blog3/Mountain Mornings, Tropical Sunsets.png"
+          alt="He Wants Mountains, She Wants Beaches: How to Pick a Honeymoon Without a Fight"
+          className="w-full rounded-lg my-6"
+        />
+        <p>
+          <strong>The case for a beach honeymoon:</strong> Warmth, water and total privacy if you choose the right stay. At <a href="https://vicohhotel.com/our-hotels/cielorra-villas-assagao" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Cielorra Villas, Assagao</a>, the villa has 3 bedrooms and a private pool, with a private chef and barbecue available on request. It hosts up to 6 guests, which makes it flexible if you'd like to bring family or friends along on another trip, but for a honeymoon it simply means a lot of space and privacy for two.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Step 3: Use the Honeymoon Scorecard
+        </h2>
+        <p>
+          Rate each setting from 1 to 5 together, then compare. Fighting over scores is allowed, and honestly part of the fun.
+        </p>
+        <img
+          src="/images/blog/blog3/The Honeymoon Scorecard.png"
+          alt="He Wants Mountains, She Wants Beaches: How to Pick a Honeymoon Without a Fight"
+          className="w-full rounded-lg my-6"
+        />
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Step 4: Try the Compromise Ideas
+        </h2>
+        <p>
+          If the scores come out level, you still have options:
+        </p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li><strong>Take turns:</strong> Pick one now and save the other for your first anniversary.</li>
+          <li><strong>Split the trip:</strong> A few days in each setting, if your leave allows.</li>
+          <li><strong>Find the middle:</strong> A jungle stay or a heritage city can give both of you something new. You can browse <a href="https://vicohhotel.com/our-hotels" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">all Vicoh stays across India</a> to see hills, beaches, forests and cities in one place.</li>
+          <li><strong>Let the room decide:</strong> Sometimes a private balcony or a private pool matters more than the destination.</li>
+        </ul>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Step 5: Plan Together, Then Book
+        </h2>
+        <p>
+          Once you've decided, send your preferred destination, travel dates and group size to our team through the <a href="https://vicohhotel.com/contact" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">contact page</a>, and we'll help you check availability.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          The Verdict
+        </h2>
+        <p>
+          Nobody has to lose this one. <strong>Choose the mountains if</strong> you both want quiet, warmth indoors and slow mornings. <strong>Choose the beach if</strong> you want sun, water and a private space to yourselves. And if you still can't agree, remember that the best honeymoon is the one where you both feel heard before you even leave home.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Frequently Asked Questions
+        </h2>
+        <p>
+          <strong>1. Are mountains or beaches better for a honeymoon?</strong>
+        </p>
+        <p>
+          Neither is better for everyone. Mountains suit couples who want a cosy, quiet escape, while beaches suit couples who want warmth, water and a more open, sunny feel. Decide on the feeling you want from the trip first, then choose the setting.
+        </p>
+        <ol className=" space-y-2">
+          <li><strong>2. What should I consider when selecting honeymoon hotels in India?</strong></li>
+        </ol>
+        <p>
+          Look for privacy, comfort and something that makes the stay feel special like a private balcony with a best view or private pool. Please check the room or villa amenities prior to your booking and confirm details with the hotel directly.
+        </p>
+        <ol className=" space-y-2">
+          <li><strong>3. What’s better for a honeymoon, a hotel room or a private villa?</strong></li>
+        </ol>
+        <p>
+          A hotel room is for couples who want a simple, cozy stay, whereas a private villa is for couples who want extra space and privacy. Cielorra Villas, Assagao has a private pool and 3 bedrooms, with a private chef and barbecue available on request.
+        </p>
+        <p>
+          <strong>4. How do we pick a honeymoon destination when we disagree?</strong>
+        </p>
+        <p>
+          Each of you names the feeling you want from the trip, then you score both options together and look for a compromise, such as taking turns, splitting the trip or choosing a third setting you both haven't tried.
+        </p>
+        <p>
+          <strong>5. How can I plan a honeymoon stay with Vicoh Hotel & Resorts?</strong>
+        </p>
+        <p>
+          Fill in the contact page with your favorite destination and travel dates or call +91 93105 40905 . Our team is always available to help you with availability and planning your stay.
+        </p>
+      </div>
+    ),
+  },
+
+  {
+    id: 4,
+    title: "The Weekend Escape Formula: Which City Gets You Out in Under 6 Hours?",
+    slug: "the-weekend-escape-formula-which-city-gets-you-out-in-under-6-hours",
+    author: "VICOH Hotel & Resorts",
+    date: "11 December 2026",
+    category: "Travel & Hospitality",
+    thumbnail: "/images/blog/blog4/Friday Evening Road Trip.png",
+    metaTitle: "The Weekend Escape Formula: Which City Gets You Out in Under 6 Hours? | VICOH Hotel & Resorts",
+    metaDescription: "Friday, 6 pm. You've just closed the laptop and the group chat is already buzzing: \"Let's go somewhere this weekend.\" Then the maths begins. Seven hours…",
+    metaKeywords: "weekend, escape, formula, which, under, travel & hospitality, VICOH",
+    canonical: `${siteConfig.domain}/blog/the-weekend-escape-formula-which-city-gets-you-out-in-under-6-hours`,
+    content: (
+      <div className="space-y-6 text-[#555] leading-8">
+        <img
+          src="/images/blog/blog4/Friday Evening Road Trip.png"
+          alt="The Weekend Escape Formula: Which City Gets You Out in Under 6 Hours?"
+          className="w-full rounded-lg my-6"
+        />
+        <p>
+          Friday, 6 pm. You've just closed the laptop and the group chat is already buzzing: "Let's go somewhere this weekend." Then the maths begins. Seven hours of driving? A flight? Two nights or one? By Saturday morning, you're still at home with the same sofa and the same plan.
+        </p>
+
+        <p>
+          The truth is that a great weekend escape comes down to one thing: how quickly you can stop travelling and start relaxing. At <a href="https://vicohhotel.com/" className="underline text-blue-600" target="_blank" rel="noopener noreferrer"> Vicoh Hotel & Resorts </a>, we have stays in the hills, the jungle, heritage cities and on the Goa coast, so we've put together a simple formula to help you choose. If you're comparing weekend getaway packages, start here.
+        </p>
+
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          The Formula
+        </h2>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          <strong>Weekend Escape Score = Time to Arrive + Time to Switch Off + Things Worth Doing</strong>
+        </h2>
+        <p>
+          Lower is better for the first two, and the third should be small but satisfying.
+        </p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li><strong>Time to Arrive:</strong>Door to check-in, including traffic, a stop for chai and the inevitable "are we there yet?"</li>
+          <li><strong>Time to Switch Off:</strong>How long after check-in until your shoulders actually drop. A great room, a balcony or a pool shortens this.</li>
+          <li><strong>Things Worth Doing:</strong>A weekend is short, so you want one or two good experiences, not a checklist.</li>
+        </ul>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          The 6-Hour Rule
+        </h2>
+        <p>
+          Why six hours? Because a weekend is roughly 48 hours. If you spend 12 of them travelling both ways, a quarter of your break is gone before you've unpacked. Under six hours each way is the sweet spot where the journey still feels like part of the trip.
+        </p>
+        <p>
+          Since your travel time depends on where you're starting from, we'd rather you check it yourself than trust a number that doesn't match your route. Open your maps app, check the real drive or travel time from your city and note it down in the table below.
+        </p>
+        <img
+          src="/images/blog/blog4/Weekend Escape Calculator Poster (1).png"
+          alt="The Weekend Escape Formula: Which City Gets You Out in Under 6 Hours?"
+          className="w-full rounded-lg my-6"
+        />
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Pick Your Escape Type
+        </h2>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          <strong>The Hill Escape</strong>
+        </h2>
+        <p>
+          Cool air, slow mornings and a balcony that does half the work for you. This is the easiest type to switch off in, since the setting changes the moment you arrive. AtSparklyn View in Manali, the rooms are centrally heated and come with private balconies and mountain views. Ranikhet and Dehradun are good hill-side alternatives if you want something quieter or closer to the plains.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          <strong>The Jungle Escape</strong>
+        </h2>
+        <p>
+          If you want to feel far away without a long journey, a nature stay is a strong contender. <a href="https://vicohhotel.com/our-hotels/onyxx-nature-resort" className="underline text-blue-600" target="_blank" rel="noopener noreferrer">Onyxx Nature Resort in Ramnagar, Jim Corbett</a> offers rooms, suites and pool villas, plus a multi-cuisine restaurant, so you can settle in and eat well without leaving the property. It suits the weekend traveller who wants nature without a long list of plans.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          <strong>The Heritage Escape</strong>
+        </h2>
+        <p>
+          Forts, bazaars and palaces suit travellers who want to do things, not just rest. Jaipur and Udaipur are classic short-break cities, and they work best when you pick two or three sights and leave the rest for next time.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          <strong>The Beach Escape</strong>
+        </h2>
+        <p>
+          Goa wins on mood, but depending on where you start, you may need to factor in a flight, which changes your formula. If you go, a private villa shortens your "switch off" time a lot. AtCielorra Villas, Assagao, the villa has 3 bedrooms and a private pool, hosts up to 6 guests, and offers a private chef and barbecue on request.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Three Rules for a Better Weekend Escape
+        </h2>
+        <ol className="list-decimal pl-6 space-y-2">
+          <li><strong>Leave early, or leave Thursday night.</strong>The first hour of Friday traffic costs more than any other.</li>
+          <li><strong>Plan one anchor experience per day.</strong>Anything more is a to-do list, not a break.</li>
+          <li><strong>Pick a stay that rewards doing nothing.</strong>A balcony, a pool or a good restaurant on site means you never have to "go out" to enjoy yourself.</li>
+        </ol>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          <strong>Looking for Weekend Offers?</strong>
+        </h2>
+        <p>
+          If you'd like to see what's available for your dates, check thelatest hotel offers before you book.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          The Verdict
+        </h2>
+        <p>
+          There's no single "best city" for a weekend escape, because the best one is the place where you spend the least time getting there and the most time unwinding.
+        </p>
+        <p>
+          <strong>Choose the hills if</strong>you want the biggest change of scene and a cosy room with a view.<strong>Choose the jungle if</strong>you want nature, space and a stay with everything on site.<strong>Choose heritage if</strong>you want to see things and eat well on a short break.<strong>Choose the beach if</strong>you're happy to count a flight and want a private villa holiday.
+        </p>
+        <p>
+          Still unsure? Browse <a href="https://vicohhotel.com/our-hotels" className="underline text-blue-600" target="_blank" rel="noopener noreferrer"> all Vicoh stays across India</a> and compare them against your own travel time.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif text-2xl text-[#1C1C1C]">
+          Frequently Asked Questions
+        </h2>
+        <h2 className="mt-10 mb-3 font-serif  text-[#1C1C1C]">
+          <strong>1. What is the best weekend getaway from a big city?</strong>
+        </h2>
+        <p>
+          It depends on your starting point and what you want to feel. Hill and nature stays are popular for a quick change of scene, while heritage cities suit travellers who want sightseeing. Check the real travel time from your city before you decide.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif  text-[#1C1C1C]">
+          <strong>2. How far should a weekend getaway be?</strong>
+        </h2>
+        <p>
+          A good rule is under six hours each way, so travel doesn't take a large share of your time away. If the journey is longer, consider extending to a long weekend.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif  text-[#1C1C1C]">
+          <strong>3. How many nights do I actually need for a weekend trip?</strong>
+        </h2>
+        <p>
+          Two nights is the sweet spot for most trips. One night can feel rushed, and two lets you arrive, relax and still enjoy a full day.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif  text-[#1C1C1C]">
+          <strong>4. What should you look for in a weekend getaway deal?</strong>
+        </h2>
+        <p>
+          Choose a stay that helps you switch off fast like a private balcony, a pool, an on-site restaurant. Then check exactly what's included before you book.
+        </p>
+        <h2 className="mt-10 mb-3 font-serif  text-[#1C1C1C]">
+          <strong>5. What's the intelligent way to plan a weekend getaway with Vicoh Hotel & Resorts?</strong>
+        </h2>
+        <p>
+          Do let us know your favorite destination, travel dates and group size on the<a href="https://vicohhotel.com/contact" className="underline text-blue-600" target="_blank" rel="noopener noreferrer"> contact us</a> page or call us on<a href="tel:+91 9310540905" className="underline text-blue-600" target="_blank" rel="noopener noreferrer"><strong>+91 93105 40905</strong></a>. Our team will help you to check availability.
+        </p>
+      </div>
+    ),
+  },
+
+
 
 
 

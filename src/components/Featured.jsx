@@ -15,7 +15,7 @@ import Reveal from "./Reveal";
 import { themeFor } from "../config/sectionThemes";
 
 export default function FeaturedHotel({ hotel, homePage = false, copy }) {
-    
+
   if (!hotel) return null;
 
   return (
@@ -95,7 +95,7 @@ export default function FeaturedHotel({ hotel, homePage = false, copy }) {
               <span className="text-xs text-[#777]">{hotel.reviews}+ Reviews</span>
             </div>}
 
-{/* Description */}
+            {/* Description */}
             <p className="mt-7 text-sm text-[#555] leading-7">
               {copy?.description || (homePage ? "Sparklyn View is a quiet hotel in Manali with warm wooden interiors and centrally heated rooms, which you'll appreciate once the evening cold sets in. Each room has its own balcony. Sit out with a cup of tea and you get the valley below and the snow peaks beyond. It suits couples, families, and anyone who wants a few slow days in the hills." : hotel.shortDescription)}
             </p>

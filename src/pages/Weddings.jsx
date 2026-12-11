@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { Heart, UtensilsCrossed, Camera, Users, ArrowRight, MapPin } from "lucide-react";
 import { weddingsData } from "../data/hospitalityData";
+import WeddingImage from "../components/WeddingImage";
 import SectionTitle from "../components/SectionTitle";
 import FAQSection from "../components/FAQSection";
 import { WeddingFaqData } from "../data/faqData";
@@ -91,7 +92,7 @@ const Weddings = () => (
               <Reveal key={wedding.id} variant="arch" delay={index * 0.12}>
                 <Link to={`/weddings/${wedding.slug}`} className={`group grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${index % 2 !== 0 ? "lg:flex-row-reverse" : ""}`}>
                   <div className={`relative overflow-hidden ${index % 2 !== 0 ? "lg:order-2" : ""}`}>
-                    {wedding.heroImage ? <div className="h-[420px] md:h-[500px]"><img src={wedding.heroImage} alt={copy.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" decoding="async" loading="lazy" width={1200} height={800} /></div> : null}
+                    {wedding.heroImage ? <div className="h-[420px] md:h-[500px]"><WeddingImage src={wedding.heroImage} alt={copy.title} className="h-full w-full transition-transform duration-700 group-hover:scale-105" width={1200} height={800} /></div> : null}
                     <div className="absolute bottom-5 left-5 bg-white px-5 py-4"><div className="flex items-center gap-2 text-[#D4AF37]"><MapPin size={14} /><span className="text-[10px] font-semibold uppercase tracking-widest">{wedding.destination}</span></div></div>
                   </div>
                   <div className={index % 2 !== 0 ? "lg:order-1" : ""}>
