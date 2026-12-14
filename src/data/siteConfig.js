@@ -5,7 +5,7 @@ export const siteConfig = {
   phone: '+91 93105 40905',
   email: 'book@vicohhotel.com',
   whatsapp: 'https://wa.me/9310540905',
-  instagram: 'http://instagram.com/vicohhotels/',
+  instagram: 'https://www.instagram.com/vicohhotelsresorts/?hl=en',
   pinterest: 'https://in.pinterest.com/vicohhotelsresorts/',
   youtube: 'https://www.youtube.com/@VicohHotelsResorts',
   facebook: 'https://www.facebook.com/vicohhotelsresorts/',
