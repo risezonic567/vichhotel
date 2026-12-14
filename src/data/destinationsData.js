@@ -135,30 +135,114 @@ export const destinationsData = {
   corbett: {
     name: "Corbett",
     slug: "corbett",
-    // TODO: review content
     introHeading: "Forest, Wildlife and Open Skies",
     heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1795513464/P1099842.jpg",
-    shortDescription: "Forest landscapes and wildlife experiences make the Corbett region a change of pace from the city.",
-    description: [
-      "The Corbett region in Uttarakhand is known for its forest landscape and wildlife. Ramnagar is a common base for visitors exploring the area.",
-      "Safari access and park zones operate under local rules and seasonal schedules. Check current guidance before planning a visit.",
-    ],
-    bestTimeToVisit: "November to June is a common travel period. Park access and safari availability vary by zone and season.",
-    nearestAirport: "Pantnagar Airport",
-    nearestRailwayStation: "Ramnagar Railway Station",
-    howToReach: {
-      byAir: "Pantnagar Airport is the closest regional airport; continue to Ramnagar by road.",
-      byRail: "Ramnagar has a railway station with connections to the wider rail network.",
-      byRoad: "Ramnagar can be reached by road from Delhi and other towns in Uttarakhand.",
+    metaTitle: "Resorts in Jim Corbett | Vicoh Hotel & Resorts",
+    metaDescription: "Explore resorts in Jim Corbett with Vicoh Hotel & Resorts. Compare Onyxx Nature Resort and Crestmont The Jungle Gems, then enquire for your dates.",
+    primaryKeyword: "resorts in Jim Corbett",
+    secondaryKeywords: ["hotels in Jim Corbett", "Jim Corbett nature stay", "resort near Jim Corbett National Park", "Corbett resort booking", "Ramnagar resort"],
+    hero: { eyebrow: "Vicoh Hotel & Resorts", h1: "Resorts in Jim Corbett", subheading: "Early safaris, long lunches and quiet evenings at the edge of the forest. Pick your Vicoh stay near Ramnagar and leave the city behind for a few days.", breadcrumb: ["Home", "Destinations", "Corbett"] },
+    intro: {
+      eyebrow: "Discover Corbett", heading: "Forest, Wildlife and Open Skies",
+      paragraphs: [
+        "Jim Corbett National Park lies in the foothills of Uttarakhand, where sal forests, grasslands and the Ramganga river make room for tigers, elephants, deer and hundreds of kinds of birds. Ramnagar is the town most travellers use as their base.",
+        "People come here for different reasons. Some plan the whole trip around safaris. Others want a lawn for the children, a pool, or a place where the family can sit together without traffic in the background. So before comparing resorts in Jim Corbett, decide what your days should look like.",
+        "It also helps to ask how far a property is from your safari gate. Corbett has several zones with separate entry points, and a morning safari starts early."
+      ]
     },
-    nearbyAttractions: ["Jim Corbett National Park", "Garjiya Devi Temple", "Ramnagar"],
-    faqs: [
-      { question: "What is the Corbett region known for?", answer: "The region is known for forest landscapes and wildlife experiences around Jim Corbett National Park." },
-      { question: "When can I plan a wildlife visit?", answer: "November to June is a common travel period, but park zones and safari availability follow seasonal schedules." },
-      { question: "How do I reach Ramnagar?", answer: "Ramnagar has rail connections and can also be reached by road. Pantnagar is the closest regional airport." },
+    quickFacts: [
+      { label: "Hotels", value: "count" },
+      { label: "Best time to visit", value: "November to June" },
+      { label: "Nearest airport", value: "Pantnagar Airport (about 80 km)" },
+      { label: "Nearest railway station", value: "Ramnagar" },
+      { label: "Good for", value: "families, couples, groups and celebrations" }
     ],
-    metaTitle: "Hotels in Corbett | Vicoh Hotel & Resorts",
-    metaDescription: "Explore Vicoh stays in Corbett. See destination details and available hotels, then send an enquiry for your dates.",
+    stays: {
+      eyebrow: "Where to Stay",
+      cards: [
+        {
+          hotelSlug: "onyxx-nature-resort", name: "Onyxx Nature Resort", tag: "Nature Resort", location: "Choi, Ramnagar, Nainital, Uttarakhand",
+          cardText: "Six acres of green near Corbett, with rooms, suites and pool villas for families and groups.",
+          sectionText: [
+            "Onyxx Nature Resort has 54 rooms and suites spread across a 6-acre property. There is room to walk, sit outdoors and let the children move around, which makes a difference on a two or three night break.",
+            "You can choose from rooms, suites and poolside villas. The resort also hosts events, so it can work for a family function or an office group as well as a holiday. If you want a Ramnagar resort with space for a larger party, start your enquiry here."
+          ]
+        },
+        {
+          hotelSlug: "crestmont-jungle-gems-jim-corbett", name: "Crestmont The Jungle Gems, Jim Corbett", tag: "Jungle Resort", location: "Jim Corbett, Uttarakhand",
+          cardText: "Cottage stays with open lawns and banquet halls, for a slower break close to nature.",
+          sectionText: [
+            "Crestmont The Jungle Gems is for travellers who like the feel of a cottage more than a corridor of rooms. Choose from the Tusker, Roar and Hornbill cottages and spend your free hours out on the lawns.",
+            "Families can settle in comfortably, and the banquet halls are useful for birthdays, anniversaries and group get-togethers. It suits guests looking for a Jim Corbett nature stay where the holiday is not only about the safari."
+          ]
+        }
+      ]
+    },
+    bookingTips: {
+      heading: "Planning Your Corbett Resort Booking",
+      intro: "Book your room and your safari together, because one does not include the other unless your confirmation clearly says so. Before you confirm a Corbett resort booking, have these details ready:",
+      checklist: ["Travel dates and number of nights", "Number of adults and children, with the children's ages", "Room or cottage preference", "Safari zone and date, if you have already booked a permit", "Meal, event or pick-up needs"],
+      note: "Ask what the room rate includes, how cancellations work and whether there are extra charges on weekends or holidays. Christmas, New Year and long weekends fill up early."
+    },
+    safariZones: {
+      heading: "Safari Zones and Timings",
+      intro: "Safari permits are limited and each one is for a particular zone and date. Carry the same photo ID that was used for the booking, for every visitor.",
+      list: ["Dhikala: usually open from 15 November to 15 June", "Bijrani: usually open from 15 October to 30 June", "Jhirna and Dhela: generally open all year, subject to weather"],
+      note: "Dates, timings and rules, including those for mobile phones, can change. Please check the official Corbett Tiger Reserve booking portal before you plan. Wildlife sightings are never guaranteed, and that is part of the thrill."
+    },
+    howToReach: [
+      { mode: "By Air", text: "Pantnagar Airport is the closest, about 80 km from Ramnagar. Continue by taxi, which usually takes around two hours. Flight options are limited, so check schedules early." },
+      { mode: "By Rail", text: "Ramnagar has its own railway station, with train connections including from Delhi. Arrange your transfer from the station in advance, especially for a late or early arrival." },
+      { mode: "By Road", text: "Delhi to Ramnagar is roughly 250 to 260 km and usually takes five to seven hours. Leaving early helps you avoid city traffic and reach in daylight." }
+    ],
+    thingsToDo: [
+      { title: "Jim Corbett National Park", text: "Take a morning or afternoon jeep safari. Wear dull colours, keep your voice low and follow your guide." },
+      { title: "Garjiya Devi Temple", text: "A well-known temple set on a large rock in the Kosi river, a short drive from Ramnagar. Expect crowds on festival days." },
+      { title: "Corbett Museum, Kaladhungi", text: "The former winter home of Jim Corbett, with photographs and belongings that tell his story." },
+      { title: "Corbett Falls", text: "A small waterfall surrounded by trees, good for a relaxed half-day outing." },
+      { title: "Kosi Riverside", text: "A pleasant place for an evening pause and some bird watching. Stay out of the water when the flow is strong." },
+      { title: "Ramnagar Market", text: "Useful for snacks, local shopping and anything you forgot to pack." }
+    ],
+    bestTime: [
+      { period: "November to February", text: "Cool days and chilly mornings. Grandparents and kids usually find the daytime easy, but that first drive in an open jeep can feel freezing, so keep a jacket and cap handy." },
+      { period: "March to June", text: "It gets properly hot, and by May you will want to stay indoors through the afternoon. The upside is that animals often come to water, which is why many wildlife lovers still pick these months." },
+      { period: "July to October", text: "Monsoon and the weeks after it. The forest is green, several zones stay closed for part of this period, and rain can affect roads and safaris." }
+    ],
+    familiesCouples: {
+      heading: "A Corbett Break for Families and Groups",
+      paragraphs: [
+        "A simple two-night plan works well. Arrive by afternoon and rest. Keep the next morning for a safari, then spend the rest of the day at the resort. On the last day, visit Garjiya Devi Temple on your way out if the route suits you.",
+        "If you are travelling with grandparents or small children, ask about ground-floor rooms, stairs and meal timings. For events, share your guest count and dates early so that the team can tell you which space is available.",
+        "When you compare hotels in Jim Corbett, look beyond the starting price. The room type, meals, location and what you plan to do will decide which one is right for you."
+      ]
+    },
+    otherDestinationDescriptions: {
+      dehradun: "A green city at the foot of the hills, with easy day trips close by.",
+      goa: "Beach days, local food and lazy afternoons by the coast.",
+      jaipur: "Forts, palaces and busy bazaars with plenty of colour."
+    },
+    finalCta: { eyebrow: "Your Next Stay", heading: "Plan Your Stay in Corbett", text: "Tell us your dates, group size and the kind of break you have in mind. We will help you choose between our two Corbett stays.", button: "Enquire Now" },
+    shortDescription: "Early safaris, long lunches and quiet evenings at the edge of the forest. Pick your Vicoh stay near Ramnagar and leave the city behind for a few days.",
+    description: [
+      "Jim Corbett National Park lies in the foothills of Uttarakhand, where sal forests, grasslands and the Ramganga river make room for tigers, elephants, deer and hundreds of kinds of birds. Ramnagar is the town most travellers use as their base.",
+      "People come here for different reasons. Some plan the whole trip around safaris. Others want a lawn for the children, a pool, or a place where the family can sit together without traffic in the background. So before comparing resorts in Jim Corbett, decide what your days should look like.",
+      "It also helps to ask how far a property is from your safari gate. Corbett has several zones with separate entry points, and a morning safari starts early."
+    ],
+    bestTimeToVisit: "November to June",
+    nearestAirport: "Pantnagar Airport (about 80 km)",
+    nearestRailwayStation: "Ramnagar",
+    nearbyAttractions: ["Jim Corbett National Park", "Garjiya Devi Temple", "Corbett Museum, Kaladhungi", "Corbett Falls", "Kosi Riverside", "Ramnagar Market"],
+    faqs: [
+      { q: "Does my room booking include a jungle safari?", a: "Do not assume it does. Safari permits are issued separately, so ask us what your booking covers and check the official portal for permit availability." },
+      { q: "We want to see a tiger. Can you promise a sighting?", a: "No one can. You may see pugmarks, hear an alarm call or get lucky. More than one safari gives you more chances, but it is still the jungle's decision." },
+      { q: "Is Corbett open in the monsoon?", a: "Partly. Jhirna and Dhela generally stay open, subject to weather, while several other zones close. Check before you book travel." },
+      { q: "How many nights should we stay?", a: "Two nights are enough for one or two safaris and some rest. Choose three if you want to add Kaladhungi or Corbett Falls." },
+      { q: "Which should I choose, Onyxx or The Jungle Gems?", a: "Look at Onyxx Nature Resort for suites, pool villas or a larger group. Look at Crestmont The Jungle Gems if you would like a cottage stay." },
+      { q: "Is this a resort near Jim Corbett National Park that suits children?", a: "Both stays welcome family enquiries. Share your children's ages, and check the current age and safety guidance for safaris before booking." },
+      { q: "What should I wear on a safari?", a: "Olive, brown or other muted colours and closed shoes. In winter, add a jacket, cap and gloves for the early drive." },
+      { q: "Can we hold a function at the resort?", a: "Both properties have facilities for events. Send us the date, guest count and type of occasion so we can confirm space and charges." },
+      { q: "How do I check availability?", a: "Tap Enquire Now, call +91 93105 40905 or write to book@vicohhotel.com." },
+    ],
   },
 
   // TODO: review content

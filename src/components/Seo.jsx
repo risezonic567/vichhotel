@@ -80,7 +80,7 @@ export default function Seo() {
   const dataPage = blog || hotel || conference || wedding;
   const title = dataPage?.metaTitle || destination?.metaTitle || (destination ? `Hotels in ${destination.name} | Vicoh Hotel & Resorts` : null) || PAGE_META[pathname]?.title || 'Page Not Found | VICOH Hotel & Resorts';
   const description = dataPage?.metaDescription || destination?.metaDescription || (destination ? `Stay at Vicoh hotels in ${destination.name}. See rooms, facilities and rates, and send an enquiry for your dates.` : null) || PAGE_META[pathname]?.description || 'The requested page could not be found on the VICOH Hotel & Resorts website.';
-  const canonical = blog?.canonical || (slug === 'manali' && pathname === '/destinations/manali' ? `${siteConfig.domain}/destinations/manali` : `${siteConfig.domain}${pathname}`);
+  const canonical = blog?.canonical || (['manali', 'corbett'].includes(slug) && pathname === `/destinations/${slug}` ? `${siteConfig.domain}/destinations/${slug}` : `${siteConfig.domain}${pathname}`);
 
   const rawImage =
     dataPage?.image ||

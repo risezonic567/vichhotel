@@ -4,7 +4,7 @@ import { getImageSrcSet, getOptimizedImageUrl } from "../utils/cloudinaryImage";
 
 const FALLBACK_IMAGE = "/images/Banner/Vicoh Our hotel banner.webp";
 
-export default function HotelCard({ hotel, shortDescription = hotel.shortDescription, onEnquire }) {
+export default function HotelCard({ hotel, shortDescription = hotel.shortDescription, tag = hotel.category, location = hotel.location, onEnquire }) {
   const hasAccommodation = Boolean(hotel.rooms);
   const experienceCount = hotel.dining?.length || 0;
   const hasExperiences = experienceCount > 0;
@@ -25,10 +25,10 @@ export default function HotelCard({ hotel, shortDescription = hotel.shortDescrip
           width={1200}
           height={800}
         />
-        {hotel.category && (
+        {tag && (
           <div className="absolute left-4 top-4">
             <span className="bg-white/95 px-3 py-1.5 text-xs font-medium tracking-wide text-[#1C1C1C] shadow-sm">
-              {hotel.category}
+              {tag}
             </span>
           </div>
         )}
@@ -36,11 +36,11 @@ export default function HotelCard({ hotel, shortDescription = hotel.shortDescrip
 
       <div className="flex flex-1 flex-col justify-between p-6">
         <div>
-          {hotel.location && (
+          {location && (
             <div className="mb-2 flex items-center gap-1.5">
               <MapPin className="h-3.5 w-3.5 text-[#D4AF37]" />
               <span className="text-xs font-semibold uppercase tracking-wider text-[#D4AF37]">
-                {hotel.location}
+                {location}
               </span>
             </div>
           )}

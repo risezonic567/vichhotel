@@ -449,9 +449,6 @@ const hotelsPageSchema = {
       ]
     }
   ]
-
-
-
 };
 
 const aboutPageSchema = {
@@ -871,9 +868,6 @@ const weddingsPageSchema = {
       ]
     }
   ]
-
-
-
 }
 
 const offerPageSchema = {
@@ -1365,7 +1359,209 @@ const manaliDestinationSchema = {
 
 }
 
+export const corbettDestinationSchema = {
+   "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "Vicoh Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": "https://vicohhotel.com/images/logo/logo.webp",
+      "email": "book@vicohhotel.com",
+      "telephone": "+91-93105-40905",
+      "sameAs": [
+        "https://www.instagram.com/vicohhotels",
+        "https://www.facebook.com/vicohhotelsresorts",
+        "https://www.pinterest.com/vicohhotelsresorts",
+        "https://www.youtube.com/@VicohHotelsResorts"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "Vicoh Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vicohhotel.com/destinations/corbett#webpage",
+      "url": "https://vicohhotel.com/destinations/corbett",
+      "name": "Resorts in Jim Corbett | Vicoh Hotel & Resorts",
+      "description": "Explore resorts in Jim Corbett with Vicoh Hotel & Resorts. Compare Onyxx Nature Resort and Crestmont The Jungle Gems, then enquire for your dates.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/destinations/corbett#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/destinations/corbett#resorts"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/destinations/corbett#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Corbett",
+          "item": "https://vicohhotel.com/destinations/corbett"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://vicohhotel.com/destinations/corbett#resorts",
+      "name": "Vicoh Stays in Corbett",
+      "numberOfItems": 2,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://vicohhotel.com/our-hotels/onyxx-nature-resort#resort"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://vicohhotel.com/destinations/corbett#jungle-gems"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Resort",
+      "@id": "https://vicohhotel.com/our-hotels/onyxx-nature-resort#resort",
+      "name": "Onyxx Nature Resort",
+      "url": "https://vicohhotel.com/our-hotels/onyxx-nature-resort",
+      "description": "Six acres of green near Corbett, with rooms, suites and pool villas for families and groups.",
+      "numberOfRooms": 54,
+      "telephone": "+91-93105-40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Choi",
+        "addressLocality": "Ramnagar",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "Resort",
+      "@id": "https://vicohhotel.com/destinations/corbett#jungle-gems",
+      "name": "Crestmont The Jungle Gems, Jim Corbett",
+      "description": "Cottage stays with open lawns and banquet halls, for a slower break close to nature.",
+      "telephone": "+91-93105-40905",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jim Corbett",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vicohhotel.com/destinations/corbett#faq",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/destinations/corbett#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does my room booking include a jungle safari?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Do not assume it does. Safari permits are issued separately, so ask us what your booking covers and check the official portal for permit availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "We want to see a tiger. Can you promise a sighting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No one can. You may see pugmarks, hear an alarm call or get lucky. More than one safari gives you more chances, but it is still the jungle's decision."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Corbett open in the monsoon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Partly. Jhirna and Dhela generally stay open, subject to weather, while several other zones close. Check before you book travel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many nights should we stay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two nights are enough for one or two safaris and some rest. Choose three if you want to add Kaladhungi or Corbett Falls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which should I choose, Onyxx or The Jungle Gems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look at Onyxx Nature Resort for suites, pool villas or a larger group. Look at Crestmont The Jungle Gems if you would like a cottage stay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this a resort near Jim Corbett National Park that suits children?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both stays welcome family enquiries. Share your children's ages, and check the current age and safety guidance for safaris before booking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I wear on a safari?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Olive, brown or other muted colours and closed shoes. In winter, add a jacket, cap and gloves for the early drive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we hold a function at the resort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both properties have facilities for events. Send us the date, guest count and type of occasion so we can confirm space and charges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check availability?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Enquire Now, call +91 93105 40905 or write to book@vicohhotel.com."
+          }
+        }
+      ]
+    }
+  ]
 
+}
 
 export const pageSchemas = {
   '/': homePageSchema,
@@ -1377,9 +1573,37 @@ export const pageSchemas = {
   '/blog':blogPageSchema,
   '/contact': contactPageSchema,
   '/destinations/manali': manaliDestinationSchema,
+  '/destinations/corbett': corbettDestinationSchema,
 };
 
+
+
 export function getPageSchema(pathname) {
+  if (pathname === '/destinations/corbett') {
+    const pageUrl = `${siteConfig.domain}/destinations/corbett`;
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteConfig.domain}/` },
+            { '@type': 'ListItem', position: 2, name: 'Destinations', item: `${siteConfig.domain}/destinations` },
+            { '@type': 'ListItem', position: 3, name: 'Corbett', item: pageUrl },
+          ],
+        },
+        {
+          '@type': 'FAQPage',
+          mainEntity: destinationsData.corbett.faqs.map(({ q, a }) => ({
+            '@type': 'Question',
+            name: q,
+            acceptedAnswer: { '@type': 'Answer', text: a },
+          })),
+        },
+      ],
+    };
+  }
+
   if (pathname === '/destinations/manali') {
     const pageUrl = `${siteConfig.domain}/destinations/manali`;
     return {

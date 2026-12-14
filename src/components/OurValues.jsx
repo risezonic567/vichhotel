@@ -17,7 +17,7 @@ const values = [
   },
   {
     name: 'Simplicity',
-    description: 'Easy booking, no surprise extras.',
+    description: 'Easy booking no surprise extras.',
   },
 ];
 
