@@ -1,12 +1,15 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowRight, Check, Car, Plane, Train } from "lucide-react";
+import { ArrowRight, Check, Car, Plane, Train, X } from "lucide-react";
 import DestinationCard from "../components/DestinationCard";
 import FAQSection from "../components/FAQSection";
 import HotelCard from "../components/HotelCard";
 import Reveal from "../components/Reveal";
 import SectionDivider from "../components/SectionDivider";
 import SectionTitle from "../components/SectionTitle";
+import EnquiryForm from "../components/EnquiryForm";
+import { ourHotelsData } from "../data/hospitalityData";
+import { siteConfig } from "../data/siteConfig";
 import { destinationsData } from "../data/destinationsData";
 import { getCloudinaryImageUrl } from "../utils/cloudinaryImage";
 import { getDestinations } from "../utils/slug";
@@ -30,16 +33,20 @@ export default function Destination() {
   const current = allDestinations.find((item) => item.slug === slug);
   const destinationCopy = destinationsData[slug];
   const isGoa = slug === "goa";
+  const isManali = slug === "manali";
+  const [enquiryOpen, setEnquiryOpen] = useState(false);
   const name = destinationCopy?.name || current?.name || slug
     ?.split("-")
     .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
     .join(" ");
-  const hotels = current?.hotels || [];
+  const hotels = isManali ? ourHotelsData.filter((hotel) => hotel.destination?.toLowerCase() === "manali") : current?.hotels || [];
   const heroImage = getCloudinaryImageUrl(
     destinationCopy?.heroImage || hotels.find((hotel) => hotel.heroImage)?.heroImage || FALLBACK_IMAGE,
     2000,
   );
-  const otherDestinations = isGoa
+  const otherDestinations = isManali
+    ? ["corbett", "dehradun", "goa"].map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
+    : isGoa
     ? Object.keys(goaOtherDestinationCopy).map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
     : allDestinations
     .filter((item) => item.slug !== slug)
@@ -64,7 +71,7 @@ export default function Destination() {
   }
 
   const hasDestinationContent = Boolean(destinationCopy);
-  const quickFacts = [
+  const quickFacts = isManali ? destinationCopy.quickFacts.map((fact) => ({ ...fact, value: fact.value === "count" ? hotels.length : fact.value })) : [
     { label: "Hotels", value: current.hotelCount > 0 ? current.hotelCount : null },
     { label: "Best time to visit", value: destinationCopy?.bestTimeToVisit },
     { label: "Nearest airport", value: destinationCopy?.nearestAirport },
@@ -80,11 +87,11 @@ export default function Destination() {
         <div className="absolute inset-0 bg-black/45" />
         <div className="relative z-10 mx-auto max-w-4xl">
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37]">
-            {isGoa ? "VICOH Hotels in" : "Vicoh Hotels in"}
+            {isManali ? destinationCopy.hero.eyebrow : isGoa ? "VICOH Hotels in" : "Vicoh Hotels in"}
           </p>
-          <h1 className="mb-5 font-serif text-5xl font-light md:text-7xl">{isGoa ? "Hotels in Goa" : `Hotels in ${name}`}</h1>
+          <h1 className="mb-5 font-serif text-5xl font-light md:text-7xl">{isManali ? destinationCopy.hero.h1 : isGoa ? "Hotels in Goa" : `Hotels in ${name}`}</h1>
           <p className="mx-auto max-w-3xl text-lg font-light leading-relaxed text-white md:text-xl">
-            {isGoa ? "Private pool villas in North Goa, made for slow mornings, long lunches and beach days on your own schedule." : destinationCopy?.shortDescription || `Explore Vicoh stays in ${name}.`}
+            {isManali ? destinationCopy.hero.subheading : isGoa ? "Private pool villas in North Goa, made for slow mornings, long lunches and beach days on your own schedule." : destinationCopy?.shortDescription || `Explore Vicoh stays in ${name}.`}
           </p>
           <nav aria-label="Breadcrumb" className="mt-8 flex items-center justify-center gap-2 text-sm text-white/80">
             <Link to="/" className="transition-colors hover:text-[#D4AF37]">Home</Link>
@@ -102,13 +109,13 @@ export default function Destination() {
           <div className="space-y-5 lg:col-span-2">
             <div className="mb-8">
               <p className="mb-3 text-xs uppercase tracking-[0.25em] text-[#666]">
-                {isGoa ? "Discover Goa" : <>DISCOVER <span className="font-bold text-[#1C1C1C]">{name}</span></>}
+                {isManali ? destinationCopy.intro.eyebrow : isGoa ? "Discover Goa" : <>DISCOVER <span className="font-bold text-[#1C1C1C]">{name}</span></>}
               </p>
               <h2 className="font-serif text-3xl font-normal tracking-wide text-[#1C1C1C] md:text-5xl">
-                {isGoa ? "Sun, Sand and Serenity" : destinationCopy?.introHeading || `Stay in ${name}`}
+                {isManali ? destinationCopy.intro.heading : isGoa ? "Sun, Sand and Serenity" : destinationCopy?.introHeading || `Stay in ${name}`}
               </h2>
             </div>
-            {destinationCopy?.description?.map((paragraph) => (
+            {(isManali ? destinationCopy.intro.paragraphs : destinationCopy?.description)?.map((paragraph) => (
               <p key={paragraph} className="text-base leading-8 text-[#1C1C1C]/70">
                 {paragraph}
               </p>
@@ -133,19 +140,34 @@ export default function Destination() {
       <SectionDivider variant="arch" />
       <Reveal as="section" variant="arch" className="px-6 pb-20 md:px-12">
         <div className="mx-auto max-w-7xl">
-          <SectionTitle subtitle={isGoa ? "Where to Stay" : "Where To Stay"} title={isGoa ? "VICOH Stays in Goa" : `Vicoh Stays in ${name}`} />
+          <SectionTitle subtitle={isManali ? destinationCopy.stays.eyebrow : isGoa ? "Where to Stay" : "Where To Stay"} title={isManali ? "Vicoh Stays in Manali" : isGoa ? "VICOH Stays in Goa" : `Vicoh Stays in ${name}`} />
           {isGoa && <p className="mx-auto mb-8 max-w-3xl text-center text-sm leading-7 text-[#666]">Every VICOH stay in Goa is a private villa. No shared pools, no corridors, no neighbours on the other side of the wall.</p>}
           <div className={hotels.length === 1 ? "flex justify-center" : "grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3"}>
             {hotels.map((hotel, index) => (
               <Reveal key={hotel.slug} variant="arch" delay={index * 0.1} className={hotels.length === 1 ? "w-full max-w-md" : "h-full"}>
-                <HotelCard hotel={hotel} />
+                <HotelCard hotel={hotel} shortDescription={isManali ? destinationCopy.stays.cards.find((card) => card.hotelSlug === hotel.slug)?.cardText : undefined} onEnquire={isManali ? () => setEnquiryOpen(true) : undefined} />
               </Reveal>
             ))}
           </div>
         </div>
       </Reveal>
 
-      {hasDestinationContent && destinationCopy.howToReach && (
+      {isManali && <Reveal as="section" variant="doors" className="bg-white px-6 pb-20 md:px-12">
+        <div className="mx-auto max-w-4xl space-y-5 text-base leading-8 text-[#1C1C1C]/70">
+          {destinationCopy.stays.cards[0].sectionText.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        </div>
+      </Reveal>}
+
+      {isManali && <><SectionDivider variant="doors" /><Reveal as="section" variant="doors" className="px-6 py-20 md:px-12"><div className="mx-auto max-w-5xl">
+        <SectionTitle title={destinationCopy.bookingTips.heading} />
+        <p className="mb-8 text-center text-base leading-7 text-[#1C1C1C]/70">{destinationCopy.bookingTips.intro}</p>
+        <ul className="grid gap-4 sm:grid-cols-2">{destinationCopy.bookingTips.checklist.map((item) => <li key={item} className="flex items-start gap-3 border border-[#E5DCC3] bg-white p-5 text-sm leading-relaxed"><Check aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#D4AF37]" />{item}</li>)}</ul>
+        <p className="mt-8 border-l-2 border-[#D4AF37] bg-white p-5 text-sm leading-7 text-[#1C1C1C]/70">{destinationCopy.bookingTips.note}</p>
+      </div></Reveal></>}
+
+      {isManali && <><SectionDivider variant="doors" /><Reveal as="section" variant="doors" className="bg-white px-6 py-20 md:px-12"><div className="mx-auto max-w-6xl"><SectionTitle title="How to Reach Manali" /><div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{destinationCopy.howToReach.map(({ mode, text }) => <article key={mode} className="border border-[#E5DCC3] bg-white p-6">{{ "By Air": <Plane aria-hidden="true" className="mb-4 h-5 w-5 text-[#D4AF37]" />, "By Rail": <Train aria-hidden="true" className="mb-4 h-5 w-5 text-[#D4AF37]" />, "By Road": <Car aria-hidden="true" className="mb-4 h-5 w-5 text-[#D4AF37]" /> }[mode]}<h3 className="mb-3 font-serif text-xl">{mode}</h3><p className="text-sm leading-relaxed text-[#1C1C1C]/70">{text}</p></article>)}</div></div></Reveal></>}
+
+      {!isManali && hasDestinationContent && destinationCopy.howToReach && (
         Object.values(destinationCopy.howToReach).some(Boolean) && <>
           <SectionDivider variant="doors" />
           <Reveal as="section" variant="doors" className="bg-white px-6 py-20 md:px-12">
@@ -169,7 +191,9 @@ export default function Destination() {
         </>
       )}
 
-      {hasDestinationContent && destinationCopy.nearbyAttractions?.length > 0 && (
+      {isManali && <><SectionDivider variant="arch" /><Reveal as="section" variant="arch" className="px-6 py-20 md:px-12"><div className="mx-auto max-w-6xl"><SectionTitle title="Things To Do Near Manali" /><div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{destinationCopy.thingsToDo.map(({ title, text }) => <article key={title} className="border border-[#E5DCC3] bg-white p-6"><span aria-hidden="true" className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-[#D4AF37]/10 text-[#8A6B16]"><Check className="h-4 w-4" /></span><h3 className="mb-3 font-serif text-xl">{title}</h3><p className="text-sm leading-relaxed text-[#1C1C1C]/70">{text}</p></article>)}</div></div></Reveal></>}
+
+      {!isManali && hasDestinationContent && destinationCopy.nearbyAttractions?.length > 0 && (
         <>
           <SectionDivider variant="arch" />
           <Reveal as="section" variant="arch" className="px-6 py-20 md:px-12">
@@ -188,7 +212,9 @@ export default function Destination() {
         </>
       )}
 
-      {hasDestinationContent && destinationCopy.bestTimeToVisit && (
+      {isManali && <><SectionDivider variant="doors" /><Reveal as="section" variant="doors" className="bg-white px-6 py-16 md:px-12"><div className="mx-auto max-w-6xl"><SectionTitle title="Best Time To Visit Manali" /><p className="mb-8 text-center text-base leading-relaxed text-[#1C1C1C]/70">{destinationCopy.bestTimeIntro}</p><div className="grid gap-5 sm:grid-cols-2">{destinationCopy.bestTime.map(({ period, text }) => <article key={period} className="border border-[#E5DCC3] bg-[#FAF9F6] p-6"><h3 className="mb-3 font-serif text-xl">{period}</h3><p className="text-sm leading-relaxed text-[#1C1C1C]/70">{text}</p></article>)}</div></div></Reveal></>}
+
+      {!isManali && hasDestinationContent && destinationCopy.bestTimeToVisit && (
         <>
           <SectionDivider variant="doors" />
           <Reveal as="section" variant="doors" className="bg-white px-6 py-16 md:px-12">
@@ -198,6 +224,12 @@ export default function Destination() {
             </div>
           </Reveal>
         </>
+      )}
+
+      {isManali && <><SectionDivider variant="arch" /><Reveal as="section" variant="arch" className="px-6 py-20 md:px-12"><div className="mx-auto max-w-4xl"><SectionTitle title={destinationCopy.familiesCouples.heading} /><div className="space-y-5 text-base leading-8 text-[#1C1C1C]/70">{destinationCopy.familiesCouples.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div></div></Reveal></>}
+
+      {destinationCopy?.faqs?.length > 0 && (
+        <FAQSection key={slug} eyebrow="Need Help?" title={isGoa ? "Goa Hotel FAQs" : `${name} Hotel FAQs`} data={isManali ? destinationCopy.faqs.map(({ q, a }) => ({ question: q, answer: a })) : destinationCopy.faqs} defaultOpenFirst={isGoa} />
       )}
 
       {hasDestinationContent && otherDestinations.length > 0 && (
@@ -210,7 +242,7 @@ export default function Destination() {
               <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
                 {otherDestinations.map((item, index) => (
                   <Reveal key={item.slug} variant="arch" delay={index * 0.08}>
-                    <DestinationCard destination={isGoa ? { ...item, shortDescription: goaOtherDestinationCopy[item.slug] } : item} />
+                    <DestinationCard countInBrackets={isManali} destination={isManali ? { ...item, shortDescription: destinationCopy.otherDestinationDescriptions[item.slug] } : isGoa ? { ...item, shortDescription: goaOtherDestinationCopy[item.slug] } : item} />
                   </Reveal>
                 ))}
               </div>
@@ -219,23 +251,18 @@ export default function Destination() {
         </>
       )}
 
-      {destinationCopy?.faqs?.length > 0 && (
-        <FAQSection key={slug} eyebrow="Need Help?" title={isGoa ? "Goa Hotel FAQs" : `${name} Hotel FAQs`} data={destinationCopy.faqs} defaultOpenFirst={isGoa} />
-      )}
-
       <SectionDivider variant="bloom" />
       <Reveal as="section" variant="bloom" className="px-6 py-20 text-center md:px-12">
         <div className="mx-auto max-w-4xl">
-          <p className="mb-4 text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37]">Your Next Stay</p>
-          <h2 className="mb-6 font-serif text-3xl font-light md:text-5xl">{isGoa ? "Plan Your Stay in Goa" : `Plan Your Stay in ${name}`}</h2>
+          <p className="mb-4 text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37]">{isManali ? destinationCopy.finalCta.eyebrow : "Your Next Stay"}</p>
+          <h2 className="mb-6 font-serif text-3xl font-light md:text-5xl">{isManali ? destinationCopy.finalCta.heading : isGoa ? "Plan Your Stay in Goa" : `Plan Your Stay in ${name}`}</h2>
           <p className="mx-auto mb-9 max-w-2xl leading-relaxed text-[#1C1C1C]/70">
-            {isGoa ? "Tell us your dates and how many of you are coming. We'll tell you which villa suits your group and check what's free for those dates." : "Tell us your dates and group size, and we'll help you pick the right stay."}
+            {isManali ? destinationCopy.finalCta.text : isGoa ? "Tell us your dates and how many of you are coming. We'll tell you which villa suits your group and check what's free for those dates." : "Tell us your dates and group size, and we'll help you pick the right stay."}
           </p>
-          <Link to="/contact" className="inline-flex items-center gap-2 bg-[#1C1C1C] px-8 py-3.5 text-xs font-medium uppercase tracking-widest text-white transition-all hover:bg-[#D4AF37]">
-            Enquire Now <ArrowRight className="h-4 w-4" />
-          </Link>
+          {isManali ? <div className="flex flex-col items-center gap-5"><button type="button" onClick={() => setEnquiryOpen(true)} className="inline-flex items-center gap-2 bg-[#1C1C1C] px-8 py-3.5 text-xs font-medium uppercase tracking-widest text-white transition-all hover:bg-[#D4AF37] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B8941F]">{destinationCopy.finalCta.button}<ArrowRight className="h-4 w-4" /></button><div className="flex flex-col items-center gap-2 text-sm sm:flex-row sm:gap-6"><a className="underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B8941F]" href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>{siteConfig.phone}</a><a className="underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B8941F]" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></div></div> : <Link to="/contact" className="inline-flex items-center gap-2 bg-[#1C1C1C] px-8 py-3.5 text-xs font-medium uppercase tracking-widest text-white transition-all hover:bg-[#D4AF37] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B8941F]">Enquire Now <ArrowRight className="h-4 w-4" /></Link>}
         </div>
       </Reveal>
+      {enquiryOpen && <div className="fixed inset-0 z-[100] flex items-start justify-center overflow-y-auto bg-black/60 p-4 pt-10 sm:items-center sm:pt-4" onMouseDown={(event) => { if (event.target === event.currentTarget) setEnquiryOpen(false); }} onKeyDown={(event) => { if (event.key === "Escape") setEnquiryOpen(false); }}><div role="dialog" aria-modal="true" aria-labelledby="destination-enquiry-title" className="relative my-4 w-full max-w-3xl bg-[#FAF9F6] p-5 shadow-2xl sm:p-8"><button type="button" aria-label="Close enquiry form" onClick={() => setEnquiryOpen(false)} className="absolute right-4 top-4 p-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B8941F]"><X aria-hidden="true" className="h-5 w-5" /></button><h2 id="destination-enquiry-title" className="mb-5 pr-10 font-serif text-3xl">Enquire about Sparklyn View</h2><EnquiryForm initialEnquiryType="A stay" /></div></div>}
     </main>
   );
 }

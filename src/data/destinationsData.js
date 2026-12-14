@@ -3,30 +3,101 @@ export const destinationsData = {
   manali: {
     name: "Manali",
     slug: "manali",
-    // TODO: review content
     introHeading: "Mountains, Snow and Slow Mornings",
     heroImage: "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto/v1790580914/room6.jpg",
-    shortDescription: "Cool mountain air, forest walks and views of the Himalayas make Manali a good place to slow down.",
-    description: [
-      "Manali is a mountain town in Himachal Pradesh, known for its river valley, forest trails and views of the surrounding peaks.",
-      "Spend time around Old Manali, visit local temples or take a day trip into the valley. The pace changes with the season, so check local conditions before travelling.",
-    ],
-    bestTimeToVisit: "March to June for milder weather, or September to November for clear skies and cooler days.",
-    nearestAirport: "Kullu-Manali Airport, Bhuntar",
-    nearestRailwayStation: "Chandigarh Railway Station",
-    howToReach: {
-      byAir: "Fly to Kullu-Manali Airport near Bhuntar, then continue by road. Flight availability can vary by season.",
-      byRail: "The nearest broad-gauge rail access is at Chandigarh; continue to Manali by road.",
-      byRoad: "Manali is connected by road with Chandigarh and other towns in Himachal Pradesh.",
+    metaTitle: "Hotels in Manali for Mountain Stays | Vicoh Hotel & Resorts",
+    metaDescription: "Find hotels in Manali with Vicoh Hotel & Resorts. Stay at Sparklyn View for Himalayan views, check your dates and send us your booking enquiry.",
+    primaryKeyword: "hotels in Manali",
+    secondaryKeywords: ["mountain view hotel in Manali", "Manali hotel booking", "hotel in Manali with balcony", "family hotels in Manali", "Manali hill holiday stay"],
+    hero: { eyebrow: "Vicoh Hotel & Resorts", h1: "Hotels in Manali", subheading: "Cold morning air, deodar forests and snow peaks across the valley. Come to Manali when you want the days to move a little slower.", breadcrumb: ["Home", "Destinations", "Manali"] },
+    intro: {
+      eyebrow: "Discover Manali", heading: "Mountains, Snow and Slow Mornings",
+      paragraphs: [
+        "Manali sits in the Kullu Valley of Himachal Pradesh, with the Beas river running through it and high peaks on either side. Some people come for snow, some for the cafés of Old Manali, and some simply to sit on a balcony with a cup of tea and not look at the clock.",
+        "When choosing between hotels in Manali, think first about how you want to spend your time. If your plan is shopping and evening walks, check how far the hotel is from Mall Road. If you would rather wake up to open views and quieter surroundings, a stay slightly away from the busiest part of town may suit you better. Either way, ask about road access and local transport before you book, because a short distance on the map can take longer on a hill road."
+      ]
     },
-    nearbyAttractions: ["Hadimba Temple", "Old Manali", "Solang Valley"],
-    faqs: [
-      { question: "What can I do in Manali?", answer: "Explore the town, visit local temples and take in the mountain scenery. Outdoor options depend on the season and local conditions." },
-      { question: "When is a good time to visit Manali?", answer: "Spring and early summer bring milder weather. September to November is another popular period for cooler days." },
-      { question: "How do I reach Manali?", answer: "You can travel by road from Chandigarh, or fly to Kullu-Manali Airport near Bhuntar and continue by road." },
+    quickFacts: [
+      { label: "Hotels", value: "count" },
+      { label: "Best time to visit", value: "March to June, and September to November" },
+      { label: "Nearest airport", value: "Kullu-Manali Airport, Bhuntar (about 50 km)" },
+      { label: "Nearest major railway station", value: "Chandigarh (about 280 to 300 km)" },
+      { label: "Good for", value: "couples, families and small groups of friends" }
     ],
-    metaTitle: "Hotels in Manali | Vicoh Hotel & Resorts",
-    metaDescription: "Explore Vicoh stays in Manali. See the destination details and available hotel, then send an enquiry for your dates.",
+    stays: {
+      eyebrow: "Where to Stay",
+      cards: [{
+        hotelSlug: "sparklyn-view-manali",
+        name: "Sparklyn View, Manali",
+        cardText: "Wake up to Himalayan views from your balcony at Sparklyn View, a 17-room mountain retreat for unhurried holidays.",
+        sectionText: [
+        "Sparklyn View is our address in the hills. It is a 17-room property, made for guests who want the mountains to be part of the stay and not just something they see from the car.",
+        "If you are looking for a mountain view hotel in Manali, start your day here on the balcony, before the sightseeing begins. Come back in the evening, put your feet up and watch the light leave the peaks.",
+        "Views and room layouts can differ from one room to another. If you specifically want a hotel in Manali with balcony, mention it in your enquiry so our team can confirm what is available for your dates."
+        ]
+      }]
+    },
+    bookingTips: {
+      heading: "Planning Your Manali Hotel Booking",
+      intro: "A few details shared early can save you trouble later. Before you confirm your Manali hotel booking, keep these ready:",
+      checklist: ["Your check-in and check-out dates, plus a backup date if your plans are flexible", "The number of adults and children, with the children's ages", "Your room preference, such as a balcony or rooms close to each other", "How you are arriving, and your likely arrival time", "Any meal, parking or heating needs, so we can tell you what is possible"],
+      note: "Summer holidays, long weekends, Christmas and New Year are busy weeks in Manali, so it is sensible to enquire well in advance for these dates. Please also ask about the cancellation terms, especially if you are travelling during the monsoon or in peak winter."
+    },
+    howToReach: [
+      { mode: "By Air", text: "The closest airport is Kullu-Manali Airport at Bhuntar, about 50 km away. The onward drive usually takes around two hours. Flights are limited and can be delayed or cancelled due to mountain weather, so keep some buffer in your plan." },
+      { mode: "By Rail", text: "Most travellers take a train to Chandigarh and continue by taxi or bus. The road journey from Chandigarh generally takes 7 to 9 hours, depending on traffic and weather." },
+      { mode: "By Road", text: "Delhi to Manali is roughly 530 to 550 km, and the drive often takes 12 to 14 hours. Overnight buses are a popular choice. If you are driving, try to cover the hill stretch in daylight and check road updates before you leave." }
+    ],
+    thingsToDo: [
+      { title: "Hadimba Temple", text: "A wooden temple built in 1553, standing among tall deodar trees. Go early in the day if you prefer a quieter visit." },
+      { title: "Old Manali", text: "Narrow lanes, small shops and relaxed cafés across the Manalsu stream. It is best explored on foot, with no fixed plan." },
+      { title: "Solang Valley", text: "About 13 to 14 km from town. Depending on the season and the weather, you can try activities such as paragliding, the ropeway or snow sports." },
+      { title: "Mall Road", text: "The town's main walking street, handy for woollens, local snacks and an evening stroll." },
+      { title: "Vashisht", text: "A village known for its old temple and natural hot water springs, a short ride from the town centre." },
+      { title: "Manu Temple", text: "A temple dedicated to the sage Manu, in Old Manali. The walk up takes you through the older part of the village." },
+      { title: "Atal Tunnel and Sissu", text: "Drive through the roughly 9 km tunnel into Lahaul, where the landscape changes sharply. Check road conditions first, particularly in winter." },
+      { title: "Naggar Castle", text: "A heritage building of stone and timber with wide valley views. It works well as a half-day outing." }
+    ],
+    bestTimeIntro: "The right month depends on the holiday you have in mind.",
+    bestTime: [
+        { period: "March to June", text: "Milder days, good for sightseeing and family trips during school holidays. This is also a busy period, so book early." },
+        { period: "July and August", text: "The valley turns green, but heavy rain can cause landslides and road delays. Travel only with flexible plans." },
+        { period: "September to November", text: "Clearer skies and cooler days. A good window for walks, photographs and a calmer break." },
+        { period: "December to February", text: "Cold, with a chance of snow. Pack thermals, waterproof shoes and gloves, and expect some roads or activities to close at short notice." }
+    ],
+    familiesCouples: {
+      heading: "A Manali Holiday for Families and Couples",
+      paragraphs: [
+        "Travelling with children or parents is easier when the days are not packed. Keep one sightseeing area for each day, leave the afternoons loose and give everyone time to get used to the cold. When comparing family hotels in Manali, ask about extra bedding, rooms near each other, stairs and meal timings. These small things matter more than a long list of features.",
+        "Couples often prefer a slower plan: a late breakfast, a walk through Old Manali and an evening back at the room with the view. A Manali hill holiday stay of three or four nights usually gives you time for the town, Solang Valley and one longer drive without rushing."
+      ]
+    },
+    otherDestinationDescriptions: {
+      corbett: "Forest mornings, safari trails and quiet evenings, far from city noise.",
+      dehradun: "A green city at the foot of the hills, with easy day trips close by.",
+      goa: "Beach days, seafood, cafés and lazy afternoons by the coast."
+    },
+    description: [
+      "Manali sits in the Kullu Valley of Himachal Pradesh, with the Beas river running through it and high peaks on either side. Some people come for snow, some for the cafés of Old Manali, and some simply to sit on a balcony with a cup of tea and not look at the clock.",
+      "When choosing between hotels in Manali, think first about how you want to spend your time. If your plan is shopping and evening walks, check how far the hotel is from Mall Road. If you would rather wake up to open views and quieter surroundings, a stay slightly away from the busiest part of town may suit you better. Either way, ask about road access and local transport before you book, because a short distance on the map can take longer on a hill road."
+    ],
+    bestTimeToVisit: "March to June, and September to November",
+    nearestAirport: "Kullu-Manali Airport, Bhuntar (about 50 km)",
+    nearestRailwayStation: "Chandigarh (about 280 to 300 km)",
+    nearbyAttractions: ["Hadimba Temple", "Old Manali", "Solang Valley", "Mall Road", "Vashisht", "Manu Temple", "Atal Tunnel and Sissu", "Naggar Castle"],
+    faqs: [
+      { q: "Will I see snow in Manali if I visit in December?", a: "You might, but nobody can promise it. Snowfall in town changes from year to year, and January usually gives a better chance than early December. If seeing snow matters most, ask about road conditions towards Solang or the Atal Tunnel once you arrive." },
+      { q: "My overnight bus reaches Manali early in the morning. Can I check in right away?", a: "Not always. If last night's guests are still in the room, you may have to wait a bit. So mention your bus timing when you send your Manali hotel booking request, and ask if you can at least drop your bags and freshen up." },
+      { q: "Can I get a room with a balcony and a mountain view?", a: "Mention both in your enquiry. If you want a hotel in Manali with a balcony, ask us to confirm the exact room type for your dates, because views can differ from room to room." },
+      { q: "We are travelling with kids and grandparents. What should we ask before booking?", a: "Ask about stairs, rooms close to each other, extra bedding, hot water, heating and meal timings. These questions are worth asking any of the family hotels in Manali, including ours." },
+      { q: "Can a taxi drop us right at the hotel?", a: "Hill roads and local parking rules can affect this. Before you travel, ask our team for the exact location, the last drop point and the parking options." },
+      { q: "What happens if my flight to Bhuntar gets cancelled?", a: "Flights into Bhuntar depend heavily on the weather. Read the cancellation terms before you pay, and keep a road option through Chandigarh in mind." },
+      { q: "How many nights are enough for Manali?", a: "Three nights cover Old Manali, Hadimba Temple and a day in Solang Valley. Add a fourth if you want to drive through the Atal Tunnel to Sissu without rushing." },
+      { q: "Is it safe to plan a trip during the monsoon?", a: "Travel is possible, but landslides can block roads in July and August. Check official road and weather updates before leaving, and avoid a tight return schedule." },
+      { q: "What should I pack that people usually forget?", a: "Shoes with a good grip, a warm layer even in summer, sunscreen, your regular medicines and a photo ID for every adult." },
+      { q: "How do I check availability at Sparklyn View?", a: "Tap Enquire Now, call +91 93105 40905 or write to book@vicohhotel.com. Share your dates, number of guests and room preference." }
+    ],
+    finalCta: { eyebrow: "Your Next Stay", heading: "Plan Your Stay in Manali", text: "Pick your dates, tell us who is coming and let us know what you would like from your room. We will help you plan your stay at Sparklyn View.", button: "Enquire Now" },
   },
 
   // TODO: review content

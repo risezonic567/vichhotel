@@ -4,7 +4,7 @@ import { getImageSrcSet, getOptimizedImageUrl } from "../utils/cloudinaryImage";
 
 const FALLBACK_IMAGE = "/images/Banner/Vicoh Our hotel banner.webp";
 
-export default function HotelCard({ hotel }) {
+export default function HotelCard({ hotel, shortDescription = hotel.shortDescription, onEnquire }) {
   const hasAccommodation = Boolean(hotel.rooms);
   const experienceCount = hotel.dining?.length || 0;
   const hasExperiences = experienceCount > 0;
@@ -46,9 +46,9 @@ export default function HotelCard({ hotel }) {
           )}
 
           <h3 className="mb-3 font-serif text-2xl text-[#1C1C1C]">{hotel.name}</h3>
-          {hotel.shortDescription && (
+          {shortDescription && (
             <p className="mb-6 line-clamp-2 text-sm leading-relaxed text-[#1C1C1C]/70">
-              {hotel.shortDescription}
+              {shortDescription}
             </p>
           )}
 
@@ -107,12 +107,12 @@ export default function HotelCard({ hotel }) {
             Discover Hotel
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
-          <Link
+          {onEnquire ? <button type="button" onClick={onEnquire} className="border border-[#1C1C1C]/30 px-4 py-2.5 text-xs font-medium uppercase tracking-wider text-[#1C1C1C] transition-colors hover:border-[#1C1C1C] hover:bg-[#1C1C1C]/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B8941F]">Enquire</button> : <Link
             to="/contact"
-            className="border border-[#1C1C1C]/30 px-4 py-2.5 text-xs font-medium uppercase tracking-wider text-[#1C1C1C] transition-colors hover:border-[#1C1C1C] hover:bg-[#1C1C1C]/5"
+            className="border border-[#1C1C1C]/30 px-4 py-2.5 text-xs font-medium uppercase tracking-wider text-[#1C1C1C] transition-colors hover:border-[#1C1C1C] hover:bg-[#1C1C1C]/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B8941F]"
           >
             Enquire
-          </Link>
+          </Link>}
         </div>
       </div>
     </div>

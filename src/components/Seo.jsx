@@ -40,7 +40,6 @@ const PAGE_META = {
 
 const SITE_NAME = 'Vicoh Hotel & Resorts';
 
-// <head> me meta tag dhundhta hai, na mile to banata hai, mile to update karta hai
 function setMeta(attr, key, content) {
   if (!content) return;
   let el = document.head.querySelector(`meta[${attr}="${key}"]`);
@@ -62,7 +61,7 @@ function setCanonical(href) {
   el.setAttribute('href', href);
 }
 
-// Relative image path ko full URL bana deta hai (OG image ke liye full URL zaruri hai)
+
 function toAbsoluteUrl(url) {
   if (!url || typeof url !== 'string') return '';
   if (/^https?:\/\//i.test(url)) return url;
@@ -81,9 +80,8 @@ export default function Seo() {
   const dataPage = blog || hotel || conference || wedding;
   const title = dataPage?.metaTitle || destination?.metaTitle || (destination ? `Hotels in ${destination.name} | Vicoh Hotel & Resorts` : null) || PAGE_META[pathname]?.title || 'Page Not Found | VICOH Hotel & Resorts';
   const description = dataPage?.metaDescription || destination?.metaDescription || (destination ? `Stay at Vicoh hotels in ${destination.name}. See rooms, facilities and rates, and send an enquiry for your dates.` : null) || PAGE_META[pathname]?.description || 'The requested page could not be found on the VICOH Hotel & Resorts website.';
-  const canonical = blog?.canonical || `${siteConfig.domain}${pathname}`;
+  const canonical = blog?.canonical || (slug === 'manali' && pathname === '/destinations/manali' ? `${siteConfig.domain}/destinations/manali` : `${siteConfig.domain}${pathname}`);
 
-  // NOTE: image ka field naam apne data ke hisaab se badal lena (image / heroImage / thumbnail etc.)
   const rawImage =
     dataPage?.image ||
     dataPage?.heroImage ||
@@ -117,7 +115,6 @@ export default function Seo() {
     setMeta('name', 'description', description);
     setCanonical(canonical);
 
-    // Open Graph
     setMeta('property', 'og:title', title);
     setMeta('property', 'og:description', description);
     setMeta('property', 'og:url', canonical);
@@ -125,7 +122,6 @@ export default function Seo() {
     setMeta('property', 'og:image', ogImage);
     setMeta('property', 'og:site_name', SITE_NAME);
 
-    // Twitter
     setMeta('name', 'twitter:card', 'summary_large_image');
     setMeta('name', 'twitter:title', title);
     setMeta('name', 'twitter:description', description);

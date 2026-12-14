@@ -1,4 +1,5 @@
 import { destinationsData } from './destinationsData';
+import { siteConfig } from './siteConfig';
 
 const siteUrl = 'https://vicohhotel.com';
 const logoUrl = `${siteUrl}/images/logo/logo.png`;
@@ -1243,6 +1244,127 @@ const contactPageSchema = {
 
 }
 
+const manaliDestinationSchema = {
+   "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "Vicoh Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": "https://vicohhotel.com/images/logo/logo.webp",
+      "email": "book@vicohhotel.com",
+      "telephone": "+91-93105-40905",
+      "sameAs": [
+        "https://www.instagram.com/vicohhotels",
+        "https://www.facebook.com/vicohhotelsresorts",
+        "https://www.pinterest.com/vicohhotelsresorts",
+        "https://www.youtube.com/@VicohHotelsResorts"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "Vicoh Hotel & Resorts",
+      "publisher": { "@id": "https://vicohhotel.com/#organization" }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vicohhotel.com/destinations/manali#webpage",
+      "url": "https://vicohhotel.com/destinations/manali",
+      "name": "Hotels in Manali for Mountain Stays | Vicoh Hotel & Resorts",
+      "description": "Find hotels in Manali with Vicoh Hotel & Resorts. Stay at Sparklyn View for Himalayan views, check your dates and send us your booking enquiry.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://vicohhotel.com/#website" },
+      "breadcrumb": { "@id": "https://vicohhotel.com/destinations/manali#breadcrumb" },
+      "mainEntity": { "@id": "https://vicohhotel.com/our-hotels/sparklyn-view-manali#hotel" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/destinations/manali#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vicohhotel.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Manali", "item": "https://vicohhotel.com/destinations/manali" }
+      ]
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/sparklyn-view-manali#hotel",
+      "name": "Sparklyn View, Manali",
+      "url": "https://vicohhotel.com/our-hotels/sparklyn-view-manali",
+      "description": "A 17-room mountain retreat in Manali with Himalayan views.",
+      "numberOfRooms": 17,
+      "telephone": "+91-93105-40905",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Manali",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN"
+      },
+      "parentOrganization": { "@id": "https://vicohhotel.com/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vicohhotel.com/destinations/manali#faq",
+      "isPartOf": { "@id": "https://vicohhotel.com/destinations/manali#webpage" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will I see snow in Manali if I visit in December?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You might, but nobody can promise it. Snowfall in town changes from year to year, and January usually gives a better chance than early December. If seeing snow matters most, ask about road conditions towards Solang or the Atal Tunnel once you arrive." }
+        },
+        {
+          "@type": "Question",
+          "name": "My overnight bus reaches Manali early in the morning. Can I check in right away?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not always. If last night's guests are still in the room, you may have to wait a bit. So mention your bus timing when you send your Manali hotel booking request, and ask if you can at least drop your bags and freshen up." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get a room with a balcony and a mountain view?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Mention both in your enquiry. If you want a hotel in Manali with balcony, ask us to confirm the exact room type for your dates, because views can differ from room to room." }
+        },
+        {
+          "@type": "Question",
+          "name": "We are travelling with kids and grandparents. What should we ask before booking?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ask about stairs, rooms close to each other, extra bedding, hot water, heating and meal timings. These questions are worth asking any of the family hotels in Manali, including ours." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a taxi drop us right at the hotel?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Hill roads and local parking rules can affect this. Before you travel, ask our team for the exact location, the last drop point and the parking options." }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if my flight to Bhuntar gets cancelled?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Flights into Bhuntar depend heavily on the weather. Read the cancellation terms before you pay, and keep a road option through Chandigarh in mind." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many nights are enough for Manali?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Three nights cover Old Manali, Hadimba Temple and a day in Solang Valley. Add a fourth if you want to drive through the Atal Tunnel to Sissu without rushing." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to plan a trip during the monsoon?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Travel is possible, but landslides can block roads in July and August. Check official road and weather updates before leaving, and avoid a tight return schedule." }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I pack that people usually forget?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Shoes with a good grip, a warm layer even in summer, sunscreen, your regular medicines and a photo ID for every adult." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check availability at Sparklyn View?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Tap Enquire Now, call +91 93105 40905 or write to book@vicohhotel.com. Share your dates, number of guests and room preference." }
+        }
+      ]
+    }
+  ]
+
+}
+
 
 
 export const pageSchemas = {
@@ -1254,9 +1376,34 @@ export const pageSchemas = {
   '/offers': offerPageSchema,
   '/blog':blogPageSchema,
   '/contact': contactPageSchema,
+  '/destinations/manali': manaliDestinationSchema,
 };
 
 export function getPageSchema(pathname) {
+  if (pathname === '/destinations/manali') {
+    const pageUrl = `${siteConfig.domain}/destinations/manali`;
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteConfig.domain}/` },
+            { '@type': 'ListItem', position: 2, name: 'Destinations', item: `${siteConfig.domain}/destinations` },
+            { '@type': 'ListItem', position: 3, name: 'Manali', item: pageUrl },
+          ],
+        },
+        {
+          '@type': 'FAQPage',
+          mainEntity: destinationsData.manali.faqs.map(({ q, a }) => ({
+            '@type': 'Question',
+            name: q,
+            acceptedAnswer: { '@type': 'Answer', text: a },
+          })),
+        },
+      ],
+    };
+  }
   if (pathname === '/destinations/goa') {
     return {
       '@context': 'https://schema.org',

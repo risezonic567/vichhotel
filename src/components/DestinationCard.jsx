@@ -4,7 +4,7 @@ import { getCloudinaryImageUrl } from "../utils/cloudinaryImage";
 
 const FALLBACK_IMAGE = "/images/Banner/Vicoh Our hotel banner.webp";
 
-export default function DestinationCard({ destination }) {
+export default function DestinationCard({ destination, countInBrackets = false }) {
   const image =
     destination.heroImage ||
     destination.hotels?.find((hotel) => hotel.heroImage)?.heroImage ||
@@ -30,7 +30,7 @@ export default function DestinationCard({ destination }) {
         <div className="mb-3 flex items-center justify-between gap-3">
           <h3 className="font-serif text-2xl text-[#1C1C1C]">{destination.name}</h3>
           <span className="shrink-0 text-xs uppercase tracking-wider text-[#D4AF37]">
-            {destination.hotelCount} {destination.hotelCount === 1 ? "Hotel" : "Hotels"}
+            {countInBrackets ? `(${destination.hotelCount} ${destination.hotelCount === 1 ? "hotel" : "hotels"})` : `${destination.hotelCount} ${destination.hotelCount === 1 ? "Hotel" : "Hotels"}`}
           </span>
         </div>
         <p className="mb-6 flex-1 text-sm leading-relaxed text-[#1C1C1C]/70">
