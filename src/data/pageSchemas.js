@@ -1274,7 +1274,7 @@ const manaliDestinationSchema = {
       "@id": "https://vicohhotel.com/destinations/manali#webpage",
       "url": "https://vicohhotel.com/destinations/manali",
       "name": "Hotels in Manali for Mountain Stays | Vicoh Hotel & Resorts",
-      "description": "Find hotels in Manali with Vicoh Hotel & Resorts. Stay at Sparklyn View for Himalayan views, check your dates and send us your booking enquiry.",
+      "description": "Find hotels in Manali with Vicoh Hotel & Resorts. Stay at Sparklyn View for Himalayan views, check your dates and send u your booking enquiry.",
       "inLanguage": "en-IN",
       "isPartOf": { "@id": "https://vicohhotel.com/#website" },
       "breadcrumb": { "@id": "https://vicohhotel.com/destinations/manali#breadcrumb" },
