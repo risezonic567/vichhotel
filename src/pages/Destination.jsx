@@ -144,14 +144,12 @@ export default function Destination() {
         <div className="mx-auto max-w-7xl">
           <SectionTitle subtitle={destinationCopy?.stays?.eyebrow || (isGoa ? "Where to Stay" : "Where To Stay")} title={isGoa ? "VICOH Stays in Goa" : `Vicoh Stays in ${name}`} />
           {isGoa && <p className="mx-auto mb-8 max-w-3xl text-center text-sm leading-7 text-[#666]">Every VICOH stay in Goa is a private villa. No shared pools, no corridors, no neighbours on the other side of the wall.</p>}
-          <div className={hotels.length === 1 ? "flex justify-center" : "grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3"}>
+          <div className="mx-auto grid w-full max-w-[1030px] grid-cols-1 justify-center gap-6 md:grid-cols-2">
             {hotels.map((hotel, index) => {
               const stayCopy = destinationCopy?.stays?.cards?.find((card) => card.hotelSlug === hotel.slug);
-              return <Reveal key={hotel.slug} variant="arch" delay={index * 0.1} className={hotels.length === 1 ? "w-full max-w-md" : "h-full"}>
-                <div className="space-y-5">
-                  <HotelCard hotel={hotel} shortDescription={stayCopy?.cardText} tag={stayCopy?.tag} location={stayCopy?.location} onEnquire={destinationCopy?.stays?.cards ? () => setEnquiryOpen(true) : undefined} />
-                  {stayCopy?.sectionText?.map((paragraph) => <p key={paragraph} className="text-sm leading-7 text-[#1C1C1C]/70">{paragraph}</p>)}
-                </div>
+              const isCenteredLastCard = hotels.length === 1 || (hotels.length % 2 === 1 && index === hotels.length - 1);
+              return <Reveal key={hotel.slug} variant="arch" delay={index * 0.1} className={`flex h-full w-full max-w-[500px] ${isCenteredLastCard ? "md:col-span-2 md:justify-self-center" : ""}`}>
+                <HotelCard hotel={hotel} shortDescription={stayCopy?.cardText} descriptions={stayCopy?.sectionText} tag={stayCopy?.tag} location={stayCopy?.location} onEnquire={destinationCopy?.stays?.cards ? () => setEnquiryOpen(true) : undefined} />
               </Reveal>;
             })}
           </div>
