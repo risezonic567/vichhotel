@@ -31,9 +31,7 @@ export const destinationsData = {
         name: "Sparklyn View, Manali",
         cardText: "Wake up to Himalayan views from your balcony at Sparklyn View, a 17-room mountain retreat for unhurried holidays.",
         sectionText: [
-        "Sparklyn View is our address in the hills. It is a 17-room property, made for guests who want the mountains to be part of the stay and not just something they see from the car.",
-        "If you are looking for a mountain view hotel in Manali, start your day here on the balcony, before the sightseeing begins. Come back in the evening, put your feet up and watch the light leave the peaks.",
-        "Views and room layouts can differ from one room to another. If you specifically want a hotel in Manali with balcony, mention it in your enquiry so our team can confirm what is available for your dates."
+        
         ]
       }]
     },
