@@ -9,6 +9,7 @@ import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 
 import Seo from './components/Seo';
+import RouteTracker from './components/RouteTracker';
 
 import FloatingContact from './components/FloatingContact';
 
@@ -35,6 +36,7 @@ const NotFound = lazy(() => import('./pages/NotFound'));
 export default function App() {
   return (
     <Router>
+      <RouteTracker />
       <MotionConfig reducedMotion="user">
       <LazyMotion features={domAnimation}>
       <Seo  />
