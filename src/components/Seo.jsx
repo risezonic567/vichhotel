@@ -36,6 +36,7 @@ const PAGE_META = {
   '/terms-conditions': { title: 'Terms of Service | VICOH Hotel & Resorts', description: 'Read the terms and conditions for using the VICOH Hotel & Resorts website and services.' },
 
   '/privacy-policy': { title: 'Privacy Policy | VICOH Hotel & Resorts', description: 'Read how VICOH Hotel & Resorts handles personal information when you use our website or contact our team.' },
+
 };
 
 const SITE_NAME = 'Vicoh Hotel & Resorts';

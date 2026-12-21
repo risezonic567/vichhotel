@@ -1057,7 +1057,7 @@ const offerPageSchema = {
 }
 
 const blogPageSchema = {
-    "@context": "https://schema.org",
+  "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
@@ -1148,7 +1148,7 @@ const blogPageSchema = {
 }
 
 const contactPageSchema = {
-    "@context": "https://schema.org",
+  "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
@@ -1239,7 +1239,7 @@ const contactPageSchema = {
 }
 
 const manaliDestinationSchema = {
-   "@context": "https://schema.org",
+  "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
@@ -1360,7 +1360,7 @@ const manaliDestinationSchema = {
 }
 
 export const corbettDestinationSchema = {
-   "@context": "https://schema.org",
+  "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
@@ -1563,6 +1563,385 @@ export const corbettDestinationSchema = {
 
 }
 
+export const jaipurDestinationSchema = {
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vicohhotel.com/destinations/jaipur#webpage",
+      "url": "https://vicohhotel.com/destinations/jaipur",
+      "name": "Hotels in Jaipur | Heritage Stays by Vicoh Hotel & Resorts",
+      "description": "Compare two Vicoh Hotel & Resorts stays in Jaipur, Crestmont Ashapurna and Crestmont Royals, from ₹5,500 a night. Plan your Pink City trip.",
+      "inLanguage": "en-IN",
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@id": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur#hotel"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@id": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur#hotel"
+            }
+          }
+        ]
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/destinations/jaipur#breadcrumb"
+      }
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur#hotel",
+      "name": "Crestmont Ashapurna, Jaipur",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur",
+      "description": "A City Heritage Stay with 30 rooms, a comfortable base for the forts, palaces and bazaars of the Pink City.",
+      "numberOfRooms": 30,
+      "priceRange": "From ₹5,500 per night",
+      "telephone": "+91-93105-40905",
+      "email": "book@vicohhotel.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      },
+      "brand": {
+        "@type": "Brand",
+        "name": "Vicoh Hotel & Resorts"
+      }
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur#hotel",
+      "name": "Crestmont Royals, Jaipur",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur",
+      "description": "A City Heritage Stay with 25 rooms and four experiences, offering a quiet evening after days at the forts and old markets.",
+      "numberOfRooms": 25,
+      "priceRange": "From ₹6,500 per night",
+      "telephone": "+91-93105-40905",
+      "email": "book@vicohhotel.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      },
+      "brand": {
+        "@type": "Brand",
+        "name": "Vicoh Hotel & Resorts"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Destinations",
+          "item": "https://vicohhotel.com/destinations"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Jaipur",
+          "item": "https://vicohhotel.com/destinations/jaipur"
+        }
+      ],
+      "@id": "https://vicohhotel.com/destinations/jaipur#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What can I see in Jaipur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hawa Mahal, Amber Fort and City Palace are the classic first stops. Add Jantar Mantar, an evening in the old bazaars and a few local meals, and you have a full trip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is a good time to visit Jaipur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "October to March is generally the most comfortable, with cooler days for sightseeing. Summers can be very hot, so if you visit then, keep your outings to the early morning and evening."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many Vicoh hotels are there in Jaipur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There are two: Crestmont Ashapurna with 30 rooms and Crestmont Royals with 25 rooms. Both are City Heritage Stays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I plan my Jaipur hotel booking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compare the two hotels, read through the room details and send us your preferred dates and number of guests. The team will check availability and help you complete the booking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which is the better choice for a hotel stay in the Pink City?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both give you a comfortable base for the forts, palaces and bazaars. Crestmont Ashapurna starts at ₹5,500 per night and has more rooms, while Crestmont Royals starts at ₹6,500 per night and offers four experiences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there family hotels in Jaipur with Vicoh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Families are welcome at both properties. Tell us how many adults and children are travelling when you enquire, and we will help you find rooms that suit your group."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get around Jaipur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Taxis, app-based cabs, auto rickshaws and local vehicles are all easy to find. If you plan to cover several sights in a day, arrange your route in advance to save time."
+          }
+        }
+      ],
+      "@id": "https://vicohhotel.com/destinations/jaipur#faq"
+    }
+  ]
+
+}
+
+export const udaipurDestinationSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vicohhotel.com/destinations/udaipur#webpage",
+      "url": "https://vicohhotel.com/destinations/udaipur",
+      "name": "Hotel in Udaipur for Lake City Trips | Vicoh Hotel & Resorts",
+      "description": "Stay in Udaipur with Vicoh Hotel & Resorts. Check rooms and available dates and plan your visit to the lakes and palaces of this much-loved Rajasthan city.",
+      "inLanguage": "en-IN",
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur#hotel"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/destinations/udaipur#breadcrumb"
+      }
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur#hotel",
+      "name": "Crestmont Admire, Udaipur",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur",
+      "description": "Crestmont Admire is a Lake City Stay in Udaipur with 28 rooms and 3 experiences to choose from.",
+      "numberOfRooms": 28,
+      "priceRange": "From ₹7,500 per night",
+      "telephone": "+91-93105-40905",
+      "email": "book@vicohhotel.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Udaipur",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      },
+      "brand": {
+        "@type": "Brand",
+        "name": "Vicoh Hotel & Resorts"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/destinations/udaipur#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Destinations",
+          "item": "https://vicohhotel.com/destinations"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Udaipur",
+          "item": "https://vicohhotel.com/destinations/udaipur"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vicohhotel.com/destinations/udaipur#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Udaipur known for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most people know Udaipur as the City of Lakes. Lake Pichola, the City Palace and Jag Mandir are what bring visitors here, and the old bazaars and Mewari food keep them wandering for a few more days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is the best time to visit Udaipur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Go between October and March if you can. Days are mild and the evenings by the lake are lovely. May and June get properly hot, while the monsoon is wet but turns the hills green."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I reach Udaipur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Easiest is to fly into Maharana Pratap Airport. If you prefer trains, Udaipur City Railway Station is well connected, and from Jaipur or Ahmedabad you can also drive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I make an Udaipur hotel booking with Vicoh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hit Enquire Now and tell us your dates and how many of you are travelling. We will check the rooms at Crestmont Admire and confirm back. You can also write to book@vicohhotel.com or call +91 93105 40905."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Udaipur good for a family trip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The main sights are close to each other, boat rides are easy for all ages, and there is plenty of open space to walk around. When you enquire, mention the number of adults and children so we can suggest suitable rooms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many days are enough in Udaipur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two nights cover the City Palace, Lake Pichola and the markets. Three nights let you add Saheliyon ki Bari, Fateh Sagar and a slower pace. Add one more day if you want to visit Kumbhalgarh or Ranakpur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I look for when choosing a hotel in Udaipur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check how far the hotel is from the lakes and the old city, what room options are available for your group, and what recent guests say. Crestmont Admire has a 4.7 rating from 240 reviews."
+          }
+        }
+      ]
+    }
+  ]
+
+}
+
+export const delhiDestinationSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vicohhotel.com/destinations/delhi#webpage",
+      "url": "https://vicohhotel.com/destinations/delhi",
+      "name": "Hotel in Delhi for Business and Leisure | Vicoh Hotel & Resorts",
+      "description": "Book a Delhi stay with Vicoh Hotel & Resorts for work trips, family visits or sightseeing. Check room options and available dates before your city visit.",
+      "inLanguage": "en-IN",
+      "mainEntity": { "@id": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi#hotel" },
+      "breadcrumb": { "@id": "https://vicohhotel.com/destinations/delhi#breadcrumb" }
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi#hotel",
+      "name": "Crestmont Nirvana, Delhi",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi",
+      "description": "Crestmont Nirvana is a City Stay in Delhi with 40 rooms and 3 experiences, suited to work trips and family stays.",
+      "numberOfRooms": 40,
+      "priceRange": "From ₹6,000 per night",
+      "telephone": "+91-93105-40905",
+      "email": "book@vicohhotel.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
+      },
+      "brand": { "@type": "Brand", "name": "Vicoh Hotel & Resorts" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/destinations/delhi#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vicohhotel.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Destinations", "item": "https://vicohhotel.com/destinations" },
+        { "@type": "ListItem", "position": 3, "name": "Delhi", "item": "https://vicohhotel.com/destinations/delhi" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vicohhotel.com/destinations/delhi#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What can I do in Delhi?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Delhi has monuments like the Red Fort, Humayun’s Tomb, India Gate and Qutub Minar, along with busy markets, old food lanes and good restaurants. A few days is enough to cover the main sights." }
+        },
+        {
+          "@type": "Question",
+          "name": "When is the best time to visit Delhi?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Go between October and March if you can. Days are mild and the weather is good for sightseeing. Summers get very hot and July to September is the monsoon." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I reach Delhi?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Fly into Indira Gandhi International Airport, take a train to New Delhi, Old Delhi or Hazrat Nizamuddin, or drive in from nearby cities in northern India." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I make a Delhi hotel booking with Vicoh?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Hit Enquire Now and tell us your dates and how many people are travelling. We will check rooms at Crestmont Nirvana and get back to you. You can also write to book@vicohhotel.com or call +91 93105 40905." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Crestmont Nirvana good for both business and family guests?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It does both well. Crestmont Nirvana is a city hotel, so it suits a work trip as easily as a family holiday. Tell us your requirements when you enquire and we will suggest suitable rooms." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Vicoh hotel is best for a work trip in Delhi?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Crestmont Nirvana is our hotel in Delhi, with 40 rooms and a 4.5 rating from 300 reviews. Send us your meeting locations and dates, and we will work out the rest with you." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many days are enough in Delhi?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Two days cover the main monuments and one market. Three or four days let you add South Delhi, gardens and slower meals without rushing." }
+        }
+      ]
+    }
+  ]
+
+}
+
 export const pageSchemas = {
   '/': homePageSchema,
   '/about-us': aboutPageSchema,
@@ -1570,10 +1949,14 @@ export const pageSchemas = {
   '/conferences': conferencesPageSchema,
   '/weddings': weddingsPageSchema,
   '/offers': offerPageSchema,
-  '/blog':blogPageSchema,
+  '/blog': blogPageSchema,
   '/contact': contactPageSchema,
   '/destinations/manali': manaliDestinationSchema,
   '/destinations/corbett': corbettDestinationSchema,
+  '/destinations/jaipur': jaipurDestinationSchema,
+  '/destinations/udaipur': udaipurDestinationSchema,
+  '/destinations/delhi': delhiDestinationSchema,
+
 };
 
 

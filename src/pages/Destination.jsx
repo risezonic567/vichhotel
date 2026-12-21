@@ -34,6 +34,8 @@ export default function Destination() {
   const destinationCopy = destinationsData[slug];
   const isGoa = slug === "goa";
   const isManali = slug === "manali";
+  const isJaipur = slug === "jaipur";
+  const isUdaipur = slug === "udaipur";
   const [enquiryOpen, setEnquiryOpen] = useState(false);
   const name = destinationCopy?.name || current?.name || slug
     ?.split("-")
@@ -44,7 +46,9 @@ export default function Destination() {
     destinationCopy?.heroImage || hotels.find((hotel) => hotel.heroImage)?.heroImage || FALLBACK_IMAGE,
     2000,
   );
-  const otherDestinations = isManali
+  const otherDestinations = isJaipur || isUdaipur
+    ? ["corbett", "dehradun", "goa"].map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
+    : isManali
     ? ["corbett", "dehradun", "goa"].map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
     : slug === "corbett"
     ? ["dehradun", "goa", "jaipur"].map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
@@ -142,19 +146,22 @@ export default function Destination() {
       <SectionDivider variant="arch" />
       <Reveal as="section" variant="arch" className="px-6 pb-20 md:px-12">
         <div className="mx-auto max-w-7xl">
-          <SectionTitle subtitle={destinationCopy?.stays?.eyebrow || (isGoa ? "Where to Stay" : "Where To Stay")} title={isGoa ? "VICOH Stays in Goa" : `Vicoh Stays in ${name}`} />
+          <SectionTitle subtitle={destinationCopy?.stays?.eyebrow || (isGoa ? "Where to Stay" : "Where To Stay")} title={destinationCopy?.stays?.heading || (isGoa ? "VICOH Stays in Goa" : `Vicoh Stays in ${name}`)} />
+          {destinationCopy?.stays?.intro && <p className="mx-auto mb-8 max-w-3xl text-center text-sm leading-7 text-[#666]">{destinationCopy.stays.intro}</p>}
           {isGoa && <p className="mx-auto mb-8 max-w-3xl text-center text-sm leading-7 text-[#666]">Every VICOH stay in Goa is a private villa. No shared pools, no corridors, no neighbours on the other side of the wall.</p>}
           <div className="mx-auto grid w-full max-w-[1030px] grid-cols-1 justify-center gap-6 md:grid-cols-2">
             {hotels.map((hotel, index) => {
               const stayCopy = destinationCopy?.stays?.cards?.find((card) => card.hotelSlug === hotel.slug);
               const isCenteredLastCard = hotels.length === 1 || (hotels.length % 2 === 1 && index === hotels.length - 1);
               return <Reveal key={hotel.slug} variant="arch" delay={index * 0.1} className={`flex h-full w-full max-w-[500px] ${isCenteredLastCard ? "md:col-span-2 md:justify-self-center" : ""}`}>
-                <HotelCard hotel={hotel} shortDescription={stayCopy?.cardText} descriptions={stayCopy?.sectionText} tag={stayCopy?.tag} location={stayCopy?.location} onEnquire={destinationCopy?.stays?.cards ? () => setEnquiryOpen(true) : undefined} />
+                <HotelCard hotel={(isJaipur || isUdaipur) ? { ...hotel, currency: "₹" } : hotel} shortDescription={stayCopy?.cardText || stayCopy?.shortDescription} descriptions={stayCopy?.sectionText} detailDescription={(isJaipur || isUdaipur) ? stayCopy?.sectionText?.[0] : undefined} fullDescription={isUdaipur} tag={stayCopy?.tag} location={stayCopy?.location} accommodationLabel={isUdaipur ? "Rooms" : undefined} roomText={isUdaipur ? "28 keys / rooms" : undefined} priceLabel={isJaipur ? "From just" : "Starting from"} onEnquire={destinationCopy?.stays?.cards ? () => setEnquiryOpen(true) : undefined} />
               </Reveal>;
             })}
           </div>
         </div>
       </Reveal>
+
+      {destinationCopy?.reasonsToStay && <><SectionDivider variant="doors" /><Reveal as="section" variant="doors" className="bg-white px-6 py-20 md:px-12"><div className="mx-auto max-w-6xl"><SectionTitle title={destinationCopy.reasonsToStay.heading} /><div className="grid gap-5 md:grid-cols-3">{destinationCopy.reasonsToStay.items.map(({ title, text }) => <article key={title} className="border border-[#E5DCC3] p-6"><h3 className="mb-3 font-serif text-xl">{title}</h3><p className="text-sm leading-relaxed text-[#1C1C1C]/70">{text}</p></article>)}</div></div></Reveal></>}
 
       {destinationCopy?.bookingTips && <><SectionDivider variant="doors" /><Reveal as="section" variant="doors" className="px-6 py-20 md:px-12"><div className="mx-auto max-w-5xl">
         <SectionTitle title={destinationCopy.bookingTips.heading} />
@@ -165,14 +172,16 @@ export default function Destination() {
 
       {destinationCopy?.safariZones && <><SectionDivider variant="arch" /><Reveal as="section" variant="arch" className="px-6 py-20 md:px-12"><div className="mx-auto max-w-5xl"><SectionTitle title={destinationCopy.safariZones.heading} /><p className="mb-8 text-center text-base leading-7 text-[#1C1C1C]/70">{destinationCopy.safariZones.intro}</p><ul className="grid gap-4 sm:grid-cols-3">{destinationCopy.safariZones.list.map((item) => <li key={item} className="flex items-start gap-3 border border-[#E5DCC3] bg-white p-5 text-sm leading-relaxed"><Check aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#D4AF37]" />{item}</li>)}</ul><p className="mt-7 border-l-2 border-[#D4AF37] bg-white p-5 text-sm leading-7 text-[#1C1C1C]/70">{destinationCopy.safariZones.note}</p></div></Reveal></>}
 
-      {Array.isArray(destinationCopy?.howToReach) && <><SectionDivider variant="doors" /><Reveal as="section" variant="doors" className="bg-white px-6 py-20 md:px-12"><div className="mx-auto max-w-6xl"><SectionTitle title={`How to Reach ${name}`} /><div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{destinationCopy.howToReach.map(({ mode, text }) => <article key={mode} className="border border-[#E5DCC3] bg-white p-6">{{ "By Air": <Plane aria-hidden="true" className="mb-4 h-5 w-5 text-[#D4AF37]" />, "By Rail": <Train aria-hidden="true" className="mb-4 h-5 w-5 text-[#D4AF37]" />, "By Road": <Car aria-hidden="true" className="mb-4 h-5 w-5 text-[#D4AF37]" /> }[mode]}<h3 className="mb-3 font-serif text-xl">{mode}</h3><p className="text-sm leading-relaxed text-[#1C1C1C]/70">{text}</p></article>)}</div></div></Reveal></>}
+      {isUdaipur && destinationCopy?.familiesCouples && <><SectionDivider variant="arch" /><Reveal as="section" variant="arch" className="px-6 py-20 md:px-12"><div className="mx-auto max-w-4xl"><SectionTitle title={destinationCopy.familiesCouples.heading} /><div className="space-y-5 text-base leading-8 text-[#1C1C1C]/70">{destinationCopy.familiesCouples.items.map(({ title, text }) => <article key={title}><h3 className="mb-1 font-serif text-xl text-[#1C1C1C]">{title}</h3><p>{text}</p></article>)}</div></div></Reveal></>}
+
+      {Array.isArray(destinationCopy?.howToReach) && <><SectionDivider variant="doors" /><Reveal as="section" variant="doors" className="bg-white px-6 py-20 md:px-12"><div className="mx-auto max-w-6xl"><SectionTitle title={destinationCopy.howToReachHeading || `How to Reach ${name}`} /><div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{destinationCopy.howToReach.map(({ mode, text }) => <article key={mode} className="border border-[#E5DCC3] bg-white p-6">{{ "By Air": <Plane aria-hidden="true" className="mb-4 h-5 w-5 text-[#D4AF37]" />, "By Rail": <Train aria-hidden="true" className="mb-4 h-5 w-5 text-[#D4AF37]" />, "By Road": <Car aria-hidden="true" className="mb-4 h-5 w-5 text-[#D4AF37]" /> }[mode]}<h3 className="mb-3 font-serif text-xl">{mode}</h3><p className="text-sm leading-relaxed text-[#1C1C1C]/70">{text}</p></article>)}</div></div></Reveal></>}
 
       {!Array.isArray(destinationCopy?.howToReach) && hasDestinationContent && destinationCopy.howToReach && (
         Object.values(destinationCopy.howToReach).some(Boolean) && <>
           <SectionDivider variant="doors" />
           <Reveal as="section" variant="doors" className="bg-white px-6 py-20 md:px-12">
             <div className="mx-auto max-w-6xl">
-              <SectionTitle title={isGoa ? "How to Reach Goa" : `How To Reach ${name}`} />
+              <SectionTitle title={isGoa ? "How to Reach Goa" : isJaipur ? "How To Reach Jaipur" : `How To Reach ${name}`} />
               <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {[
                   ["By Air", destinationCopy.howToReach.byAir],
@@ -191,7 +200,7 @@ export default function Destination() {
         </>
       )}
 
-      {destinationCopy?.thingsToDo?.length > 0 && <><SectionDivider variant="arch" /><Reveal as="section" variant="arch" className="px-6 py-20 md:px-12"><div className="mx-auto max-w-6xl"><SectionTitle title={`Things To Do Near ${name}`} /><div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{destinationCopy.thingsToDo.map(({ title, text }) => <article key={title} className="border border-[#E5DCC3] bg-white p-6"><span aria-hidden="true" className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-[#D4AF37]/10 text-[#8A6B16]"><Check className="h-4 w-4" /></span><h3 className="mb-3 font-serif text-xl">{title}</h3><p className="text-sm leading-relaxed text-[#1C1C1C]/70">{text}</p></article>)}</div></div></Reveal></>}
+      {destinationCopy?.thingsToDo?.length > 0 && <><SectionDivider variant="arch" /><Reveal as="section" variant="arch" className="px-6 py-20 md:px-12"><div className="mx-auto max-w-6xl"><SectionTitle title={destinationCopy.thingsToDoHeading || `Things To Do Near ${name}`} /><div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{destinationCopy.thingsToDo.map(({ title, text }) => <article key={title} className="border border-[#E5DCC3] bg-white p-6"><span aria-hidden="true" className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-[#D4AF37]/10 text-[#8A6B16]"><Check className="h-4 w-4" /></span><h3 className="mb-3 font-serif text-xl">{title}</h3><p className="text-sm leading-relaxed text-[#1C1C1C]/70">{text}</p></article>)}</div></div></Reveal></>}
 
       {!destinationCopy?.thingsToDo?.length && hasDestinationContent && destinationCopy.nearbyAttractions?.length > 0 && (
         <>
@@ -212,7 +221,7 @@ export default function Destination() {
         </>
       )}
 
-      {Array.isArray(destinationCopy?.bestTime) && <><SectionDivider variant="doors" /><Reveal as="section" variant="doors" className="bg-white px-6 py-16 md:px-12"><div className="mx-auto max-w-6xl"><SectionTitle title={`Best Time To Visit ${name}`} />{destinationCopy.bestTimeIntro && <p className="mb-8 text-center text-base leading-relaxed text-[#1C1C1C]/70">{destinationCopy.bestTimeIntro}</p>}<div className="grid gap-5 sm:grid-cols-2">{destinationCopy.bestTime.map(({ period, text }) => <article key={period} className="border border-[#E5DCC3] bg-[#FAF9F6] p-6"><h3 className="mb-3 font-serif text-xl">{period}</h3><p className="text-sm leading-relaxed text-[#1C1C1C]/70">{text}</p></article>)}</div></div></Reveal></>}
+      {Array.isArray(destinationCopy?.bestTime) && <><SectionDivider variant="doors" /><Reveal as="section" variant="doors" className="bg-white px-6 py-16 md:px-12"><div className="mx-auto max-w-6xl"><SectionTitle title={destinationCopy.bestTimeHeading || `Best Time To Visit${isJaipur ? "" : ` ${name}`}`} />{destinationCopy.bestTimeIntro && <p className="mb-8 text-center text-base leading-relaxed text-[#1C1C1C]/70">{destinationCopy.bestTimeIntro}</p>}<div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{destinationCopy.bestTime.map(({ period, text }) => <article key={period} className="border border-[#E5DCC3] bg-[#FAF9F6] p-6"><h3 className="mb-3 font-serif text-xl">{period}</h3><p className="text-sm leading-relaxed text-[#1C1C1C]/70">{text}</p></article>)}</div>{destinationCopy.bestTimeOutro && <p className="mx-auto mt-8 max-w-4xl text-center text-base leading-relaxed text-[#1C1C1C]/70">{destinationCopy.bestTimeOutro}</p>}{isJaipur && <p className="mx-auto max-w-4xl text-center text-base leading-relaxed text-[#1C1C1C]/70">{destinationCopy.bestTime[0].text}</p>}</div></Reveal></>}
 
       {!Array.isArray(destinationCopy?.bestTime) && hasDestinationContent && destinationCopy.bestTimeToVisit && (
         <>
@@ -226,10 +235,20 @@ export default function Destination() {
         </>
       )}
 
-      {destinationCopy?.familiesCouples && <><SectionDivider variant="arch" /><Reveal as="section" variant="arch" className="px-6 py-20 md:px-12"><div className="mx-auto max-w-4xl"><SectionTitle title={destinationCopy.familiesCouples.heading} /><div className="space-y-5 text-base leading-8 text-[#1C1C1C]/70">{destinationCopy.familiesCouples.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div></div></Reveal></>}
-
       {destinationCopy?.faqs?.length > 0 && (
-        <FAQSection key={slug} eyebrow="Need Help?" title={isGoa ? "Goa Hotel FAQs" : `${name} Hotel FAQs`} data={destinationCopy.faqs.map((faq) => ({ question: faq.q || faq.question, answer: faq.a || faq.answer }))} defaultOpenFirst={isGoa} />
+        <FAQSection key={slug} eyebrow="Need Help?" title={isGoa ? "Goa Hotel FAQs" : `${name} Hotel FAQs`} data={destinationCopy.faqs.map((faq) => {
+          const question = faq.q || faq.question;
+          const answer = faq.a || faq.answer;
+          if (!isUdaipur || question !== "How do I make an Udaipur hotel booking with Vicoh?") return { question, answer };
+          return {
+            question,
+            answer: answer.split(/(book@vicohhotel\.com|\+91 93105 40905)/g).map((part, index) => part === "book@vicohhotel.com"
+              ? <a key={index} href="mailto:book@vicohhotel.com" className="underline underline-offset-4">{part}</a>
+              : part === "+91 93105 40905"
+                ? <a key={index} href="tel:+919310540905" className="underline underline-offset-4">{part}</a>
+                : part)
+          };
+        })} defaultOpenFirst={isGoa} />
       )}
 
       {hasDestinationContent && otherDestinations.length > 0 && (
@@ -242,7 +261,7 @@ export default function Destination() {
               <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
                 {otherDestinations.map((item, index) => (
                   <Reveal key={item.slug} variant="arch" delay={index * 0.08}>
-                    <DestinationCard countInBrackets={isManali || slug === "corbett"} destination={destinationCopy?.otherDestinationDescriptions?.[item.slug] ? { ...item, shortDescription: destinationCopy.otherDestinationDescriptions[item.slug] } : isGoa ? { ...item, shortDescription: goaOtherDestinationCopy[item.slug] } : item} />
+                    <DestinationCard countInBrackets={isManali || slug === "corbett" || isJaipur} titleCaseCount={isJaipur} destination={destinationCopy?.otherDestinationDescriptions?.[item.slug] ? { ...item, shortDescription: destinationCopy.otherDestinationDescriptions[item.slug] } : isGoa ? { ...item, shortDescription: goaOtherDestinationCopy[item.slug] } : item} />
                   </Reveal>
                 ))}
               </div>

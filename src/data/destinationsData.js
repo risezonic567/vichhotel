@@ -1,5 +1,4 @@
 export const destinationsData = {
-  // TODO: review content
   manali: {
     name: "Manali",
     slug: "manali",
@@ -31,7 +30,7 @@ export const destinationsData = {
         name: "Sparklyn View, Manali",
         cardText: "Wake up to Himalayan views from your balcony at Sparklyn View, a 17-room mountain retreat for unhurried holidays.",
         sectionText: [
-        
+
         ]
       }]
     },
@@ -58,10 +57,10 @@ export const destinationsData = {
     ],
     bestTimeIntro: "The right month depends on the holiday you have in mind.",
     bestTime: [
-        { period: "March to June", text: "Milder days, good for sightseeing and family trips during school holidays. This is also a busy period, so book early." },
-        { period: "July and August", text: "The valley turns green, but heavy rain can cause landslides and road delays. Travel only with flexible plans." },
-        { period: "September to November", text: "Clearer skies and cooler days. A good window for walks, photographs and a calmer break." },
-        { period: "December to February", text: "Cold, with a chance of snow. Pack thermals, waterproof shoes and gloves, and expect some roads or activities to close at short notice." }
+      { period: "March to June", text: "Milder days, good for sightseeing and family trips during school holidays. This is also a busy period, so book early." },
+      { period: "July and August", text: "The valley turns green, but heavy rain can cause landslides and road delays. Travel only with flexible plans." },
+      { period: "September to November", text: "Clearer skies and cooler days. A good window for walks, photographs and a calmer break." },
+      { period: "December to February", text: "Cold, with a chance of snow. Pack thermals, waterproof shoes and gloves, and expect some roads or activities to close at short notice." }
     ],
     familiesCouples: {
       heading: "A Manali Holiday for Families and Couples",
@@ -98,7 +97,6 @@ export const destinationsData = {
     finalCta: { eyebrow: "Your Next Stay", heading: "Plan Your Stay in Manali", text: "Pick your dates, tell us who is coming and let us know what you would like from your room. We will help you plan your stay at Sparklyn View.", button: "Enquire Now" },
   },
 
-  // TODO: review content
   goa: {
     name: "Goa",
     slug: "goa",
@@ -129,7 +127,6 @@ export const destinationsData = {
     metaDescription: "Private pool villas in Anjuna and Assagao, North Goa. Family-friendly stays from VICOH Hotel & Resorts for beach holidays with family and friends.",
   },
 
-  // TODO: review content
   corbett: {
     name: "Corbett",
     slug: "corbett",
@@ -243,97 +240,279 @@ export const destinationsData = {
     ],
   },
 
-  // TODO: review content
   jaipur: {
     name: "Jaipur",
     slug: "jaipur",
-    // TODO: review content
+    metaTitle: "Hotels in Jaipur | Heritage Stays by Vicoh Hotel & Resorts",
+    metaDescription: "Compare two Vicoh Hotel & Resorts stays in Jaipur, Crestmont Ashapurna and Crestmont Royals, from ₹5,500 a night. Plan your Pink City trip.",
     introHeading: "Forts, Palaces and the Pink City",
-    heroImage: "",
-    shortDescription: "Forts, palaces and busy bazaars give Jaipur its distinct rhythm.",
-    description: [
-      "Jaipur, Rajasthan's capital, is often called the Pink City. Its old quarters bring together historic buildings, markets and everyday city life.",
-      "Visit the forts and palaces, leave time for the bazaars and try local food between stops. The city can be busy, so plan a little breathing room into the day.",
-    ],
-    bestTimeToVisit: "October to March is generally cooler for exploring the city outdoors.",
-    nearestAirport: "Jaipur International Airport",
-    nearestRailwayStation: "Jaipur Junction",
-    howToReach: {
-      byAir: "Jaipur International Airport has domestic and international connections.",
-      byRail: "Jaipur Junction connects the city with major rail routes across India.",
-      byRoad: "Jaipur is connected by highway with Delhi and other cities in Rajasthan.",
+    heroImage: "https://res.cloudinary.com/vax63czu/image/upload/v1796806207/CRESTMONT_ASHAPURNA_P-2.jpg.jpg",
+    shortDescription: "Forts, palaces and busy bazaars give Jaipur its distinct rhythm. Stay close to all of it.",
+    hero: { eyebrow: "Vicoh Hotels in", h1: "Hotels in Jaipur", subheading: "Forts, palaces and busy bazaars give Jaipur its distinct rhythm. Stay close to all of it.", breadcrumb: ["Home", "Destinations", "Jaipur"] },
+    intro: {
+      eyebrow: "Discover Jaipur",
+      heading: "Forts, Palaces and the Pink City",
+      paragraphs: [
+        "Jaipur is the capital of Rajasthan and the city most people picture when they think of the state: sandstone gateways, hilltop forts and bazaars that rarely go quiet. The old walled quarter is painted a warm terracotta pink, a colour said to date from 1876, which is how the Pink City got its name.",
+        "Spend a morning at Amber Fort, an afternoon at the City Palace and an evening in the markets, where fabrics, silver and block prints fill the lanes. Add dal baati churma, pyaaz kachori and a cold lassi between stops. The city is busy, so leave some breathing room each day.",
+        "If you are comparing hotels in Jaipur, Vicoh Hotel & Resorts offers two City Heritage Stays, Crestmont Ashapurna and Crestmont Royals, so you can return from the old city to a comfortable room."
+      ]
     },
-    nearbyAttractions: ["Hawa Mahal", "Amber Fort", "City Palace"],
-    faqs: [
-      { question: "What can I see in Jaipur?", answer: "Jaipur is known for its forts, palaces, historic streets and bazaars." },
-      { question: "When is a good time to visit Jaipur?", answer: "October to March is generally cooler for time outdoors. Summer afternoons can be very hot." },
-      { question: "How do I get around Jaipur?", answer: "Jaipur has an airport, rail connections and road links. Local travel options are available around the city." },
+    quickFacts: [
+      { label: "Hotels", value: "2" },
+      { label: "Best time to visit", value: "October to March is generally cooler for exploring the city outdoors." },
+      { label: "Nearest airport", value: "Jaipur International Airport" },
+      { label: "Nearest railway station", value: "Jaipur Junction" }
     ],
-    metaTitle: "Hotels in Jaipur | Vicoh Hotel & Resorts",
-    metaDescription: "Explore Vicoh stays in Jaipur. See destination details and available hotels, then send an enquiry for your dates.",
+    stays: {
+      eyebrow: "Where to Stay",
+      heading: "Vicoh Stays in Jaipur",
+      intro: "Two City Heritage Stays, one for every kind of Jaipur trip. Compare them and pick the one that suits your plans.",
+      cards: [
+        {
+          hotelSlug: "crestmont-ashapurna-jaipur",
+          name: "Crestmont Ashapurna, Jaipur",
+          tag: "City Heritage Stay",
+          location: "Jaipur, Rajasthan",
+          cardText: "The larger of our two Jaipur hotels, with 30 rooms. A comfortable base for the forts, palaces and bazaars of the Pink City.",
+          sectionText: ["It works equally well for a three-night break or a longer stay. If you are looking at family hotels in Jaipur, tell the team your group size when you enquire and they will help you choose rooms that work together."]
+        },
+        {
+          hotelSlug: "crestmont-royals-jaipur",
+          name: "Crestmont Royals, Jaipur",
+          tag: "City Heritage Stay",
+          location: "Jaipur, Rajasthan",
+          cardText: "A smaller stay with 25 rooms and four experiences. Spend your days at the forts and old markets, then return to a quiet evening.",
+          sectionText: ["If heritage hotels in Jaipur are at the top of your list, Crestmont Royals deserves a place on your shortlist. Rooms start at ₹6,500 per night."]
+        }
+      ]
+    },
+    reasonsToStay: {
+      heading: "Why Stay with Vicoh in Jaipur",
+      items: [
+        { title: "Two heritage stays to choose from", text: "Crestmont Ashapurna and Crestmont Royals are both City Heritage Stays, close to the forts, palaces and bazaars." },
+        { title: "Rated well by guests", text: "Ratings of 4.6 and 4.5 across nearly 400 reviews, with rooms starting from ₹5,500 per night." },
+        { title: "A team that helps you book", text: "Share your dates and group size and we will help you choose a stay and complete your Jaipur hotel booking." }
+      ]
+    },
+    howToReach: [
+      { mode: "By Air", text: "Jaipur International Airport has domestic and international connections. A taxi or cab takes you from the airport to your hotel." },
+      { mode: "By Rail", text: "Jaipur Junction connects the city with major rail routes across India. Book early for the busy winter season." },
+      { mode: "By Road", text: "Jaipur is connected by highway with Delhi and other cities in Rajasthan. Taxis, private cars and buses all make the trip." }
+    ],
+    thingsToDo: [
+      { title: "Hawa Mahal", text: "The honeycomb-fronted Palace of Winds, best seen in the morning light." },
+      { title: "Amber Fort", text: "A hilltop fort with courtyards and mirrored halls. Go early to beat the heat." },
+      { title: "City Palace", text: "Part museum, part royal residence, with galleries and quiet courtyards." },
+      { title: "Jantar Mantar", text: "An open-air observatory of giant stone instruments from the eighteenth century." },
+      { title: "The bazaars", text: "Johari Bazaar for jewellery, Bapu Bazaar for textiles, plus block prints and silver." },
+      { title: "Local food", text: "Dal baati churma, pyaaz kachori, ghewar and a glass of lassi between stops." }
+    ],
+    bestTimeIntro: "",
+    bestTime: [
+      { period: "October to March", text: "October to March is generally the most comfortable time to visit Jaipur. Days are cooler and sunnier, which makes climbing fort ramps and walking through bazaars far more pleasant. Summers can be very hot, so between April and June plan sightseeing for early mornings and evenings. Check the forecast before you travel." }
+    ],
+    faqs: [
+      { q: "What can I see in Jaipur?", a: "Hawa Mahal, Amber Fort and City Palace are the classic first stops. Add Jantar Mantar, an evening in the old bazaars and a few local meals, and you have a full trip." },
+      { q: "When is a good time to visit Jaipur?", a: "October to March is generally the most comfortable, with cooler days for sightseeing. Summers can be very hot, so if you visit then, keep your outings to the early morning and evening." },
+      { q: "How many Vicoh hotels are there in Jaipur?", a: "There are two: Crestmont Ashapurna with 30 rooms and Crestmont Royals with 25 rooms. Both are City Heritage Stays." },
+      { q: "How do I plan my Jaipur hotel booking?", a: "Compare the two hotels, read through the room details and send us your preferred dates and number of guests. The team will check availability and help you complete the booking." },
+      { q: "Which is the better choice for a hotel stay in the Pink City?", a: "Both give you a comfortable base for the forts, palaces and bazaars. Crestmont Ashapurna starts at ₹5,500 per night and has more rooms, while Crestmont Royals starts at ₹6,500 per night and offers four experiences." },
+      { q: "Are there family hotels in Jaipur with Vicoh?", a: "Families are welcome at both properties. Tell us how many adults and children are travelling when you enquire, and we will help you find rooms that suit your group." },
+      { q: "How do I get around Jaipur?", a: "Taxis, app-based cabs, auto rickshaws and local vehicles are all easy to find. If you plan to cover several sights in a day, arrange your route in advance to save time." }
+    ],
+    otherDestinationDescriptions: {
+      corbett: "Early safaris, long lunches and quiet evenings at the edge of the forest. Pick your Vicoh stay near Ramnagar and leave the city behind for a few days.",
+      dehradun: "A relaxed city at the foothills, with green spaces and day trips into the hills nearby.",
+      goa: "Private pool villas in North Goa, made for slow mornings, long lunches and beach days on your own schedule."
+    },
+    finalCta: { eyebrow: "Your Next Stay", heading: "Plan Your Stay in Jaipur", text: "Tell us your dates, the number of guests and what you want from the trip, whether that is forts and palaces, shopping or a family break. We will help you choose between Crestmont Ashapurna and Crestmont Royals and take care of your Jaipur hotel booking.", button: "Enquire Now" },
+
   },
 
-  // TODO: review content
   udaipur: {
     name: "Udaipur",
     slug: "udaipur",
-    // TODO: review content
     introHeading: "Lakes, Palaces and Calm Evenings",
     heroImage: "",
-    shortDescription: "Lakes, old streets and palace architecture make Udaipur a relaxed city break.",
-    description: [
-      "Udaipur is often called the City of Lakes. Its historic centre looks out over the water, with narrow streets, courtyards and palaces to explore.",
-      "Take time to walk around the old city, visit a museum or see the lake from the shore. Early mornings and evenings are often the most comfortable times to be outdoors.",
-    ],
-    bestTimeToVisit: "October to March is generally cooler and more comfortable for exploring.",
-    nearestAirport: "Maharana Pratap Airport",
-    nearestRailwayStation: "Udaipur City Railway Station",
-    howToReach: {
-      byAir: "Maharana Pratap Airport serves Udaipur, with onward travel into the city by road.",
-      byRail: "Udaipur City railway station connects the city with other parts of Rajasthan and India.",
-      byRoad: "Udaipur is connected by road with Jaipur, Ahmedabad and other regional cities.",
+    shortDescription: "Lakes, old streets and palace views. Udaipur is the kind of city you can slow down in.",
+    hero: { eyebrow: "", h1: "Hotels in Udaipur", subheading: "Lakes, old streets and palace views. Udaipur is the kind of city you can slow down in.", breadcrumb: ["Home", "Destinations", "Udaipur"] },
+    intro: {
+      eyebrow: "Discover Udaipur",
+      heading: "Lakes, Palaces and Calm Evenings",
+      paragraphs: [
+        "Udaipur is called the City of Lakes, and the name fits. Walk ten minutes through the old city and you will find water at the end of almost every lane, with palace walls, haveli balconies and small temples lining the way.",
+        "This is a city that rewards a slow pace. Spend a morning at the City Palace, have a long lunch near the water, and head back to the ghats when the light turns golden. Early mornings and evenings are the best hours to be outside. In the middle of a summer day, most people do what the locals do and rest indoors.",
+        "Udaipur also suits almost every kind of trip. Couples come for the sunsets, families for the boat rides and easy sightseeing, and culture lovers for the museums, miniature paintings and old bazaars. Whichever group you belong to, the city does not rush you."
+      ]
     },
-    nearbyAttractions: ["Lake Pichola", "City Palace", "Jag Mandir"],
-    faqs: [
-      { question: "What is Udaipur known for?", answer: "Udaipur is known for its lakes, palace architecture and historic old city." },
-      { question: "When is a good time to visit Udaipur?", answer: "October to March is generally cooler for walking around the city and lakeside." },
-      { question: "How do I reach Udaipur?", answer: "You can reach Udaipur by air, rail or road. The airport and railway station both connect with the city." },
+    quickFacts: [
+      { label: "Hotels", value: "1" },
+      { label: "Best time to visit", value: "October to March, when the days are cooler and more comfortable for exploring" },
+      { label: "Nearest airport", value: "Maharana Pratap Airport" },
+      { label: "Nearest railway station", value: "Udaipur City Railway Station" }
     ],
-    metaTitle: "Hotels in Udaipur | Vicoh Hotel & Resorts",
-    metaDescription: "Explore Vicoh stays in Udaipur. See destination details and available hotels, then send an enquiry for your dates.",
+    stays: {
+      eyebrow: "Where to Stay",
+      heading: "Vicoh Stays in Udaipur",
+      intro: "",
+      cards: [
+        {
+          hotelSlug: "crestmont-admire-udaipur",
+          name: "Crestmont Admire, Udaipur",
+          tag: "Lake City Stay",
+          location: "Udaipur, Rajasthan",
+          cardText: "Crestmont Admire is our hotel in Udaipur, with 28 rooms and 3 experiences to choose from. It works well as a base for a lake city hotel stay: you step out for the day’s sightseeing and come back to a quiet room to rest before the evening.",
+          sectionText: ["If you are comparing luxury hotels in Udaipur, look through the rooms and experiences on the hotel page and send us an enquiry. We will check availability for your dates and get back to you."]
+        }
+      ]
+    },
+    travellerTypes: {
+      heading: "Hotels in Udaipur for Couples, Families and Groups",
+      items: [
+        { title: "Couples", text: "Udaipur is one of the easiest romantic trips in India. Plan a sunset boat ride, a slow walk along the lake in the evening and dinner at a place with a view. Keep one day completely free, with no plan at all. That is usually the day couples remember the most." },
+        { title: "Families", text: "Looking for family hotels in Udaipur? The city is easy with children. Distances between the main sights are short, boat rides are a hit with kids, and the palace complexes have plenty of open space to walk around. Tell us how many adults and children are travelling, and we will suggest a room setup that works for everyone." },
+        { title: "Friends and small groups", text: "Sightseeing in Udaipur is compact and the evenings are lively, so it works well for group trips. Share your group size when you enquire, and we will try to arrange rooms close together." }
+      ]
+    },
+    howToReach: [
+      { mode: "By Air", text: "Maharana Pratap Airport (Dabok) is the city’s airport, with flights from major Indian cities. It is about 22 km from the city centre, and taxis and cabs are easy to find outside the terminal." },
+      { mode: "By Rail", text: "Udaipur City Railway Station connects the city with Jaipur, Ajmer, Chittorgarh, Ahmedabad and other cities. Trains are a comfortable choice if you are already travelling around Rajasthan." },
+      { mode: "By Road", text: "Udaipur has good road links with Ahmedabad (around 260 km) and Jaipur (around 400 km). A self-drive or a hired cab both work well, and many travellers stop at Chittorgarh or Kumbhalgarh on the way." }
+    ],
+    thingsToDo: [
+      { title: "Lake Pichola", text: "The heart of the city. Take a boat ride in the late afternoon, when the palaces on the shore begin to glow." },
+      { title: "City Palace", text: "A large complex of courtyards, balconies and galleries above the lake. Give it at least two hours." },
+      { title: "Jag Mandir", text: "A palace on an island in Lake Pichola, reached by boat. Good for photographs and a quiet half hour." },
+      { title: "Saheliyon ki Bari", text: "A garden with fountains and shaded paths. A calm stop in the middle of the day." },
+      { title: "Fateh Sagar Lake", text: "Quieter than Pichola. Locals come here in the evening for a walk and a snack." },
+      { title: "Jagdish Temple", text: "A busy, colourful temple in the old city, a short walk from the City Palace." },
+      { title: "Old city markets", text: "Look for miniature paintings, block-printed textiles, silver jewellery and puppets." },
+      { title: "Local food", text: "Try dal baati churma and the Mewari thali, and finish with a cup of chai by the water." },
+      { title: "Day trips", text: "Kumbhalgarh Fort (around 85 km) and the Ranakpur Jain temples (around 90 km) can be combined in one long day. Chittorgarh Fort is about 115 km away and fits well on the way to or from Jaipur." }
+    ],
+    bestTimeIntro: "",
+    bestTime: [
+      { period: "October to March", text: "The best season. Days are pleasant and evenings are cool, so sightseeing is comfortable. December and January nights can be chilly, so pack a light jacket." },
+      { period: "April to June", text: "Hot, with afternoons often crossing 40°C. If you do travel in these months, plan sightseeing for early morning and after sunset." },
+      { period: "July to September", text: "Monsoon. The lakes fill up, the hills turn green and the city looks its best, though showers are common. Carry an umbrella." }
+    ],
+    bestTimeNote: "For clear skies and the easiest sightseeing, go between November and February. Rooms fill up fast during Diwali and New Year weeks, so enquire early for those dates.",
+    faqs: [
+      { q: "What is Udaipur known for?", a: "Most people know Udaipur as the City of Lakes. Lake Pichola, the City Palace and Jag Mandir are what bring visitors here, and the old bazaars and Mewari food keep them wandering for a few more days." },
+      { q: "When is the best time to visit Udaipur?", a: "Go between October and March if you can. Days are mild and the evenings by the lake are lovely. May and June get properly hot, while the monsoon is wet but turns the hills green." },
+      { q: "How do I reach Udaipur?", a: "Easiest is to fly into Maharana Pratap Airport. If you prefer trains, Udaipur City Railway Station is well connected, and from Jaipur or Ahmedabad you can also drive." },
+      { q: "How do I make an Udaipur hotel booking with Vicoh?", a: "Hit Enquire Now and tell us your dates and how many of you are travelling. We will check the rooms at Crestmont Admire and confirm back. You can also write to book@vicohhotel.com or call +91 93105 40905." },
+      { q: "Is Udaipur good for a family trip?", a: "Yes. The main sights are close to each other, boat rides are easy for all ages, and there is plenty of open space to walk around. When you enquire, mention the number of adults and children so we can suggest suitable rooms." },
+      { q: "How many days are enough in Udaipur?", a: "Two nights cover the City Palace, Lake Pichola and the markets. Three nights let you add Saheliyon ki Bari, Fateh Sagar and a slower pace. Add one more day if you want to visit Kumbhalgarh or Ranakpur." },
+      { q: "What should I look for when choosing a hotel in Udaipur?", a: "Check how far the hotel is from the lakes and the old city, what room options are available for your group, and what recent guests say. Crestmont Admire has a 4.7 rating from 240 reviews." }
+    ],
+    otherDestinationDescriptions: {
+      corbett: "Early safaris, long lunches and quiet evenings at the edge of the forest. Pick your Vicoh stay near Ramnagar and leave the city behind for a few days.",
+      dehradun: "A relaxed city at the foothills, with green spaces and day trips into the hills nearby.",
+      goa: "Private pool villas in North Goa, made for slow mornings, long lunches and beach days on your own schedule."
+    },
+    finalCta: { eyebrow: "Your Next Stay", heading: "Plan Your Stay in Udaipur", text: "Tell us your dates and group size, and we will help you choose the right room. Whether it is a weekend by the lake or a longer family holiday, we are happy to plan it with you.", button: "Enquire Now" },
+    metaTitle: "Hotel in Udaipur for Lake City Trips | Vicoh Hotel & Resorts",
+    metaDescription: "Stay in Udaipur with Vicoh Hotel & Resorts. Check rooms and available dates and plan your visit to the lakes and palaces of this much-loved Rajasthan city."
   },
 
-  // TODO: review content
   delhi: {
     name: "Delhi",
     slug: "delhi",
-    // TODO: review content
     introHeading: "History, Food and Busy Streets",
     heroImage: "",
-    shortDescription: "Historic landmarks, neighbourhood markets and a fast-moving city make Delhi a varied city break.",
-    description: [
-      "Delhi brings together historic sites, busy markets and modern neighbourhoods. Each part of the city has a different pace and character.",
-      "Choose a few areas to explore each day and allow time for traffic between them. The cooler months are more comfortable for long visits outdoors.",
-    ],
-    bestTimeToVisit: "October to March is generally cooler. Summers are very hot, while monsoon months bring rain.",
-    nearestAirport: "Indira Gandhi International Airport",
-    nearestRailwayStation: "New Delhi Railway Station",
-    howToReach: {
-      byAir: "Indira Gandhi International Airport connects Delhi with cities across India and abroad.",
-      byRail: "New Delhi, Old Delhi and Hazrat Nizamuddin are among the city's main railway stations.",
-      byRoad: "Delhi is connected by highways with cities across northern India.",
+    shortDescription: "Old monuments, busy markets and a city that never sits still. Delhi gives you a lot to fit into a few days.",
+    hero: { eyebrow: "Vicoh Hotels in", h1: "Hotels in Delhi", subheading: "Old monuments, busy markets and a city that never sits still. Delhi gives you a lot to fit into a few days.", breadcrumb: ["Home", "Destinations", "Delhi"] },
+    intro: {
+      eyebrow: "Discover Delhi",
+      heading: "History, Food and Busy Streets",
+      paragraphs: [
+        "Delhi is not one city so much as several layered on top of each other. Mughal tombs stand a short drive from glass office towers, and a lane of old shops can sit right behind a modern mall. Each part of the city has its own pace, and that is what makes it interesting.",
+        "The easiest way to enjoy it is to pick one or two areas a day and leave it there. Old Delhi for the monuments and street food in the morning, Connaught Place or Lodhi Garden in the afternoon, a market in the evening. Traffic can eat into your day, so allow more travel time between places than the map suggests.",
+        "Delhi works for almost every kind of trip. People arrive for meetings, for family visits, for a stopover on the way to Rajasthan or the hills, or just to eat well and see the monuments. Where you stay makes a real difference to how smooth that feels."
+      ]
     },
-    nearbyAttractions: ["Red Fort", "Humayun's Tomb", "India Gate"],
-    faqs: [
-      { question: "What can I explore in Delhi?", answer: "Delhi has historic monuments, markets, museums and neighbourhoods with different local food and culture." },
-      { question: "When is a good time to visit Delhi?", answer: "October to March is generally cooler for outdoor visits. Summer afternoons can be very hot." },
-      { question: "How do I reach Delhi?", answer: "Delhi has an international airport, several main railway stations and highway links across northern India." },
+    quickFacts: [
+      { label: "Hotels", value: "1" },
+      { label: "Best time to visit", value: "October to March. Summers are very hot, and the monsoon months bring rain." },
+      { label: "Nearest airport", value: "Indira Gandhi International Airport" },
+      { label: "Nearest railway station", value: "New Delhi Railway Station" }
     ],
-    metaTitle: "Hotels in Delhi | Vicoh Hotel & Resorts",
-    metaDescription: "Explore Vicoh stays in Delhi. See destination details and available hotels, then send an enquiry for your dates.",
+    stays: {
+      eyebrow: "Where to Stay",
+      heading: "Vicoh Stays in Delhi",
+      intro: "",
+      cards: [
+        {
+          hotelSlug: "crestmont-nirvana-delhi",
+          name: "Crestmont Nirvana, Delhi",
+          tag: "City Stay",
+          location: "Delhi",
+          cardText: "Crestmont Nirvana is our hotel in Delhi, with 40 rooms and 3 experiences. It suits both work trips and family stays: you can plan your day around meetings or sightseeing, then come back to a comfortable room and rest.",
+          sectionText: ["Look through the rooms and experiences on the hotel page, then send us an enquiry with your dates. We will confirm availability and help you choose a room that fits your trip."]
+        }
+      ]
+    },
+    businessStay: {
+      heading: "Business Hotels in Delhi: Choosing for a Work Trip",
+      intro: "If you are looking at hotels for work trips in Delhi, think about the route before the room. Delhi is large, and the distance between two meeting points can mean forty minutes or two hours depending on the hour. A few things are worth checking before you book:",
+      points: [
+        "Where your meetings are, and how you will get there each morning.",
+        "Whether you need an early check-in or a late check-out around your flights or trains.",
+        "Quiet, comfortable rooms where you can prepare, rest and work in the evening.",
+        "Whether you are travelling alone or with colleagues, so rooms can be arranged together."
+      ],
+      outro: "Tell us your travel dates and the number of rooms when you enquire, and we will help you plan the stay around your schedule."
+    },
+    familyStay: {
+      heading: "Family Stay in Delhi",
+      paragraphs: [
+        "A family stay in Delhi goes better with a loose plan. Pick one big sight a day, such as the Red Fort or Humayun’s Tomb, and keep the rest of the day easy. Children tire quickly in the heat, so mornings and late afternoons are the best time for monuments, with a break at the hotel in between.",
+        "Tell us how many adults and children are travelling and how old the children are. We will suggest a room setup that works for everyone."
+      ]
+    },
+    howToReach: [
+      { mode: "By Air", text: "Most people land at Indira Gandhi International Airport. Flights come in from nearly every major Indian city and many countries abroad. From the airport you can take a prepaid taxi, an app cab or the Delhi Metro Airport Express line to the city." },
+      { mode: "By Rail", text: "New Delhi, Old Delhi and Hazrat Nizamuddin are the main railway stations. Check which one your train arrives at before you book a cab, as the three are in different parts of the city." },
+      { mode: "By Road", text: "Highways link Delhi with Jaipur, Agra, Chandigarh, Dehradun and other cities across northern India. Travel time depends a lot on the hour you start, so leave early to avoid the heaviest traffic." }
+    ],
+    thingsToDo: [
+      { title: "Red Fort", text: "The great Mughal fort in Old Delhi. Go in the morning, and check that it is not a Monday, when it is closed." },
+      { title: "Humayun’s Tomb", text: "An early Mughal garden tomb with wide lawns. It is a calm place, good for photographs in the afternoon light." },
+      { title: "India Gate", text: "The war memorial at the centre of the city. Evenings are best, when the lawns fill up and the lights come on." },
+      { title: "Qutub Minar", text: "A tall 13th-century minaret in South Delhi, with old ruins around it." },
+      { title: "Chandni Chowk", text: "The busiest market in Old Delhi. Come hungry for parathas, chaat and sweets." },
+      { title: "Lodhi Garden", text: "Tombs and trees in the middle of the city. A good place for a slow morning walk." },
+      { title: "Connaught Place", text: "Round white colonnades packed with cafes, old bookshops and places to eat. Good for an easy evening stroll." },
+      { title: "Dilli Haat", text: "A craft market where every stall comes from a different state. Eat your way through the food court while you shop." }
+    ],
+    bestTimeIntro: "",
+    bestTime: [
+      { period: "October to March", text: "The best stretch of the year. Days are mild and pleasant for monuments and walking. December and January mornings can be cold and foggy, so carry a jacket." },
+      { period: "April to June", text: "Very hot, with afternoons often above 40°C. If you travel then, keep outings for early morning and evening." },
+      { period: "July to September", text: "Monsoon. Expect heavy showers and traffic delays, though the city looks greener." }
+    ],
+    bestTimeNote: "For the easiest sightseeing, go between October and February. Air quality can dip in late autumn and winter, so check conditions before you plan a lot of outdoor time.",
+    faqs: [
+      { q: "What can I do in Delhi?", a: "Delhi has monuments like the Red Fort, Humayun’s Tomb, India Gate and Qutub Minar, along with busy markets, old food lanes and good restaurants. A few days is enough to cover the main sights." },
+      { q: "When is the best time to visit Delhi?", a: "Go between October and March if you can. Days are mild and the weather is good for sightseeing. Summers get very hot and July to September is the monsoon." },
+      { q: "How do I reach Delhi?", a: "Fly into Indira Gandhi International Airport, take a train to New Delhi, Old Delhi or Hazrat Nizamuddin, or drive in from nearby cities in northern India." },
+      { q: "How do I make a Delhi hotel booking with Vicoh?", a: "Hit Enquire Now and tell us your dates and how many people are travelling. We will check rooms at Crestmont Nirvana and get back to you. You can also write to book@vicohhotel.com or call +91 93105 40905." },
+      { q: "Is Crestmont Nirvana good for both business and family guests?", a: "It does both well. Crestmont Nirvana is a city hotel, so it suits a work trip as easily as a family holiday. Tell us your requirements when you enquire and we will suggest suitable rooms." },
+      { q: "Which Vicoh hotel is best for a work trip in Delhi?", a: "Crestmont Nirvana is our hotel in Delhi, with 40 rooms and a 4.5 rating from 300 reviews. Send us your meeting locations and dates, and we will work out the rest with you." },
+      { q: "How many days are enough in Delhi?", a: "Two days cover the main monuments and one market. Three or four days let you add South Delhi, gardens and slower meals without rushing." }
+    ],
+    otherDestinationDescriptions: {
+      corbett: "Early safaris, long lunches and quiet evenings at the edge of the forest. Pick your Vicoh stay near Ramnagar and leave the city behind for a few days.",
+      dehradun: "A relaxed city at the foothills, with green spaces and day trips into the hills nearby.",
+      goa: "Private pool villas in North Goa, made for slow mornings, long lunches and beach days on your own schedule."
+    },
+    finalCta: { eyebrow: "Your Next Stay", heading: "Make Delhi Your Next Stop", text: "Planning a business visit, family trip or city getaway? Share your travel dates and group size, and our team will help you plan a comfortable stay at Crestmont Nirvana.", button: "Enquire Now" },
+    metaTitle: "Hotel in Delhi for Business and Leisure | Vicoh Hotel & Resorts",
+    metaDescription: "Book a Delhi stay with Vicoh Hotel & Resorts for work trips, family visits or sightseeing. Check room options and available dates before your city visit."
   },
 
-  // TODO: review content
   dehradun: {
     name: "Dehradun",
     slug: "dehradun",
@@ -363,7 +542,7 @@ export const destinationsData = {
     metaDescription: "Explore Vicoh stays in Dehradun. See destination details and available hotels, then send an enquiry for your dates.",
   },
 
-  // TODO: review content
+
   ranikhet: {
     name: "Ranikhet",
     slug: "ranikhet",

@@ -4,14 +4,14 @@ import { getImageSrcSet, getOptimizedImageUrl } from "../utils/cloudinaryImage";
 
 const FALLBACK_IMAGE = "/images/Banner/Vicoh Our hotel banner.webp";
 
-export default function HotelCard({ hotel, shortDescription = hotel.shortDescription, descriptions = [], tag = hotel.category, location = hotel.location, onEnquire }) {
+export default function HotelCard({ hotel, shortDescription = hotel.shortDescription, descriptions = [], detailDescription, fullDescription = false, tag = hotel.category, location = hotel.location, onEnquire, priceLabel = "Starting from", accommodationLabel = "Accommodation", roomText = hotel.rooms }) {
   const hasAccommodation = Boolean(hotel.rooms);
   const experienceCount = hotel.dining?.length || 0;
   const hasExperiences = experienceCount > 0;
   const hasRating = Number(hotel.rating) > 0 && Number(hotel.reviews) > 0;
   const hasPrice = Number(hotel.price) > 0;
   const rawCardDescription = shortDescription || descriptions[0] || hotel.shortDescription || '';
-  const cardDescription = rawCardDescription.match(/^[\s\S]*?[.!?](?=\s|$)/)?.[0] || rawCardDescription;
+  const cardDescription = fullDescription ? rawCardDescription : rawCardDescription.match(/^[\s\S]*?[.!?](?=\s|$)/)?.[0] || rawCardDescription;
 
   return (
     <div className="group flex h-full flex-col overflow-hidden border border-[#E5DCC3] bg-white shadow-sm transition-all duration-300 hover:shadow-xl">
@@ -54,9 +54,9 @@ export default function HotelCard({ hotel, shortDescription = hotel.shortDescrip
                 <div className="flex h-[68px] min-w-0 flex-col justify-center border border-[#E5DCC3] p-2">
                   <p className="flex min-w-0 items-center gap-1 text-[10px] uppercase tracking-wide text-[#1C1C1C]/50">
                     <BedDouble className="h-3.5 w-3.5 shrink-0 text-[#D4AF37]" />
-                    Accommodation
+                    {accommodationLabel}
                   </p>
-                  <p className="mt-1 truncate text-xs font-medium text-[#1C1C1C]">{hotel.rooms}</p>
+                  <p className="mt-1 truncate text-xs font-medium text-[#1C1C1C]">{roomText}</p>
                 </div>
               )}
               {hasExperiences && (
@@ -83,7 +83,7 @@ export default function HotelCard({ hotel, shortDescription = hotel.shortDescrip
             ) : <span aria-hidden="true" className="min-w-0 flex-1" />}
             {hasPrice && (
               <div className="shrink-0 text-right">
-                <p className="text-[10px] uppercase tracking-wider text-[#1C1C1C]/50">Starting from</p>
+                <p className="text-[10px] uppercase tracking-wider text-[#1C1C1C]/50">{priceLabel}</p>
                 <p className="font-serif text-base font-medium text-[#1C1C1C]">
                   {hotel.currency}{Number(hotel.price).toLocaleString("en-IN")}
                   <span className="font-sans text-[10px] font-normal text-[#1C1C1C]/60"> / night</span>
@@ -92,7 +92,8 @@ export default function HotelCard({ hotel, shortDescription = hotel.shortDescrip
             )}
           </div>
 
-          {cardDescription && <p className="mb-3 line-clamp-1 text-ellipsis max-w-full text-sm leading-[1.6] text-[#1C1C1C]/70">{cardDescription}</p>}
+          {cardDescription && <p className={`mb-3 max-w-full text-sm leading-[1.6] text-[#1C1C1C]/70 ${fullDescription ? "" : "line-clamp-1 text-ellipsis"}`}>{cardDescription}</p>}
+          {detailDescription && <p className="mb-3 text-sm leading-7 text-[#1C1C1C]/70">{detailDescription}</p>}
         </div>
 
         <div className="mt-auto flex items-center justify-between gap-3 pt-3">
