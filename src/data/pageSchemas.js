@@ -1942,6 +1942,525 @@ export const delhiDestinationSchema = {
 
 }
 
+export const dehradunDestinationSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "Vicoh Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": "https://vicohhotel.com/images/logo/logo.webp",
+      "email": "book@vicohhotel.com",
+      "telephone": "+91-93105-40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.instagram.com/vicohhotels",
+        "https://www.facebook.com/vicohhotelsresorts",
+        "https://www.pinterest.com/vicohhotelsresorts",
+        "https://www.youtube.com/@VicohHotelsResorts"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "Vicoh Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vicohhotel.com/destinations/dehradun#webpage",
+      "url": "https://vicohhotel.com/destinations/dehradun",
+      "name": "Hotel in Dehradun for Valley Getaways | Vicoh Hotel & Resorts",
+      "description": "Find a Dehradun stay with Vicoh Hotel & Resorts. Check rooms and dates for a work trip, family visit or a relaxed break in the green Doon Valley region.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "about": {
+        "@type": "City",
+        "name": "Dehradun"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/destinations/dehradun#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/destinations/dehradun#hotels"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/destinations/dehradun#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Destinations",
+          "item": "https://vicohhotel.com/destinations"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dehradun",
+          "item": "https://vicohhotel.com/destinations/dehradun"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://vicohhotel.com/destinations/dehradun#hotels",
+      "name": "Vicoh Stays in Dehradun",
+      "numberOfItems": 2,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Hotel",
+            "@id": "https://vicohhotel.com/destinations/dehradun#crestmont-sunshine",
+            "name": "Crestmont Sunshine, Dehradun",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Dehradun",
+              "addressRegion": "Uttarakhand",
+              "addressCountry": "IN"
+            },
+            "telephone": "+91-93105-40905",
+            "parentOrganization": {
+              "@id": "https://vicohhotel.com/#organization"
+            },
+            "url": "https://vicohhotel.com/our-hotels/crestmont-sunshine-dehradun",
+            "numberOfRooms": 24,
+            "priceRange": "From ₹5,000 per night"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Resort",
+            "@id": "https://vicohhotel.com/destinations/dehradun#crestmont-ataraxia",
+            "name": "Crestmont Ataraxia Resort, Dehradun",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Dehradun",
+              "addressRegion": "Uttarakhand",
+              "addressCountry": "IN"
+            },
+            "telephone": "+91-93105-40905",
+            "parentOrganization": {
+              "@id": "https://vicohhotel.com/#organization"
+            },
+            "priceRange": "From ₹12,000 per night"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vicohhotel.com/destinations/dehradun#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which Vicoh hotels are in Dehradun?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vicoh Hotel & Resorts has two: Crestmont Sunshine and Crestmont Ataraxia Resort."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I make a Dehradun hotel booking with Vicoh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the Enquire button on either hotel, call +91 93105 40905 or write to book@vicohhotel.com with your dates and number of guests."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do Vicoh’s Dehradun stays cost per night?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Crestmont Sunshine starts from ₹5,000 per night and Crestmont Ataraxia Resort from ₹12,000 per night. Rates can change with dates and room type."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I’m coming for the IMA passing out parade. When should I book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As early as you can. Parades are held in June and December, and many families travel in for them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is a good time to visit Dehradun?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "October to April is generally pleasant. Carry warm clothes from December to February."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I stay in Dehradun and see Mussoorie in a day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It is about 35 km each way, so set off early and allow extra time on summer weekends."
+          }
+        }
+      ]
+    }
+  ]
+
+}
+
+export const ranikhetDestinationSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "Vicoh Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": "https://vicohhotel.com/images/logo/logo.webp",
+      "email": "book@vicohhotel.com",
+      "telephone": "+91-93105-40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.instagram.com/vicohhotels",
+        "https://www.facebook.com/vicohhotelsresorts",
+        "https://www.pinterest.com/vicohhotelsresorts",
+        "https://www.youtube.com/@VicohHotelsResorts"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "Vicoh Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vicohhotel.com/destinations/ranikhet#webpage",
+      "url": "https://vicohhotel.com/destinations/ranikhet",
+      "name": "Hotel in Ranikhet for Hill Holidays | Vicoh Hotel & Resorts",
+      "description": "Plan a quiet hill holiday in Ranikhet with Vicoh Hotel & Resorts. Check room availability and dates and enjoy a slow break in the mountains of Uttarakhand.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "about": {
+        "@type": "City",
+        "name": "Ranikhet"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/destinations/ranikhet#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/destinations/ranikhet#crestmont-snowview"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/destinations/ranikhet#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Destinations",
+          "item": "https://vicohhotel.com/destinations"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ranikhet",
+          "item": "https://vicohhotel.com/destinations/ranikhet"
+        }
+      ]
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/destinations/ranikhet#crestmont-snowview",
+      "name": "Crestmont Snowview, Ranikhet",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ranikhet",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91-93105-40905",
+      "numberOfRooms": 18,
+      "priceRange": "From ₹5,500 per night",
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vicohhotel.com/destinations/ranikhet#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Ranikhet known for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pine and oak forests, Himalayan views, a golf course, Jhula Devi Temple and its link with the Kumaon Regiment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is a good time to visit Ranikhet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "March to June suits families escaping the summer. September to November is a good choice for clearer views."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I reach Ranikhet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Come by train to Kathgodam or fly to Pantnagar, then continue by road. You can also drive from Delhi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ranikhet get snow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some winters bring snowfall, mostly in December to February, but it is never certain. Please don’t plan a trip on the promise of it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many days are enough for Ranikhet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two nights cover the main sights. Three nights leave room to do very little, which is rather the point."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book Crestmont Snowview?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call Vicoh Hotel & Resorts on +91 93105 40905 or write to book@vicohhotel.com with your dates and number of guests."
+          }
+        }
+      ]
+    }
+  ]
+
+}
+
+export const destinationSchema = {
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "Vicoh Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": "https://vicohhotel.com/images/logo/logo.webp",
+      "email": "book@vicohhotel.com",
+      "telephone": "+91-93105-40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.instagram.com/vicohhotels",
+        "https://www.facebook.com/vicohhotelsresorts",
+        "https://www.pinterest.com/vicohhotelsresorts",
+        "https://www.youtube.com/@VicohHotelsResorts"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "Vicoh Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vicohhotel.com/destinations#webpage",
+      "url": "https://vicohhotel.com/destinations",
+      "name": "Holiday Destinations in India | Vicoh Hotel & Resorts",
+      "description": "Explore holiday destinations in India with Vicoh Hotel & Resorts, from Manali and Ranikhet to Jaipur, Udaipur and Goa. Pick a place and plan your stay.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/destinations#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/destinations#list"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/destinations#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Destinations",
+          "item": "https://vicohhotel.com/destinations"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://vicohhotel.com/destinations#list",
+      "name": "Our Destinations",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Corbett",
+          "url": "https://vicohhotel.com/destinations/corbett"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dehradun",
+          "url": "https://vicohhotel.com/destinations/dehradun"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Goa",
+          "url": "https://vicohhotel.com/destinations/goa"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Jaipur",
+          "url": "https://vicohhotel.com/destinations/jaipur"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Delhi",
+          "url": "https://vicohhotel.com/destinations/delhi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Manali",
+          "url": "https://vicohhotel.com/destinations/manali"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Ranikhet",
+          "url": "https://vicohhotel.com/destinations/ranikhet"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Udaipur",
+          "url": "https://vicohhotel.com/destinations/udaipur"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vicohhotel.com/destinations#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which destinations does Vicoh Hotel & Resorts cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Corbett, Dehradun, Goa, Jaipur, Delhi, Manali, Ranikhet and Udaipur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which destination is good for a first family trip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jaipur is a comfortable start, with short sightseeing drives and plenty to keep all ages interested."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I go for a quiet break?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ranikhet suits travellers who want forests and very little rush."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I combine two destinations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Jaipur with Udaipur, or Corbett with Ranikhet, make sensible pairs. Allow a day for the drive or train between them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call +91 93105 40905 or write to book@vicohhotel.com with your dates, group size and preferred destination."
+          }
+        }
+      ]
+    }
+  ]
+
+
+
+}
+
 export const pageSchemas = {
   '/': homePageSchema,
   '/about-us': aboutPageSchema,
@@ -1951,11 +2470,14 @@ export const pageSchemas = {
   '/offers': offerPageSchema,
   '/blog': blogPageSchema,
   '/contact': contactPageSchema,
-  '/destinations/manali': manaliDestinationSchema,
+  '/destinations':destinationSchema,
+    '/destinations/manali': manaliDestinationSchema,
   '/destinations/corbett': corbettDestinationSchema,
   '/destinations/jaipur': jaipurDestinationSchema,
   '/destinations/udaipur': udaipurDestinationSchema,
   '/destinations/delhi': delhiDestinationSchema,
+  '/destinations/dehradun': dehradunDestinationSchema,
+  '/destinations/ranikhet': ranikhetDestinationSchema
 
 };
 

@@ -49,15 +49,15 @@ export default function Destination() {
   const otherDestinations = isJaipur || isUdaipur
     ? ["corbett", "dehradun", "goa"].map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
     : isManali
-    ? ["corbett", "dehradun", "goa"].map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
-    : slug === "corbett"
-    ? ["dehradun", "goa", "jaipur"].map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
-    : isGoa
-    ? Object.keys(goaOtherDestinationCopy).map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
-    : allDestinations
-    .filter((item) => item.slug !== slug)
-    .sort((a, b) => b.hotelCount - a.hotelCount || a.name.localeCompare(b.name))
-    .slice(0, 3);
+      ? ["corbett", "dehradun", "goa"].map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
+      : slug === "corbett"
+        ? ["dehradun", "goa", "jaipur"].map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
+        : isGoa
+          ? Object.keys(goaOtherDestinationCopy).map((destinationSlug) => allDestinations.find((item) => item.slug === destinationSlug)).filter(Boolean)
+          : allDestinations
+            .filter((item) => item.slug !== slug)
+            .sort((a, b) => b.hotelCount - a.hotelCount || a.name.localeCompare(b.name))
+            .slice(0, 3);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });

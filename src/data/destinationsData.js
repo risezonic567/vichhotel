@@ -516,59 +516,216 @@ export const destinationsData = {
   dehradun: {
     name: "Dehradun",
     slug: "dehradun",
-    // TODO: review content
+    metaTitle: "Hotel in Dehradun for Valley Getaways | Vicoh Hotel & Resorts",
+    metaDescription: "Find a Dehradun stay with Vicoh Hotel & Resorts. Check rooms and dates for a work trip, family visit or a relaxed break in the green Doon Valley region.",
     introHeading: "Green Hills and Easy Escapes",
-    heroImage: "",
-    shortDescription: "A relaxed city at the foothills, with green spaces and day trips into the hills nearby.",
-    description: [
-      "Dehradun sits in the Doon Valley, between the Himalayan foothills and the Shivalik range. It has a quieter pace than many larger North Indian cities.",
-      "Explore the city or use it as a starting point for nearby hill towns. Road conditions and travel times can change, so check your route before setting out.",
-    ],
-    bestTimeToVisit: "October to April is generally pleasant for exploring the city and nearby foothills.",
-    nearestAirport: "Jolly Grant Airport",
-    nearestRailwayStation: "Dehradun Railway Station",
-    howToReach: {
-      byAir: "Jolly Grant Airport serves Dehradun, with road connections into the city.",
-      byRail: "Dehradun railway station connects the city with several major destinations.",
-      byRoad: "Dehradun has road connections with Delhi and other towns in Uttarakhand.",
+    heroImage: "", // TODO: image URL
+    shortDescription: "Green hills on the doorstep, city comforts close by, and two quite different places to stay.",
+    hero: { eyebrow: "Vicoh Hotels in", h1: "Hotels in Dehradun", subheading: "Green hills on the doorstep, city comforts close by, and two quite different places to stay.", breadcrumb: ["Home", "Destinations", "Dehradun"] },
+    intro: {
+      eyebrow: "Discover Dehradun",
+      heading: "Green Hills and Easy Escapes",
+      paragraphs: [
+        "Dehradun sits in the Doon Valley, with the Himalayan foothills on one side and the Shivalik range on the other. It is Uttarakhand’s capital, so you get markets, offices and good food, yet a short drive can take you to a stream, a forest road or a hillside viewpoint.",
+        "People come here for very different reasons. Some have a meeting and an early train home. Some are visiting children at school or relatives who settled here years ago. Others simply want two or three slow days before heading up to Mussoorie.",
+        "That is worth thinking about when you compare hotels in Dehradun. A room that works well for a one-night work visit may not be the one you want for a family break. Vicoh Hotel & Resorts has two options in the city, so you can choose by the kind of trip you are taking."
+      ]
     },
-    nearbyAttractions: ["Robber's Cave", "Forest Research Institute", "Sahastradhara"],
-    faqs: [
-      { question: "What is Dehradun like for a visit?", answer: "Dehradun is a city in the Doon Valley with local attractions and road access to nearby hill towns." },
-      { question: "When is a good time to visit Dehradun?", answer: "October to April is generally pleasant. Monsoon months bring heavier rain to the region." },
-      { question: "How do I reach Dehradun?", answer: "Dehradun has an airport, a railway station and road connections with Delhi and other Uttarakhand towns." },
+    quickFacts: [
+      { label: "Hotels", value: "2" },
+      { label: "Best time to visit", value: "October to April" },
+      { label: "Nearest airport", value: "Jolly Grant Airport" },
+      { label: "Nearest railway station", value: "Dehradun Railway Station" },
+      { label: "From Delhi by road", value: "About 2.5 to 3 hours via the Delhi–Dehradun Expressway, traffic permitting" }
     ],
-    metaTitle: "Hotels in Dehradun | Vicoh Hotel & Resorts",
-    metaDescription: "Explore Vicoh stays in Dehradun. See destination details and available hotels, then send an enquiry for your dates.",
+    stays: {
+      eyebrow: "Where to Stay",
+      heading: "Vicoh Stays in Dehradun",
+      intro: "One is a 24-room stay that keeps the city within easy reach. The other is a resort made for slowing down. Here is how the two Vicoh Hotel & Resorts properties compare.",
+      cards: [
+        {
+          hotelSlug: "crestmont-sunshine-dehradun",
+          name: "Crestmont Sunshine, Dehradun",
+          tag: "Foothills Stay",
+          location: "Dehradun, Uttarakhand",
+          cardText: "A practical pick if you want city comforts with the green foothills around you. It suits short visits, work travel and families who plan to be out for most of the day.",
+          sectionText: ["With 24 rooms and three experiences, it keeps the city within easy reach. Rooms start at ₹5,000 per night."]
+        },
+        {
+          hotelSlug: "crestmont-ataraxia-resort-dehradun", // TODO: slug confirm karein
+          name: "Crestmont Ataraxia Resort, Dehradun",
+          tag: "Resort Stay",
+          location: "Dehradun, Uttarakhand",
+          cardText: "Choose this one when the stay itself is part of the holiday. Rooms look out over the garden, the jungle or the pool, which makes it easy to spend a whole afternoon without going anywhere.",
+          sectionText: ["Pick from garden, jungle and pool view rooms, with two experiences to enjoy. Rooms start at ₹12,000 per night."]
+        }
+      ]
+    },
+    tripTypes: {
+      heading: "Which Stay Suits Your Trip?",
+      items: [
+        { title: "Meetings at ONGC, Survey of India or a government office", text: "Dehradun’s offices are spread out, and Rajpur Road can crawl at peak hours. When picking a hotel for work trip in Dehradun, send us the office address so you can judge the morning drive before you book. Bringing a whole team? See our conference venues." },
+        { title: "Visiting a child at school", text: "Many parents time their trip around a school weekend or annual function. If you need a family hotel in Dehradun for those days, mention the school and the children’s ages when you ask about rooms." },
+        { title: "Cheering at the IMA parade", text: "The Indian Military Academy’s passing out parade, held in June and December, brings families from all over India. Book as soon as you know the date." },
+        { title: "Breaking the journey to Mussoorie or the Char Dham", text: "Sleep in the valley and start the climb early. Tell us your arrival and departure times so the night’s plan works." }
+      ]
+    },
+    reasonsToStay: {
+      heading: "Why Stay with Vicoh in Dehradun",
+      items: [
+        { title: "Two different stays to choose from", text: "A Foothills Stay close to city comforts, or a Resort Stay made for slowing down." },
+        { title: "Rated well by guests", text: "Ratings of 4.5 and 4.8 across 435 reviews, with rooms starting from ₹5,000 per night." },
+        { title: "A team that helps you book", text: "Share your dates and group size and we will suggest the stay that fits." }
+      ]
+    },
+    howToReach: [
+      { mode: "By Air", text: "Jolly Grant Airport is the closest airport, roughly 25 to 30 km from the city. Taxis run from the airport, and the drive often takes about an hour. Ask about pick-up when you enquire." },
+      { mode: "By Rail", text: "Dehradun Railway Station has trains from Delhi and several other major cities. It is in the heart of town, so taxis and autos are easy to find. Trains fill up around long weekends and summer holidays, so book early." },
+      { mode: "By Road", text: "The Delhi–Dehradun Expressway, opened in April 2026, has made the drive far quicker, at around 2.5 to 3 hours in normal conditions. Friday evenings and holiday weekends can be slower. Buses also connect Dehradun with Delhi and towns across Uttarakhand." }
+    ],
+    thingsToDo: [
+      { title: "Robber’s Cave (Guchhupani)", text: "A narrow gorge where you walk through cold, shallow water between high rock walls. Wear sandals with a good grip, carry spare clothes and skip it after heavy rain." },
+      { title: "Forest Research Institute", text: "The grand colonial-era building and its wide lawns are reason enough to go, and the museums inside explain India’s forests and timber. Check opening days and hours before you set out." },
+      { title: "Sahastradhara", text: "Streams, small falls and sulphur springs make this a popular outing, especially with children. Keep an eye on them near the water." },
+      { title: "Tapkeshwar Temple", text: "A well-loved Shiva temple beside a stream, named for the water that drips onto the shrine inside its cave. Mornings are usually calmer than festival days." },
+      { title: "Mindrolling Monastery", text: "This Tibetan Buddhist monastery in Clement Town has bright murals, a tall stupa and quiet grounds. It is a good choice for an unhurried afternoon." },
+      { title: "Clock Tower and Paltan Bazaar", text: "Come in the evening to shop, snack and see everyday Dehradun. Pick up some bakery biscuits or rusks to carry home." },
+      { title: "A day in Mussoorie", text: "The hill town is about 35 km away. Leave early, because the climb gets crowded on weekends and in summer." }
+    ],
+    bestTimeIntro: "October to April is generally the most comfortable stretch for sightseeing.",
+    bestTime: [
+      { period: "October to November", text: "Clear days after the rains, good for walks and drives." },
+      { period: "December to February", text: "Cold mornings and nights, so pack warm layers." },
+      { period: "March to April", text: "Mild weather that suits family outings." },
+      { period: "May to June", text: "Warm in the city, and busy with travellers going to the hills." },
+      { period: "July to September", text: "Very green, but heavy rain can disrupt roads and streamside spots." }
+    ],
+    faqs: [
+      { q: "Which Vicoh hotels are in Dehradun?", a: "Vicoh Hotel & Resorts has two: Crestmont Sunshine and Crestmont Ataraxia Resort." },
+      { q: "How do I make a Dehradun hotel booking with Vicoh?", a: "Use the Enquire button on either hotel, call +91 93105 40905 or write to book@vicohhotel.com with your dates and number of guests." },
+      { q: "What do Vicoh’s Dehradun stays cost per night?", a: "Crestmont Sunshine starts from ₹5,000 per night and Crestmont Ataraxia Resort from ₹12,000 per night. Rates can change with dates and room type." },
+      { q: "I’m coming for the IMA passing out parade. When should I book?", a: "As early as you can. Parades are held in June and December, and many families travel in for them." },
+      { q: "When is a good time to visit Dehradun?", a: "October to April is generally pleasant. Carry warm clothes from December to February." },
+      { q: "Can I stay in Dehradun and see Mussoorie in a day?", a: "Yes. It is about 35 km each way, so set off early and allow extra time on summer weekends." }
+    ],
+    otherDestinationDescriptions: {
+      corbett: "Had your fill of city roads? Stay near Ramnagar, head out early on safari and keep the afternoon free.",
+      goa: "Trade the valley for the coast, with a North Goa villa and a pool your group has to itself.",
+      jaipur: "Swap green slopes for Jaipur’s sandstone: forts in the morning, bazaar shopping once the day cools."
+    },
+    finalCta: { eyebrow: "Your Next Stay", heading: "Plan Your Stay in Dehradun", text: "Office visit, school weekend, parade or hill trip? Send Vicoh Hotel & Resorts your dates and group size, and we’ll suggest the stay that fits.", button: "Enquire Now" },
+
   },
 
 
   ranikhet: {
     name: "Ranikhet",
     slug: "ranikhet",
-    // TODO: review content
+    metaTitle: "Hotel in Ranikhet for Hill Holidays | Vicoh Hotel & Resorts",
+    metaDescription: "Plan a quiet hill holiday in Ranikhet with Vicoh Hotel & Resorts. Check room availability and dates and enjoy a slow break in the mountains of Uttarakhand.",
     introHeading: "Pine Forests and Quiet Hills",
-    heroImage: "",
-    shortDescription: "Pine forests, mountain air and open views make Ranikhet a quiet hill escape.",
-    description: [
-      "Ranikhet is a hill town in Uttarakhand, surrounded by forests and views of the Kumaon hills. It is a quieter place to spend time outdoors and slow the pace of a trip.",
-      "Walk through the town, visit local viewpoints and leave time to enjoy the changing mountain light. Conditions can vary with the season.",
-    ],
-    bestTimeToVisit: "March to June and September to November are generally comfortable for a visit.",
-    nearestAirport: "Pantnagar Airport",
-    nearestRailwayStation: "Kathgodam Railway Station",
-    howToReach: {
-      byAir: "Pantnagar Airport is the closest regional airport; continue to Ranikhet by road.",
-      byRail: "Kathgodam is the nearest major railway station, followed by a road journey to Ranikhet.",
-      byRoad: "Ranikhet is connected by road with Kathgodam and other towns in Uttarakhand.",
+    heroImage: "", // TODO: image URL
+    shortDescription: "Tall pines, cool air and long mountain views, with not much reason to hurry.",
+    hero: { eyebrow: "Vicoh Hotels in", h1: "Hotels in Ranikhet", subheading: "Tall pines, cool air and long mountain views, with not much reason to hurry.", breadcrumb: ["Home", "Destinations", "Ranikhet"] },
+    intro: {
+      eyebrow: "Discover Ranikhet",
+      heading: "Pine Forests and Quiet Hills",
+      paragraphs: [
+        "Ranikhet is a cantonment town in Almora district, sitting at roughly 1,800 metres in the Kumaon hills. The army’s long presence shows in its tidy roads and protected woodland, and that is a large part of why it still feels calm.",
+        "There is no lake to queue at and no crowded ridge you must tick off. A good day here might be a walk under the pines, a plate of something hot and an hour spent watching clouds move across the valley. On clear mornings, you may see the snow peaks of the high Himalayas, including Trishul and Nanda Devi.",
+        "If that sounds like your kind of quiet hill holiday, Vicoh Hotel & Resorts welcomes you at Crestmont Snowview."
+      ]
     },
-    nearbyAttractions: ["Chaubatia Gardens", "Jhula Devi Temple", "Kumaon Regimental Centre Museum"],
-    faqs: [
-      { question: "What is Ranikhet known for?", answer: "Ranikhet is known for its forested hills, open views and quieter pace." },
-      { question: "When is a good time to visit Ranikhet?", answer: "March to June and September to November are generally comfortable for time outdoors." },
-      { question: "How do I reach Ranikhet?", answer: "Travel by road from Kathgodam, the nearest major railway station, or from Pantnagar Airport." },
+    quickFacts: [
+      { label: "Hotels", value: "1" },
+      { label: "Best time to visit", value: "March to June and September to November" },
+      { label: "Nearest airport", value: "Pantnagar Airport, about 110 to 120 km" },
+      { label: "Nearest railway station", value: "Kathgodam, about 75 to 85 km" },
+      { label: "From Delhi by road", value: "About 350 km" }
     ],
-    metaTitle: "Hotels in Ranikhet | Vicoh Hotel & Resorts",
-    metaDescription: "Explore Vicoh stays in Ranikhet. See destination details and available hotels, then send an enquiry for your dates.",
+    stays: {
+      eyebrow: "Where to Stay",
+      heading: "Vicoh Stays in Ranikhet",
+      intro: "Among hotels in Ranikhet, our address is Crestmont Snowview, an 18-room hill retreat.",
+      cards: [
+        {
+          hotelSlug: "crestmont-snowview-ranikhet", // TODO: slug confirm karein
+          name: "Crestmont Snowview, Ranikhet",
+          tag: "Hill Retreat",
+          location: "Ranikhet, Uttarakhand",
+          cardText: "Pine forests, fresh mountain air and a slower pace. Come back from your walk, put your feet up and let the evening take its time.",
+          sectionText: ["With 18 rooms and five experiences, Crestmont Snowview is a hill retreat for slow days. Rooms start at ₹5,500 per night."]
+        }
+      ]
+    },
+    itinerary: {
+      heading: "Three Unhurried Days in Ranikhet",
+      intro: "Use this as a loose plan for your hill stay in Ranikhet, and drop anything you don’t feel like doing.",
+      days: [
+        { title: "Day one: arrive and settle", text: "The drive up is winding, so keep the afternoon light. Unpack, take a short stroll and have an early dinner." },
+        { title: "Day two: temple and orchards", text: "Start at Jhula Devi Temple while it is calm, then carry on to Chaubatia. Keep the afternoon for a nap or a book." },
+        { title: "Day three: history and open ground", text: "Visit the Kumaon Regimental Centre Museum, then head towards the golf course for wide lawns framed by forest." }
+      ]
+    },
+    reasonsToStay: {
+      heading: "Why Stay with Vicoh in Ranikhet",
+      items: [
+        { title: "A quiet hill retreat", text: "Crestmont Snowview offers pine forests, fresh mountain air and a slower pace." },
+        { title: "Rated well by guests", text: "A 4.7 rating across 140 reviews, with rooms starting from ₹5,500 per night." },
+        { title: "A team that helps you book", text: "Tell us your dates and who is coming with you, and we will check what is free." }
+      ]
+    },
+    howToReach: [
+      { mode: "By Air", text: "Pantnagar is the closest airport. The onward taxi ride usually takes around four hours, and flights are limited, so check timings before fixing your dates." },
+      { mode: "By Rail", text: "Take a train to Kathgodam, then hire a taxi or catch a bus. Allow about three hours for the climb. An overnight train from Delhi can put you in the hills by late morning." },
+      { mode: "By Road", text: "The usual route from Delhi runs through Moradabad, Rampur, Haldwani and Bhowali. Expect eight to ten hours with breaks. Try to finish the mountain stretch in daylight, and check road conditions during the monsoon." }
+    ],
+    thingsToDo: [
+      { title: "Chaubatia Gardens", text: "Orchards and forest paths about 10 km from town. Fruit is seasonal, so summer and early autumn are the more rewarding times to look around." },
+      { title: "Jhula Devi Temple", text: "This Durga temple near Chaubatia is known for the hundreds of bells that devotees have tied there. The goddess is seated on a swing, or jhula, which gives the temple its name." },
+      { title: "Kumaon Regimental Centre Museum", text: "Uniforms, medals, photographs and weapons tell the story of the Kumaon Regiment. Carry a photo ID and confirm visiting hours locally, as it sits within a military area." },
+      { title: "Ranikhet Golf Course", text: "A nine-hole course on a broad green meadow. Even if you don’t play, the surrounding pine belt is lovely. Ask about public access before walking in." },
+      { title: "Binsar Mahadev", text: "A Shiva temple set among deodar trees, around 20 km away. It makes an easy half-day drive." }
+    ],
+    bestTimeIntro: "March to June and September to November are generally the most comfortable months.",
+    bestTime: [
+      { period: "March to April", text: "Spring colour and pleasant walking weather." },
+      { period: "May to June", text: "A welcome break from the heat of the plains, and the busiest season." },
+      { period: "July to September", text: "Misty and green, with a risk of landslides on hill roads." },
+      { period: "October to November", text: "Often the clearest skies for mountain views." },
+      { period: "December to February", text: "Properly cold, with a chance of snow on some days." }
+    ],
+    whatToPack: {
+      heading: "What To Pack",
+      text: "Bring layers even in May, because evenings turn cool. Add walking shoes with grip, a light rain jacket in the monsoon, any regular medicines and some cash for places where mobile signal is weak."
+    },
+    bookingTips: {
+      heading: "Ranikhet Resort Booking",
+      intro: "Before you pay, check these details for your dates.",
+      checklist: [
+        "Which room is free on your dates",
+        "Whether the room has a view",
+        "What meals the rate includes",
+        "How parking works",
+        "The cancellation terms, since hill weather can upset plans"
+      ],
+      note: "See our current hotel offers too. Planning a small team offsite? Read about our conference venues."
+    },
+    faqs: [
+      { q: "What is Ranikhet known for?", a: "Pine and oak forests, Himalayan views, a golf course, Jhula Devi Temple and its link with the Kumaon Regiment." },
+      { q: "When is a good time to visit Ranikhet?", a: "March to June suits families escaping the summer. September to November is a good choice for clearer views." },
+      { q: "How do I reach Ranikhet?", a: "Come by train to Kathgodam or fly to Pantnagar, then continue by road. You can also drive from Delhi." },
+      { q: "Does Ranikhet get snow?", a: "Some winters bring snowfall, mostly in December to February, but it is never certain. Please don’t plan a trip on the promise of it." },
+      { q: "How many days are enough for Ranikhet?", a: "Two nights cover the main sights. Three nights leave room to do very little, which is rather the point." },
+      { q: "How do I book Crestmont Snowview?", a: "Call Vicoh Hotel & Resorts on +91 93105 40905 or write to book@vicohhotel.com with your dates and number of guests." }
+    ],
+    otherDestinationDescriptions: {
+      corbett: "Come down from the pines to tiger country. A Corbett forest break pairs well with a few days in the hills.",
+      dehradun: "Leafy lanes, good bakeries and a busy valley life make a few days in Dehradun a lively contrast.",
+      goa: "When you have had enough of woollens, pack your sandals for Goa’s pool villas."
+    },
+    finalCta: { eyebrow: "Your Next Stay", heading: "Plan Your Stay in Ranikhet", text: "Tell Vicoh Hotel & Resorts when you want to come and who is coming with you. We will check what is free at Crestmont Snowview.", button: "Enquire Now" },
+
   },
+
 };
