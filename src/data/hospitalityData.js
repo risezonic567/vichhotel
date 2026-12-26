@@ -442,7 +442,6 @@ export const ourHotelsData = [
     factSheet: { preparedBy: "Arjun Sharma", date: "" },
   },
 
-  //Done Ashapurna
   {
     id: 6,
     slug: "crestmont-ashapurna-jaipur",

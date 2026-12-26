@@ -2461,6 +2461,136 @@ export const destinationSchema = {
 
 }
 
+export const manalidestinationSchema = {
+    "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": "https://vicohhotel.com/images/logo/logo.webp",
+      "telephone": "+91 93105 40905",
+      "email": "book@vicohhotel.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/sparklyn-view-manali#hotel",
+      "name": "Sparklyn View, Manali",
+      "url": "https://vicohhotel.com/our-hotels/sparklyn-view-manali",
+      "description": "VICOH Sparklyn View offers a peaceful mountain retreat in Manali with 17 well-appointed rooms, including 9 centrally heated rooms, personal balconies, mountain views, luxury suites, spa and wellness facilities, a mountain restaurant and bonfire area.",
+      "image": [
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_2000,c_limit/v1790580914/room6.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1790580901/buildingview1.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1790580901/entrance2.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1790580914/receptions3.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1790580910/lobby4.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1790580897/gallery5.jpg"
+      ],
+      "numberOfRooms": 17,
+      "checkinTime": "14:00:00",
+      "checkoutTime": "12:00:00",
+      "telephone": "+91 93105 40905",
+      "email": "reservations@vicohhotel.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Manali",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN"
+      },
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Centrally Heated Rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Personal Balcony Rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Mountain View Rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Luxury Suites",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Spa and Wellness",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Mountain Restaurant",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Bonfire Area",
+          "value": true
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/sparklyn-view-manali#webpage",
+      "url": "https://vicohhotel.com/our-hotels/sparklyn-view-manali",
+      "name": "Sparklyn View, Manali | VICOH Hotel & Resorts",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/our-hotels/sparklyn-view-manali#hotel"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/sparklyn-view-manali#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/sparklyn-view-manali#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sparklyn View, Manali",
+          "item": "https://vicohhotel.com/our-hotels/sparklyn-view-manali"
+        }
+      ]
+    }
+  ]
+
+}
+
 export const pageSchemas = {
   '/': homePageSchema,
   '/about-us': aboutPageSchema,
@@ -2477,7 +2607,8 @@ export const pageSchemas = {
   '/destinations/udaipur': udaipurDestinationSchema,
   '/destinations/delhi': delhiDestinationSchema,
   '/destinations/dehradun': dehradunDestinationSchema,
-  '/destinations/ranikhet': ranikhetDestinationSchema
+  '/destinations/ranikhet': ranikhetDestinationSchema,
+  '/our-hotels/sparklyn-view-manali:':manalidestinationSchema
 
 };
 
