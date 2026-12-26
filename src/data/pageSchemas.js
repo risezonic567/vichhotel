@@ -2461,7 +2461,7 @@ export const destinationSchema = {
 
 }
 
-export const manalidestinationSchema = {
+export const sparklynViewSchema = {
     "@context": "https://schema.org",
   "@graph": [
     {
@@ -2588,8 +2588,1774 @@ export const manalidestinationSchema = {
       ]
     }
   ]
+}
+
+//Yaha se 
+export const cielorraHeritageVillaSchema ={
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": "https://vicohhotel.com/images/logo/logo.webp",
+      "telephone": "+91 93105 40905",
+      "email": "book@vicohhotel.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/cielorra-heritage-villa#hotel",
+      "name": "Cielorra Heritage Villa",
+      "url": "https://vicohhotel.com/our-hotels/cielorra-heritage-villa",
+      "description": "Cielorra Heritage Villa is a beautifully designed private retreat in Saligao, North Goa, featuring four spacious bedrooms, a private swimming pool, aesthetic living areas and a fully equipped kitchen. Ideal for family vacations, friends' getaways, celebrations and special occasions.",
+      "image": [
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_2000,c_limit/v1791546574/44.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791546572/4.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791546560/3S7A0862-HDR.jpg.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791546565/3S7A0934-HDR.jpg.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791546562/3.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791546554/1.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791546568/3S7A1030-HDR.jpg.jpg"
+      ],
+      "numberOfRooms": {
+        "@type": "QuantitativeValue",
+        "value": 4,
+        "unitText": "bedrooms"
+      },
+      "checkinTime": "14:00:00",
+      "checkoutTime": "12:00:00",
+      "telephone": "+91 93105 40905",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Anjuna",
+        "addressRegion": "Goa",
+        "addressCountry": "IN"
+      },
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Private Swimming Pool",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Aesthetic Living Areas",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Fully Equipped Kitchen",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Dedicated Parking",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Private Chef",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Barbecue Setup",
+          "value": true
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/cielorra-heritage-villa#webpage",
+      "url": "https://vicohhotel.com/our-hotels/cielorra-heritage-villa",
+      "name": "Cielorra Heritage Villa | VICOH Hotel & Resorts",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/our-hotels/cielorra-heritage-villa#hotel"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/cielorra-heritage-villa#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/cielorra-heritage-villa#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cielorra Heritage Villa",
+          "item": "https://vicohhotel.com/our-hotels/cielorra-heritage-villa"
+        }
+      ]
+    }
+  ]
+
 
 }
+
+export const cielorraVillasAssagaoSchema ={
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": "https://vicohhotel.com/images/logo/logo.webp",
+      "telephone": "+91 93105 40905",
+      "email": "book@vicohhotel.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/cielorra-villas-assagao#hotel",
+      "name": "Cielorra Villas – Assagao",
+      "url": "https://vicohhotel.com/our-hotels/cielorra-villas-assagao",
+      "description": "Cielorra Villas in Assagao is a private luxury retreat in North Goa featuring three spacious bedrooms, a private swimming pool, an elegant living and dining area, and a fully equipped kitchen. Ideal for family holidays, friends' getaways and celebrations.",
+      "image": [
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_2000,c_limit/v1791548787/3S7A0199-HDR_1.jpg.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791548800/3S7A0351-HDR_1.jpg.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791548793/3S7A0263-HDR_1.jpg.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791548792/3S7A0259-HDR_1.jpg.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791548779/3S7A0123-HDR_1.jpg.jpg",
+        "https://res.cloudinary.com/vax63czu/image/upload/f_auto,q_auto,w_900,c_limit/v1791548780/3S7A0115-HDR_1.jpg.jpg"
+      ],
+      "numberOfRooms": {
+        "@type": "QuantitativeValue",
+        "value": 3,
+        "unitText": "bedrooms"
+      },
+      "checkinTime": "14:00:00",
+      "checkoutTime": "12:00:00",
+      "telephone": "+91 93105 40905",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Assagao",
+        "addressRegion": "North Goa",
+        "addressCountry": "IN"
+      },
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Private Swimming Pool",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Elegant Living and Dining Area",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Fully Equipped Kitchen",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Dedicated Parking",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Private Chef on Request",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Barbecue Setup on Request",
+          "value": true
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/cielorra-villas-assagao#webpage",
+      "url": "https://vicohhotel.com/our-hotels/cielorra-villas-assagao",
+      "name": "Cielorra Villas – Assagao | VICOH Hotel & Resorts",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/our-hotels/cielorra-villas-assagao#hotel"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/cielorra-villas-assagao#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/cielorra-villas-assagao#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cielorra Villas – Assagao",
+          "item": "https://vicohhotel.com/our-hotels/cielorra-villas-assagao"
+        }
+      ]
+    }
+  ]
+
+
+}
+
+
+export const onyxxNatureResortSchema ={
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": "https://vicohhotel.com/images/logo/logo.webp",
+      "telephone": "+91 93105 40905",
+      "email": "book@vicohhotel.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/onyxx-nature-resort#hotel",
+      "name": "Onyxx Nature Resort",
+      "url": "https://vicohhotel.com/our-hotels/onyxx-nature-resort",
+      "description": "Onyxx Nature Resort is a 6-acre nature resort in Choii, Ramnagar, Nainital, Uttarakhand. Featuring 54 rooms and suites, including Superior Rooms, Family Suites, Jacuzzi Suites and Pool Villas, the resort offers accommodation for family holidays, weddings, events and conferences.",
+      "telephone": "+91 93105 40905",
+      "email": "OnyxxResort@gmail.com",
+      "numberOfRooms": 54,
+      "checkinTime": "14:00:00",
+      "checkoutTime": "10:00:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Near Hanuman Dhaam, Choii, Ramnagar",
+        "addressLocality": "Ramnagar",
+        "addressRegion": "Uttarakhand",
+        "postalCode": "244715",
+        "addressCountry": "IN"
+      },
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "containsPlace": [
+        {
+          "@type": "HotelRoom",
+          "name": "Superior Room",
+          "description": "225 sq ft accommodation.",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "value": 2,
+            "unitText": "persons"
+          }
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Premier Family Suite",
+          "description": "336 sq ft family suite."
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Executive Jacuzzi / Bathtub",
+          "description": "225 sq ft accommodation with Jacuzzi or bathtub."
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Signature Family Suite with Jacuzzi",
+          "description": "450 sq ft family suite with Jacuzzi."
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Pool Villa",
+          "description": "336 sq ft pool villa."
+        }
+      ],
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "King Bed",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Balcony / Pool View",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air Conditioning",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Television",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wi-Fi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Bathroom Amenities",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Gaming Zone",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conference Halls",
+          "value": true
+        }
+      ]
+    },
+    {
+      "@type": "Restaurant",
+      "@id": "https://vicohhotel.com/our-hotels/onyxx-nature-resort#restaurant",
+      "name": "Spice Deck",
+      "description": "Multi-cuisine restaurant at Onyxx Nature Resort, serving breakfast, lunch and dinner.",
+      "servesCuisine": "Multi-cuisine",
+      "openingHours": "Mo-Su 08:00-22:30",
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "containedInPlace": {
+        "@id": "https://vicohhotel.com/our-hotels/onyxx-nature-resort#hotel"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/onyxx-nature-resort#webpage",
+      "url": "https://vicohhotel.com/our-hotels/onyxx-nature-resort",
+      "name": "Onyxx Nature Resort | VICOH Hotel & Resorts",
+      "description": "Discover Onyxx Nature Resort in Ramnagar, Nainital, featuring 54 rooms, a multi-cuisine restaurant, conference halls, wedding lawns and resort experiences.",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/our-hotels/onyxx-nature-resort#hotel"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/onyxx-nature-resort#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/onyxx-nature-resort#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Onyxx Nature Resort",
+          "item": "https://vicohhotel.com/our-hotels/onyxx-nature-resort"
+        }
+      ]
+    }
+  ]
+
+
+}
+
+
+export const jimCorbettSchema ={
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": "https://vicohhotel.com/images/logo/logo.webp",
+      "telephone": "+91 93105 40905",
+      "email": "book@vicohhotel.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      }
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-the-jungle-gems-jim-corbett#hotel",
+      "name": "Crestmont The Jungle Gems, Jim Corbett",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-the-jungle-gems-jim-corbett",
+      "description": "Crestmont The Jungle Gems is a jungle resort in Jim Corbett, Uttarakhand, offering The Tusker, The Roar and The Hornbill cottages, two banquet halls, conference facilities and spacious lawns for weddings, celebrations and events.",
+      "telephone": "+91 93105 40905",
+      "email": "reservations@vicohhotel.com",
+      "checkinTime": "14:00:00",
+      "checkoutTime": "12:00:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bail Parao",
+        "addressLocality": "Jim Corbett",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "containsPlace": [
+        {
+          "@type": "HotelRoom",
+          "name": "The Tusker Cottage",
+          "description": "Well-appointed cottage accommodation with cable or satellite LED TV and bottled water."
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "The Roar Cottage",
+          "description": "Cottage accommodation at Crestmont The Jungle Gems, Jim Corbett."
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "The Hornbill Cottage",
+          "description": "Cottage accommodation at Crestmont The Jungle Gems, Jim Corbett."
+        }
+      ],
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Banquet Hall I",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Banquet Hall II",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Two Wedding Lawns",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conference Hall",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Travel Desk",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Doctor on Call",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Welcome Drink on Arrival",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Cable or Satellite LED TV",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Bottled Water in Room",
+          "value": true
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-the-jungle-gems-jim-corbett#webpage",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-the-jungle-gems-jim-corbett",
+      "name": "Crestmont The Jungle Gems, Jim Corbett | VICOH Hotel & Resorts",
+      "description": "Explore Crestmont The Jungle Gems in Jim Corbett, featuring cottage stays, banquet halls, conference facilities and wedding lawns.",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-the-jungle-gems-jim-corbett#hotel"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-the-jungle-gems-jim-corbett#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-the-jungle-gems-jim-corbett#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crestmont The Jungle Gems, Jim Corbett",
+          "item": "https://vicohhotel.com/our-hotels/crestmont-the-jungle-gems-jim-corbett"
+        }
+      ]
+    }
+  ]
+
+}
+
+
+export const crestmontAshapurnajaipurSchema ={
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/logo/logo.webp"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91 93105 40905"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur#hotel",
+      "name": "Crestmont Ashapurna, Jaipur",
+      "description": "Crestmont Ashapurna is a city heritage stay in Bani Park, Jaipur, Rajasthan. The hotel offers 30 rooms, private balconies, air-conditioned accommodation, free Wi-Fi, a multi-cuisine restaurant, conference facilities and event spaces.",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur",
+      "image": "https://vicohhotel.com/images/logo/logo.webp",
+      "telephone": "+91 93105 40905",
+      "email": "reservations@vicohhotel.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bani Park",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      },
+      "numberOfRooms": 30,
+      "checkinTime": "14:00:00",
+      "checkoutTime": "12:00:00",
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air-conditioned rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free Wi-Fi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Multi-cuisine restaurant",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24-hour front desk",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Travel desk",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free parking",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conference hall and meeting rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Children's play area",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Doctor on call",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Nature trek",
+          "value": true
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur#webpage",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur",
+      "name": "Crestmont Ashapurna, Jaipur | VICOH Hotel & Resorts",
+      "description": "Discover Crestmont Ashapurna in Bani Park, Jaipur, offering comfortable accommodation, dining, conference facilities and event spaces.",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur#hotel"
+      },
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur#breadcrumb"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crestmont Ashapurna, Jaipur",
+          "item": "https://vicohhotel.com/our-hotels/crestmont-ashapurna-jaipur"
+        }
+      ]
+    }
+  ]
+
+}
+
+
+export const crestmontRoyalsjaipurSchema ={
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/logo/logo.webp"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91 93105 40905"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur#hotel",
+      "name": "Crestmont Royals, Jaipur",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur",
+      "description": "Crestmont Royals is a comfortable city heritage stay in Rajapark, Jaipur, Rajasthan, offering 25 rooms, private balconies, air-conditioned accommodation, a restaurant, room service, free parking and conference facilities.",
+      "telephone": "+91 93105 40905",
+      "email": "reservations@vicohhotel.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rajapark",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      },
+      "numberOfRooms": 25,
+      "checkinTime": "14:00:00",
+      "checkoutTime": "12:00:00",
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air-conditioned rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free Wi-Fi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Restaurant",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Room service",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Travel desk",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free parking",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conference halls and meeting rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Children's play area",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Doctor on call",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Nature trek",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Welcome drink on arrival",
+          "value": true
+        }
+      ],
+      "containsPlace": [
+        {
+          "@type": "HotelRoom",
+          "name": "Deluxe Room"
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Premium Room"
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Suite Room"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur#webpage",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur",
+      "name": "Crestmont Royals, Jaipur | VICOH Hotel & Resorts",
+      "description": "Explore Crestmont Royals in Rajapark, Jaipur, featuring 25 rooms, restaurant, room service and conference facilities.",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur#hotel"
+      },
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur#breadcrumb"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crestmont Royals, Jaipur",
+          "item": "https://vicohhotel.com/our-hotels/crestmont-royals-jaipur"
+        }
+      ]
+    }
+  ]
+
+
+
+}
+/*  */
+
+export const crestmontAdmireSchema ={
+  
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/logo/logo.webp"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91 93105 40905"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur#hotel",
+      "name": "Crestmont Admire, Udaipur",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur",
+      "description": "Crestmont Admire is a relaxed lake city stay in Udaipur, Rajasthan, close to Lake Pichola, City Palace and the old town. The hotel offers 28 rooms, rooftop seating, a multi-cuisine restaurant, conference facilities and comfortable accommodation.",
+      "telephone": "+91 93105 40905",
+      "email": "reservations@vicohhotel.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Udaipur",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      },
+      "numberOfRooms": 28,
+      "checkinTime": "14:00:00",
+      "checkoutTime": "12:00:00",
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air-conditioned rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free Wi-Fi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Rooftop seating",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Multi-cuisine restaurant",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Travel desk",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free parking",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conference hall and meeting rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Children's play area",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Doctor on call",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Nature trek",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Welcome drink on arrival",
+          "value": true
+        }
+      ],
+      "containsPlace": [
+        {
+          "@type": "HotelRoom",
+          "name": "Deluxe Room"
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Super Deluxe Room"
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Interconnected Rooms"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur#webpage",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur",
+      "name": "Crestmont Admire, Udaipur | VICOH Hotel & Resorts",
+      "description": "Discover Crestmont Admire in Udaipur, featuring 28 rooms, rooftop dining, Mewari cuisine, conference facilities and comfortable accommodation.",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur#hotel"
+      },
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur#breadcrumb"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crestmont Admire, Udaipur",
+          "item": "https://vicohhotel.com/our-hotels/crestmont-admire-udaipur"
+        }
+      ]
+    }
+  ]
+
+
+}
+
+export const crestmontNirvanaSchema ={
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/logo/logo.webp"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91 93105 40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi#hotel",
+      "name": "Crestmont Nirvana, Delhi",
+      "description": "Crestmont Nirvana is a well-connected city stay in Delhi, offering comfortable accommodation with air-conditioned rooms, free Wi-Fi, a restaurant, meeting facilities, airport transfers and parking.",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi",
+      "telephone": "+91 93105 40905",
+      "email": "reservations@vicohhotel.com",
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Delhi",
+        "addressCountry": "IN"
+      },
+      "checkinTime": "14:00",
+      "checkoutTime": "12:00",
+      "numberOfRooms": 40,
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air-conditioned rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free Wi-Fi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Restaurant",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Meeting room",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24x7 front desk",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Airport transfers",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free parking",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Travel desk",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Doctor on call",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Children's play area",
+          "value": true
+        }
+      ],
+      "containsPlace": [
+        {
+          "@type": "HotelRoom",
+          "name": "Deluxe Room"
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Super Deluxe Room"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi#webpage",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi",
+      "name": "Crestmont Nirvana, Delhi | VICOH Hotel & Resorts",
+      "description": "Explore Crestmont Nirvana, Delhi, featuring 40 rooms, dining facilities, meeting spaces and convenient hotel amenities.",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "about": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi#hotel"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi#breadcrumb"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crestmont Nirvana, Delhi",
+          "item": "https://vicohhotel.com/our-hotels/crestmont-nirvana-delhi"
+        }
+      ]
+    }
+  ]
+
+
+}
+
+
+export const crestmontSunshineSchema ={
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/logo/logo.webp"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91 93105 40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-sunshine-dehradun#hotel",
+      "name": "Crestmont Sunshine, Dehradun",
+      "description": "Crestmont Sunshine is a friendly foothills stay in Dehradun, Uttarakhand, with easy access to Mussoorie, Rishikesh and nearby green foothills. The property offers comfortable rooms, dining, conference facilities and banquet halls for weddings, events and groups.",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-sunshine-dehradun",
+      "telephone": "+91 93105 40905",
+      "email": "reservations@vicohhotel.com",
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sahastradhara Road",
+        "addressLocality": "Dehradun",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "checkinTime": "14:00",
+      "checkoutTime": "12:00",
+      "numberOfRooms": 24,
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air-conditioned rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free Wi-Fi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Garden seating",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Restaurant",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Travel desk",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Parking",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conference hall",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Banquet halls",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Doctor on call",
+          "value": true
+        }
+      ],
+      "containsPlace": [
+        {
+          "@type": "HotelRoom",
+          "name": "Deluxe Room",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "value": 21,
+            "unitText": "rooms"
+          }
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Executive Room",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "value": 6,
+            "unitText": "rooms"
+          }
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Premium Room",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "value": 3,
+            "unitText": "rooms"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-sunshine-dehradun#webpage",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-sunshine-dehradun",
+      "name": "Crestmont Sunshine, Dehradun | VICOH Hotel & Resorts",
+      "description": "Discover Crestmont Sunshine in Dehradun, featuring 24 rooms, a multi-cuisine restaurant, conference facilities and banquet halls for celebrations.",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "about": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-sunshine-dehradun#hotel"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-sunshine-dehradun#breadcrumb"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-sunshine-dehradun#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crestmont Sunshine, Dehradun",
+          "item": "https://vicohhotel.com/our-hotels/crestmont-sunshine-dehradun"
+        }
+      ]
+    }
+  ]
+
+
+}
+
+
+export const crestmontAtaraxiaSchema ={
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/logo/logo.webp"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91 93105 40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-ataraxia-dehradun#hotel",
+      "name": "Crestmont Ataraxia Resort, Dehradun",
+      "description": "Crestmont Ataraxia Resort is a peaceful resort stay in Bisht Gaon, Dehradun, Uttarakhand, offering garden view, jungle view and pool view rooms, a swimming pool, multi-cuisine restaurant, café area and a lawn for weddings and events.",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-ataraxia-dehradun",
+      "telephone": "+91 93105 40905",
+      "email": "reservations@vicohhotel.com",
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bisht Gaon",
+        "addressLocality": "Dehradun",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "checkinTime": "14:00",
+      "checkoutTime": "11:00",
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Garden View Rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Jungle View Rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Pool View Rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Swimming Pool",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air-Conditioned Rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wi-Fi in Reception Area",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free Parking",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Travel Desk",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conference Hall",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wedding and Event Lawn",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Doctor on Call",
+          "value": true
+        }
+      ],
+      "containsPlace": [
+        {
+          "@type": "HotelRoom",
+          "name": "Garden View Room"
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Jungle View Room"
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Pool View Room"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-ataraxia-dehradun#webpage",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-ataraxia-dehradun",
+      "name": "Crestmont Ataraxia Resort, Dehradun | VICOH Hotel & Resorts",
+      "description": "Discover Crestmont Ataraxia Resort in Dehradun, featuring scenic rooms, a swimming pool, dining facilities, a conference hall and a lawn for weddings and events.",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "about": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-ataraxia-dehradun#hotel"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-ataraxia-dehradun#breadcrumb"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-ataraxia-dehradun#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crestmont Ataraxia Resort, Dehradun",
+          "item": "https://vicohhotel.com/our-hotels/crestmont-ataraxia-dehradun"
+        }
+      ]
+    }
+  ]
+
+}
+
+
+export const crestmontSnowviewSchema ={
+
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vicohhotel.com/#organization",
+      "name": "VICOH Hotel & Resorts",
+      "url": "https://vicohhotel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vicohhotel.com/images/logo/logo.webp"
+      },
+      "email": "book@vicohhotel.com",
+      "telephone": "+91 93105 40905",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110045",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vicohhotel.com/#website",
+      "url": "https://vicohhotel.com/",
+      "name": "VICOH Hotel & Resorts",
+      "publisher": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-snowview-ranikhet#hotel",
+      "name": "Crestmont Snowview, Ranikhet",
+      "description": "Crestmont Snowview is a quiet hill retreat in Ranikhet, Uttarakhand, surrounded by pine forests and mountain views. The property offers balcony rooms, mountain views, free Wi-Fi, a restaurant, bonfire dining and nature trek experiences.",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-snowview-ranikhet",
+      "telephone": "+91 93105 40905",
+      "email": "reservations@vicohhotel.com",
+      "parentOrganization": {
+        "@id": "https://vicohhotel.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ranikhet",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "checkinTime": "14:00",
+      "checkoutTime": "12:00",
+      "numberOfRooms": 18,
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Mountain view rooms",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Private balconies",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Room heaters",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free Wi-Fi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Restaurant",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Bonfire area",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free parking",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Travel desk",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conference hall",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Nature trek",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Children's play area",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Doctor on call",
+          "value": true
+        }
+      ],
+      "containsPlace": [
+        {
+          "@type": "HotelRoom",
+          "name": "Mountain View Room with Balcony"
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Valley View Room with Balcony"
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Snow View Room with Balcony"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-snowview-ranikhet#webpage",
+      "url": "https://vicohhotel.com/our-hotels/crestmont-snowview-ranikhet",
+      "name": "Crestmont Snowview, Ranikhet | VICOH Hotel & Resorts",
+      "description": "Discover Crestmont Snowview in Ranikhet, featuring 18 rooms with mountain views, private balconies, a restaurant, bonfire dining and comfortable amenities.",
+      "isPartOf": {
+        "@id": "https://vicohhotel.com/#website"
+      },
+      "about": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-snowview-ranikhet#hotel"
+      },
+      "breadcrumb": {
+        "@id": "https://vicohhotel.com/our-hotels/crestmont-snowview-ranikhet#breadcrumb"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vicohhotel.com/our-hotels/crestmont-snowview-ranikhet#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vicohhotel.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Hotels",
+          "item": "https://vicohhotel.com/our-hotels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crestmont Snowview, Ranikhet",
+          "item": "https://vicohhotel.com/our-hotels/crestmont-snowview-ranikhet"
+        }
+      ]
+    }
+  ]
+
+}
+
+
 
 export const pageSchemas = {
   '/': homePageSchema,
@@ -2608,7 +4374,18 @@ export const pageSchemas = {
   '/destinations/delhi': delhiDestinationSchema,
   '/destinations/dehradun': dehradunDestinationSchema,
   '/destinations/ranikhet': ranikhetDestinationSchema,
-  '/our-hotels/sparklyn-view-manali':manalidestinationSchema
+  '/our-hotels/sparklyn-view-manali':sparklynViewSchema,
+  '/our-hotels/cielorra-villas-goa':cielorraHeritageVillaSchema,
+  '/our-hotels/cielorra-villas-assagao':cielorraVillasAssagaoSchema,
+  '/our-hotels/onyxx-nature-resort':onyxxNatureResortSchema,
+  '/our-hotels/crestmont-jungle-gems-jim-corbett':jimCorbettSchema,
+  '/our-hotels/crestmont-ashapurna-jaipur':crestmontAshapurnajaipurSchema,
+  '/our-hotels/crestmont-royals-jaipur':crestmontRoyalsjaipurSchema,
+  '/our-hotels/crestmont-admire-udaipur':crestmontAdmireSchema,
+  '/our-hotels/crestmont-nirvana-delhi':crestmontNirvanaSchema,
+  '/our-hotels/crestmont-sunshine-dehradun':crestmontSunshineSchema,
+  '/our-hotels/crestmont-ataraxia-dehradun':crestmontAtaraxiaSchema,
+  '/our-hotels/crestmont-snowview-ranikhet':crestmontSnowviewSchema,
 
 };
 
