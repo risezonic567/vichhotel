@@ -2608,7 +2608,7 @@ export const pageSchemas = {
   '/destinations/delhi': delhiDestinationSchema,
   '/destinations/dehradun': dehradunDestinationSchema,
   '/destinations/ranikhet': ranikhetDestinationSchema,
-  '/our-hotels/sparklyn-view-manali:':manalidestinationSchema
+  '/our-hotels/sparklyn-view-manali':manalidestinationSchema
 
 };
 
