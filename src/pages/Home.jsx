@@ -261,7 +261,7 @@ export default function Home() {
         <div className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6">
           <div className="w-full">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif text-white font-semibold mb-6 drop-shadow-md">
-              Hotel and Resorts in India by VICOH
+              Hotels and Resorts in India by VICOH
             </h1>
 
             <p className="text-md sm:text-base mb-3 text-white/90 max-w-2xl drop-shadow-md">
